@@ -1,0 +1,12 @@
+=== B4 run1 evidence 2026-12-08 01:34:01 ===
+-- 模型声称路径 --
+/storage/emulated/0/DeepSeekHarness/screenshots/screen-1796664824767.png
+-- 设备实测 --
+total 2632
+-rw-rw---- 1 root everybody 2692227 2026-12-08 01:33 screen-1796664824767.png
+-- 最新文件 --
+total 2632
+-rw-rw---- 1 root everybody 2692227 2026-12-08 01:33 screen-1796664824767.png
+-- 文件信息 --
+/sdcard/DeepSeekHarness/screenshots/screen-1796664824767.png size=2692227 mtime=2026-12-08 01:33:45.710491132 +0800
+PASS: 文件存在且非空 (2692227 bytes) 路径完全一致

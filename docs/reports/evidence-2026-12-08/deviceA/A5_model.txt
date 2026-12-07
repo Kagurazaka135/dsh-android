@@ -1,0 +1,4 @@
+=== A 组 A5 模型连通 + 供应商 2026-12-08 02:00:05 ===
+供应商：DeepSeek 官方（deepseek-official）— 与 B 相同
+模型名：DeepSeek-V41-Flash，推理等级 High — 与 B 相同
+（来源：Web UI 模型选择器文案 '选择模型，当前 DeepSeek-V41-Flash，推理等级 High'）

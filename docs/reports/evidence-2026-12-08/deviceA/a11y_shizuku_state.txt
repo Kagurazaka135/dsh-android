@@ -1,0 +1,10 @@
+===== deviceA (A-0001-SERIAL) dumpsys accessibility =====
+     Bound services:{Service[label=❤️️李跳跳·new, feedbackType[FEEDBACK_SPOKEN], capabilities=33, eventTypes=[TYPE_VIEW_CLICKED, TYPE_WINDOW_STATE_CHANGED, TYPE_WINDOWS_CHANGED], notificationTimeout=88, requestA11yBtn=false]}
+--- dsh a11y service present? ---
+     shortcut key:{com.deepseek.harness/com.deepseek.harness.AccessibilityService}
+[com.tencent.mm][com.deepseek.harness][com.tencent.mm][com.iflytek.inputmethod.miui][com.tencent.mobileqq][cn.litiaotiao.app][com.jingdong.app.mall]}]
+--- shizuku server alive? ---
+No services match: moe.shizuku.privileged.api
+Use -h for help.
+--- wireless debugging ---
+0

@@ -1,0 +1,3 @@
+=== B3 run1 evidence 2026-12-08 01:33:12 ===
+  mCurrentFocus=Window{a5a2064 u0 com.android.settings/com.android.settings.MiuiSettings}
+    topResumedActivity=ActivityRecord{811cf3c u0 com.android.settings/.MiuiSettings} t48}

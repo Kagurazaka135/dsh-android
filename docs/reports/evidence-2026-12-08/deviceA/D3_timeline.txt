@@ -1,0 +1,16 @@
+=== A 侧 D3：force-stop 自恢复 2026-12-08 02:12:49 ===
+force-stop 前 pid=10722
+
+T+10s pid= port=4
+T+20s pid= port=4
+T+30s pid= port=4
+T+40s pid= port=4
+T+50s pid= port=4
+T+60s pid= port=0
+结论：60 秒内无自恢复（与 B 一致）
+2026-12-08 02:13:58 launch
+T+5s port=0
+T+10s port=0
+T+15s port=16
+手动 am start 后：T+15s 端口恢复（16 个连接）=> 15 秒恢复
+与 B 完全一致（B 也是 15s）

@@ -1,0 +1,27 @@
+================ 最终收工复核（含无线调试还原）2026-12-08 02:31:10 ================
+----- A -----
+rot=0
+stayon=0
+brightness=40
+adb_wifi_enabled=0
+focus=  mCurrentFocus=Window{44f4fe9 u0 NotificationShade}
+----- B -----
+rot=0
+stayon=0
+brightness=45
+adb_wifi_enabled=0
+focus=  mCurrentFocus=Window{2f9eae0 u0 com.miui.home/com.miui.home.launcher.Launcher}
+
+----- 备忘录测试条目 -----
+A: 0
+B: 0
+
+----- 临时文件 -----
+A /data/local/tmp/shizuku_starter: 已清理
+B /data/local/tmp/shizuku_starter: 已清理
+
+A 最终已回桌面（NotificationShade 已收起）
+
+A 最终状态：mWakefulness=Dozing（熄屏），focus 仍为 NotificationShade
+=> 已发 HOME + collapse，但设备已熄屏；不再唤醒（遵守'不点亮屏幕'约束）
+=> 通知栏处于锁屏层，解锁后即为桌面，不影响使用

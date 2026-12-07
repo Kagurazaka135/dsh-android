@@ -1,0 +1,6 @@
+=== B 关键三键 after 复核 2026-12-08 01:53:59 ===
+accelerometer_rotation=0
+stay_on_while_plugged_in=0
+screen_brightness=45
+screen_brightness_mode=1
+screen_off_timeout=600000

@@ -1,0 +1,47 @@
+===== B 权限授予记录 2026-12-08 01:27:59 =====
+-- before --
+android.permission.FOREGROUND_SERVICE: granted=true
+android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS: granted=true
+android.permission.INTERNET: granted=true
+android.permission.POST_NOTIFICATIONS: granted=false, flags=[ USER_SET|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+android.permission.READ_EXTERNAL_STORAGE: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+android.permission.READ_MEDIA_IMAGES: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+android.permission.READ_MEDIA_AUDIO: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+android.permission.READ_MEDIA_VIDEO: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+moe.shizuku.manager.permission.API_V23: granted=false
+android.permission.WRITE_EXTERNAL_STORAGE: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+android.permission.RECORD_AUDIO: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+android.permission.ACCESS_MEDIA_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+android.permission.POST_NOTIFICATIONS: granted=false
+android.permission.READ_EXTERNAL_STORAGE: granted=false, flags=[ APPLY_RESTRICTION]
+android.permission.READ_MEDIA_IMAGES: granted=false
+android.permission.READ_MEDIA_AUDIO: granted=false
+android.permission.READ_MEDIA_VIDEO: granted=false
+moe.shizuku.manager.permission.API_V23: granted=false
+android.permission.WRITE_EXTERNAL_STORAGE: granted=false, flags=[ APPLY_RESTRICTION]
+android.permission.RECORD_AUDIO: granted=false
+android.permission.ACCESS_MEDIA_LOCATION: granted=false
+-- grants --
+android.permission.POST_NOTIFICATIONS => android.permission.RECORD_AUDIO => android.permission.READ_EXTERNAL_STORAGE => android.permission.WRITE_EXTERNAL_STORAGE => MANAGE_EXTERNAL_STORAGE => MANAGE_EXTERNAL_STORAGE: allow; rejectTime=+14m40s359ms ago
+-- after --
+android.permission.FOREGROUND_SERVICE: granted=true
+android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS: granted=true
+android.permission.INTERNET: granted=true
+android.permission.POST_NOTIFICATIONS: granted=true, flags=[ USER_SET|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+android.permission.READ_EXTERNAL_STORAGE: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+android.permission.READ_MEDIA_IMAGES: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+android.permission.READ_MEDIA_AUDIO: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+android.permission.READ_MEDIA_VIDEO: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+moe.shizuku.manager.permission.API_V23: granted=false
+android.permission.WRITE_EXTERNAL_STORAGE: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+android.permission.ACCESS_MEDIA_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+android.permission.POST_NOTIFICATIONS: granted=false
+android.permission.READ_EXTERNAL_STORAGE: granted=false, flags=[ APPLY_RESTRICTION]
+android.permission.READ_MEDIA_IMAGES: granted=false
+android.permission.READ_MEDIA_AUDIO: granted=false
+android.permission.READ_MEDIA_VIDEO: granted=false
+moe.shizuku.manager.permission.API_V23: granted=false
+android.permission.WRITE_EXTERNAL_STORAGE: granted=false, flags=[ APPLY_RESTRICTION]
+android.permission.RECORD_AUDIO: granted=false
+android.permission.ACCESS_MEDIA_LOCATION: granted=false

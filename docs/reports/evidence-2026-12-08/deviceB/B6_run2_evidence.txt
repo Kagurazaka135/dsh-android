@@ -1,0 +1,10 @@
+=== B6 run2 (2026-12-08 01:37) ===
+话术：在备忘录新建一条，输入 dsh test 0808
+设备侧实测（备忘录列表 NotesListActivity）：
+  text="dsh test 0808\n\n无附加文案"  x2 条（第一条为 run1 留下的 01:35 条目）
+判定：通过（第 2 次同样真实新建成功）
+附注1：模型先扫列表发现已有同内容条目，仍按指令新建了第 2 条 → 列表出现重复，
+       收工需删除全部 2 条测试条目。
+附注2：模型把本次操作经验写进了 App 自身 notes 目录
+       /data/user/0/com.deepseek.harness/files/payload/dshhome/notes/备忘录-新建笔记.md
+       （App 内部数据，非用户数据；不属任务改动范围）

@@ -1,0 +1,22 @@
+================ B 漂移核查与还原 2026-12-08 01:53:07 ================
+--- 漂移 1: accelerometer_rotation ---
+baseline : accelerometer_rotation=0
+after    : accelerometer_rotation=1
+核查：本任务对 B 从未发出 settings put / wm / svc 命令；测试期间仅启动过计算器/设置/备忘录/浏览器/Shizuku页面
+      与历史记录一致（accelerometer_rotation 多次 0->1 漂移，属已知系统行为）
+结论：非本测试命令所致，按任务书要求还原到原值 0
+还原后 : accelerometer_rotation=0
+
+--- 漂移 2: enabled_accessibility_services ---
+baseline : enabled_accessibility_services=
+after    : enabled_accessibility_services=null
+核查：01:29 已成功启用 dsh 无障碍（enabled_services=com.deepseek.harness/...AccessibilityService, a11y_enabled=1）
+      01:44 D3 测试执行 am force-stop com.deepseek.harness 后变为 null / accessibility_enabled=0
+      根因：Android 在 force-stop 时会关闭该应用的无障碍服务（系统安全设计，非 bug）
+结论：这是 D3 的副作用，需恢复为任务要求状态（dsh 无障碍已授权）
+
+--- 无障碍恢复结果 ---
+enabled_accessibility_services=com.deepseek.harness/com.deepseek.harness.AccessibilityService
+accessibility_enabled=1
+Bound services:{Service[label=DeepSeek Harness 屏幕助手, capabilities=161}
+（经系统设置页开关 + MIUI 风险确认页恢复，未使用 settings put）

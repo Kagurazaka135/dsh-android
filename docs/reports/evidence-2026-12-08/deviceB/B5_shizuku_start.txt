@@ -1,0 +1,38 @@
+=== B 启动 Shizuku server 2026-12-08 02:21:21 ===
+info: start.sh begin
+info: attempt to copy starter from /storage/emulated/0/Android/data/moe.shizuku.privileged.api/starter to /data/local/tmp/shizuku_starter
+info: exec /data/local/tmp/shizuku_starter
+info: starter begin
+info: killing old process...
+info: apk path is /data/app/~~FHjeq4R9-mxYQ5VpoATOMg==/moe.shizuku.privileged.api-zt7ovTaWPYELEyUS0DxtYg==/base.apk
+info: starting server...
+info: shizuku_starter exit with 0
+--- 进程 ---
+info: start.sh begin
+info: attempt to copy starter from /storage/emulated/0/Android/data/moe.shizuku.privileged.api/starter to /data/local/tmp/shizuku_starter
+info: exec /data/local/tmp/shizuku_starter
+info: starter begin
+info: killing old process...
+info: apk path is /data/app/~~FHjeq4R9-mxYQ5VpoATOMg==/moe.shizuku.privileged.api-zt7ovTaWPYELEyUS0DxtYg==/base.apk
+info: starting server...
+info: shizuku_starter exit with 0
+--- logcat (Shizuku/starter) ---
+12-08 02:21:45.587 D/Shizuku (13723): applet shizuku_starter
+12-08 02:21:45.647 D/Shizuku (13723): start_server
+12-08 02:21:45.648 D/Shizuku (13728): child
+12-08 02:21:45.648 D/Shizuku (13728): exec app_process
+12-08 02:21:45.698 W/app_process(13728): type=1400 audit(0.0:37145): avc: denied { read } for name="u:object_r:vendor_audio_prop:s0" dev="tmpfs" ino=15405 scontext=u:r:shell:s0 tcontext=u:object_r:vendor_audio_prop:s0 tclass=file permissive=0
+12-08 02:21:45.698 W/app_process(13728): type=1400 audit(0.0:37146): avc: denied { read } for name="u:object_r:vendor_audio_prop:s0" dev="tmpfs" ino=15405 scontext=u:r:shell:s0 tcontext=u:object_r:vendor_audio_prop:s0 tclass=file permissive=0
+12-08 02:21:45.702 W/app_process(13728): type=1400 audit(0.0:37147): avc: denied { read } for name="u:object_r:vendor_audio_prop:s0" dev="tmpfs" ino=15405 scontext=u:r:shell:s0 tcontext=u:object_r:vendor_audio_prop:s0 tclass=file permissive=0
+12-08 02:21:45.702 W/app_process(13728): type=1400 audit(0.0:37148): avc: denied { read } for name="u:object_r:vendor_audio_prop:s0" dev="tmpfs" ino=15405 scontext=u:r:shell:s0 tcontext=u:object_r:vendor_audio_prop:s0 tclass=file permissive=0
+12-08 02:21:45.702 W/app_process(13728): type=1400 audit(0.0:37149): avc: denied { read } for name="u:object_r:vendor_audio_prop:s0" dev="tmpfs" ino=15405 scontext=u:r:shell:s0 tcontext=u:object_r:vendor_audio_prop:s0 tclass=file permissive=0
+12-08 02:21:45.777 D/shizuku_server(13728): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-08 02:21:45.777 D/shizuku_server(13728): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt70l.dat
+12-08 02:21:45.800 D/AndroidRuntime(13728): Calling main entry rikka.shizuku.server.ShizukuService
+12-08 02:21:45.806 E/AndroidRuntime(13728): java.lang.UnsatisfiedLinkError: dlopen failed: library "/data/app/~~FHjeq4R9-mxYQ5VpoATOMg==/moe.shizuku.privileged.api-zt7ovTaWPYELEyUS0DxtYg==/base.apk!/lib/arm64-v8a/librish.so" not found
+12-08 02:21:45.806 E/AndroidRuntime(13728): 	at rikka.shizuku.xh.I(SourceFile:30)
+12-08 02:21:45.806 E/AndroidRuntime(13728): 	at rikka.shizuku.an.<init>(SourceFile:15)
+12-08 02:21:45.806 E/AndroidRuntime(13728): 	at rikka.shizuku.server.ShizukuService.<init>(SourceFile:1)
+12-08 02:21:45.806 E/AndroidRuntime(13728): 	at rikka.shizuku.server.ShizukuService.main(SourceFile:20)
+12-08 02:21:47.230 W/VsreenBridge( 7714): 无 Shizuku 授权（binder 未就绪），稍后自动重试——请确认 Shizuku 服务在运行且已授权本应用
+--- 进程复查 ---

@@ -1,0 +1,8 @@
+text="设置"
+text="我的设备"
+text="WLAN"
+text="干饭人の网"
+text="蓝牙"
+text="已开启"
+text="个人热点"
+text="已关闭"

@@ -1,0 +1,25 @@
+=== 无线调试路线结论 2026-12-08 02:30:17 ===
+1. 磁贴单击：无反应（状态不变）
+2. 磁贴长按：成功弹出系统级确认框（com.android.systemui.wifi.WifiDebuggingActivity）
+   弹窗内容：'要允许通过此网络进行无线调试吗？' SSID=干饭人の网
+3. 点确定后：adb_wifi_enabled 仍为 0；5555 端口拒绝连接；mDNS 无广播
+4. cmd adb is-wifi-supported=true，但 MIUI 的 Settings 无 WirelessDebugging Activity（3 个 AOSP 类名全 Error type 3）
+结论：MIUI 14（Android 13）阉割了无线调试的实际启用路径——UI 留了个弹窗壳，底层没接上。
+
+=== 更根本的：无线调试路线即使成功也救不了 Shizuku ===
+starter 二进制里写死：-Dshizuku.library.path=%s  和  %s!/lib/%s
+=> 无论 server 由谁拉起（USB adb / 无线 adb / root），它加载 native 库的路径始终是 APK 内路径。
+=> APK 内 librish.so 是 Defl:N 压缩，dlopen 无法 mmap => 必然崩。
+=> 无线调试这条路在原理上绕不过这个限制。
+
+=== 设备状态变更：无线调试 ===
+改动：global adb_wifi_enabled 尝试 0->1（settings put 被系统 observer 立即改回 0）
+磁贴：已加入 QS 列表（secure sysui_qs_tiles 新增 custom(...WirelessDebugging)）
+当前值：
+adb_wifi_enabled=0
+
+=== 无线调试还原复核 2026-12-08 02:30:26 ===
+adb_wifi_enabled=0
+sysui_qs_tiles 含 WirelessDebugging: 0
+0
+=> 均回到原值（0 / 不含）

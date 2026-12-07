@@ -1,0 +1,2 @@
+=== B3 run2 evidence 2026-12-08 01:33:35 ===
+  mCurrentFocus=Window{a5a2064 u0 com.android.settings/com.android.settings.MiuiSettings}

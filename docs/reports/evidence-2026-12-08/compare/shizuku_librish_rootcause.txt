@@ -1,0 +1,85 @@
+=== Shizuku librish.so 加载失败根因排查 2026-12-08 02:22:12 ===
+===== A =====
+-- extractNativeLibs 标志 --
+    extractNativeLibs=true
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+-- APK 里 librish.so 是否被压缩（stored=0 未压缩/可 mmap）--
+   16384  Defl:N     6925  58% 1981-01-01 01:01 25873679  lib/x86_64/libshizuku.so
+   21512  Defl:N     8654  60% 1981-01-01 01:01 2a9e5b59  lib/arm64-v8a/librish.so
+   13876  Defl:N     6622  52% 1981-01-01 01:01 036a4196  lib/x86/libshizuku.so
+   12980  Defl:N     6535  50% 1981-01-01 01:01 16c7d689  lib/armeabi-v7a/librish.so
+-- nativeLibraryDir --
+    legacyNativeLibraryDir=/data/app/~~Q5PCb7kM8GH63mzLd4CyJQ==/moe.shizuku.privileged.api-gqFtQb5IO3VDKNccOSj6nw==/lib
+-- 实际解出的 so --
+total 88
+drwxr-xr-x    2 root   root        27 2009-01-01 08:00 acct
+drwxr-xr-x   81 root   root      1660 1970-01-07 08:12 apex
+lrw-r--r--    1 root   root        11 2009-01-01 08:00 bin -> /system/bin
+drwxr-xr-x   11 root   root       260 1970-01-07 08:11 bootstrap-apex
+
+===== B =====
+-- extractNativeLibs 标志 --
+    extractNativeLibs=true
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+-- APK 里 librish.so 是否被压缩（stored=0 未压缩/可 mmap）--
+   16384  Defl:N     6925  58% 1981-01-01 01:01 25873679  lib/x86_64/libshizuku.so
+   21512  Defl:N     8654  60% 1981-01-01 01:01 2a9e5b59  lib/arm64-v8a/librish.so
+   13876  Defl:N     6622  52% 1981-01-01 01:01 036a4196  lib/x86/libshizuku.so
+   12980  Defl:N     6535  50% 1981-01-01 01:01 16c7d689  lib/armeabi-v7a/librish.so
+-- nativeLibraryDir --
+    legacyNativeLibraryDir=/data/app/~~FHjeq4R9-mxYQ5VpoATOMg==/moe.shizuku.privileged.api-zt7ovTaWPYELEyUS0DxtYg==/lib
+-- 实际解出的 so --
+total 84
+drwxr-xr-x   2 root   root       4096 2009-01-01 08:00 acct
+drwxr-xr-x  57 root   root       1200 1970-01-07 19:33 apex
+lrw-r--r--   1 root   root         11 2009-01-01 08:00 bin -> /system/bin
+lrw-r--r--   1 root   root         50 2009-01-01 08:00 bugreports -> /data/user_de/0/com.android.shell/files/bugreports
+
+=== 解压出的 native 库检查 ===
+===== A =====
+ls: /data/app/Q5PCb7kM8GH63mzLd4CyJQ==/moe.shizuku.privileged.api-gqFtQb5IO3VDKNccOSj6nw==/lib/arm64/: No such file or directory
+===== B =====
+ls: /data/app/FHjeq4R9-mxYQ5VpoATOMg==/moe.shizuku.privileged.api-zt7ovTaWPYELEyUS0DxtYg==/lib/arm64/: No such file or directory
+
+=== 关键：APK 内 .so 是否压缩（Defl = 压缩，无法直接 mmap；Stored = 未压缩，可 mmap）===
+--- A ---
+   21512  Defl:N     8654  60% 1981-01-01 01:01 2a9e5b59  lib/arm64-v8a/librish.so
+--- B ---
+   21512  Defl:N     8654  60% 1981-01-01 01:01 2a9e5b59  lib/arm64-v8a/librish.so
+
+=== B 的 lib 目录是否真的不存在 ===
+total 9
+drwxr-xr-x 3 system system 3488 2026-12-01 01:34 .
+drwxrwxr-x 4 system system 3488 2026-12-01 01:34 ..
+drwxr-xr-x 2 system system 3488 2026-12-01 01:34 arm64
+
+=== B 的 lib/arm64 内容 ===
+total 136
+-rwxr-xr-x 1 system system 90792 1981-01-01 01:01 libadb.so
+-rwxr-xr-x 1 system system 21512 1981-01-01 01:01 librish.so
+-rwxr-xr-x 1 system system 16680 1981-01-01 01:01 libshizuku.so
+
+=== A 的 lib/arm64 内容（对照，已知有 so）===
+total 136
+-rwxr-xr-x 1 system system 90792 1981-01-01 01:01 libadb.so
+-rwxr-xr-x 1 system system 21512 1981-01-01 01:01 librish.so
+-rwxr-xr-x 1 system system 16680 1981-01-01 01:01 libshizuku.so
+
+=== starter 行为验证：能否直接以 lib 目录为 LD_LIBRARY_PATH 启动 ===
+（这是诊断，不是修复；只为确认根因是 library path 而非文件缺失）
+lib 目录存在: YES
+APK 内 lib 解压到目录后 ELF 校验: 0000000 177   E   L   F
+
+=== starter 的 cmdline（从源码行为推断）===
+报错 'base.apk!/lib/arm64-v8a/librish.so' 说明 ShizukuService 的 ClassLoader 使用了
+APK zip 内路径解析 native lib，而 APK 内存放的是 Defl(压缩) so -> dlopen 必然失败
+
+=== 清理 starter 临时文件 2026-12-08 02:22:55 ===
+A /data/local/tmp 清理前: appops dalvik-cache dsh-cookies.txt dsh-root.html fpsmonitor shizuku shizuku_starter u4.xml ui.xml ui2.xml ui3.xml vscreen.log vscreen_shizuku.jar  | 清理后: appops dalvik-cache dsh-cookies.txt dsh-root.html fpsmonitor shizuku u4.xml ui.xml ui2.xml ui3.xml vscreen.log vscreen_shizuku.jar 
+B /data/local/tmp 清理前: dalvik-cache shizuku shizuku_starter  | 清理后: dalvik-cache shizuku 
+
+=== 确认无 Shizuku server 残留 ===
+A: 21033 u0_a335      moe.shizuku.privileged.api (以上应只剩 moe.shizuku.privileged.api manager 进程或无)
+B: (以上应只剩 moe.shizuku.privileged.api manager 进程或无)

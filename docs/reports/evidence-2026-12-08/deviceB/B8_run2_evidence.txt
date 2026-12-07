@@ -1,0 +1,16 @@
+=== B8 run2 evidence 2026-12-08 01:39:15 ===
+-- focus --
+  mCurrentFocus=Window{a5a2064 u0 com.android.settings/com.android.settings.MiuiSettings}
+-- after nodes --
+text="设置"
+text="WLAN"
+text="干饭人の网"
+text="蓝牙"
+text="已开启"
+text="个人热点"
+text="已关闭"
+text="VPN"
+text="连接与共享"
+text="壁纸与个性化"
+-- 模型自述的关键发现 --
+android_scroll 返回成功但界面实际没动；改用 android_swipe (0.5,0.8)->(0.5,0.3) 才滚成

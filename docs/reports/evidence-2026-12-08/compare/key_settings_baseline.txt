@@ -1,0 +1,11 @@
+== 关键三键 baseline 2026-12-08 ==
+[deviceA A-0001-SERIAL]
+accelerometer_rotation=0
+stay_on_while_plugged_in=0
+screen_brightness=36
+screen_off_timeout=600000
+[deviceB B-0002-SERIAL]
+accelerometer_rotation=0
+stay_on_while_plugged_in=0
+screen_brightness=45
+screen_off_timeout=600000

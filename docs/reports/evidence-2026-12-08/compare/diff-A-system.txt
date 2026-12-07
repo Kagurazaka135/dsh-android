@@ -1,0 +1,8 @@
+267c267
+< is_custom_shortcut_effective=1
+---
+> is_custom_shortcut_effective=0
+707c707
+< wifi_channel_utilization=5
+---
+> wifi_channel_utilization=26

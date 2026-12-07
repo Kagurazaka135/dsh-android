@@ -1,0 +1,15 @@
+=== A 无障碍最终状态 2026-12-08 02:15:34 ===
+enabled_accessibility_services=cn.litiaotiao.app/com.litiaotiao.app.LttService
+accessibility_enabled=1
+--- bound services ---
+     Bound services:{Service[label=❤️️李跳跳·new, feedbackType[FEEDBACK_SPOKEN], capabilities=33, eventTypes=[TYPE_VIEW_CLICKED, TYPE_WINDOW_STATE_CHANGED, TYPE_WINDOWS_CHANGED], notificationTimeout=88, requestA11yBtn=false]}
+--- 与原值比对 ---
+enabled_accessibility_services=cn.litiaotiao.app/com.litiaotiao.app.LttService
+
+还原方式说明：
+- 测试期追加 dsh 屏幕助手后，D3 的 `am force-stop com.deepseek.harness` 触发了 Android 的安全机制，
+  自动把 dsh 的无障碍服务从 enabled 列表移除（与 B 侧同一现象，见任务书 §9 坑 8）。
+- 因此收工时已天然回到原值，无需手动关闭；已用 settings get + dumpsys 双重复核：
+  enabled_accessibility_services = cn.litiaotiao.app/com.litiaotiao.app.LttService  ← 与 baseline 完全一致
+  Bound services = 只有李跳跳
+- 李跳跳全程未受影响。

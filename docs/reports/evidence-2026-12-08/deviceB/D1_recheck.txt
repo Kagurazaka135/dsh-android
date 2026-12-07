@@ -1,0 +1,31 @@
+=== D1 复测：懒创建验证 2026-12-08 01:54:15 ===
+-- 时间线 --
+01:43 baseline 期间: 只有 dsh_engine, dsh_voice
+01:53 悬浮窗授权 + App 重启后:
+mImportance=3
+	mImportance=4
+mImportance=3
+	mImportance=5
+mImportance=3
+	mImportance=3
+mImportance=3
+	mImportance=3
+mImportance=2
+	mImportance=2
+mId='dsh_overlay'
+	mImportance=2
+mId='dsh_overlay'
+	mImportance=2
+mId='dsh_engine'
+	mImportance=2
+
+-- A 仍然 --
+mId='dsh_ai_notify'
+mId='dsh_engine'
+mId='dsh_overlay'
+mId='dsh_voice'
+
+结论：
+- dsh_overlay 在 B 上「授权悬浮窗 + App 运行」后自动出现 => 证实渠道是懒创建（用到才建）
+- dsh_ai_notify 在 B 上仍未出现 => 该渠道需触发「AI 主动通知」路径才创建；B 本次未触发
+- => D1 的渠道数量差异是「使用历史」差异，不是 APK/ROM 能力差异，应从差异结论表移除

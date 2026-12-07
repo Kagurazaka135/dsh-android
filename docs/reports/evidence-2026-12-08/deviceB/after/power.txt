@@ -1,0 +1,2418 @@
+POWER MANAGER (dumpsys power)
+
+Power Manager State:
+  Settings power_manager_constants:
+    no_cached_wake_locks=true
+  mDirty=0x0
+  mWakefulness=Awake
+  mWakefulnessChanging=false
+  mIsPowered=true
+  mPlugType=1
+  mBatteryLevel=92
+  mBatteryLevelWhenDreamStarted=84
+  mDockState=0
+  mStayOn=false
+  mProximityPositive=false
+  mBootCompleted=true
+  mSystemReady=true
+  mEnhancedDischargeTimeElapsed=0
+  mLastEnhancedDischargeTimeUpdatedElapsed=0
+  mEnhancedDischargePredictionIsPersonalized=false
+  mHalAutoSuspendModeEnabled=false
+  mHalInteractiveModeEnabled=true
+  mWakeLockSummary=0x0
+  mNotifyLongScheduled=+57s49ms
+  mNotifyLongDispatched=-3s7ms
+  mNotifyLongNextCheck=(none)
+  mRequestWaitForNegativeProximity=false
+  mInterceptedPowerKeyForProximity=false
+  mSandmanScheduled=false
+  mBatteryLevelLow=false
+  mLightDeviceIdleMode=false
+  mDeviceIdleMode=false
+  mDeviceIdleWhitelist=[1000, 1001, 2000, 6101, 6102, 10069, 10070, 10073, 10109, 10112, 10114, 10123, 10125, 10127, 10128, 10129, 10130, 10131, 10132, 10147, 10152, 10154, 10156, 10160, 10162, 10172, 10173, 10178, 10181, 10183, 10184, 10190, 10191, 10196, 10197, 10199, 10201, 10203, 10220, 10234, 10235, 10237, 10239, 10240, 10254, 10255, 10260, 10264, 10280, 10309, 10345, 10427]
+  mDeviceIdleTempWhitelist=[]
+  mLowPowerStandbyActive=false
+  mLastWakeTime=3999589 (2586238 ms ago)
+  mLastSleepTime=3970151 (2615676 ms ago)
+  mLastSleepReason=timeout
+  mLastInteractivePowerHintTime=6187770 (398057 ms ago)
+  mLastScreenBrightnessBoostTime=0 (6585827 ms ago)
+  mScreenBrightnessBoostInProgress=false
+  mHoldingWakeLockSuspendBlocker=false
+  mHoldingDisplaySuspendBlocker=true
+  mLastFlipTime=0
+  mIsFaceDown=false
+
+Settings and Configuration:
+  mDecoupleHalAutoSuspendModeFromDisplayConfig=true
+  mDecoupleHalInteractiveModeFromDisplayConfig=false
+  mWakeUpWhenPluggedOrUnpluggedConfig=true
+  mWakeUpWhenPluggedOrUnpluggedInTheaterModeConfig=false
+  mTheaterModeEnabled=false
+  mSuspendWhenScreenOffDueToProximityConfig=false
+  mDreamsSupportedConfig=true
+  mDreamsEnabledByDefaultConfig=true
+  mDreamsActivatedOnSleepByDefaultConfig=false
+  mDreamsActivatedOnDockByDefaultConfig=true
+  mDreamsEnabledOnBatteryConfig=false
+  mDreamsBatteryLevelMinimumWhenPoweredConfig=-1
+  mDreamsBatteryLevelMinimumWhenNotPoweredConfig=15
+  mDreamsBatteryLevelDrainCutoffConfig=5
+  mDreamsEnabledSetting=true
+  mDreamsActivateOnSleepSetting=false
+  mDreamsActivateOnDockSetting=true
+  mDozeAfterScreenOff=true
+  mMinimumScreenOffTimeoutConfig=6000
+  mMaximumScreenDimDurationConfig=18000
+  mMaximumScreenDimRatioConfig=0.29999995
+  mAttentiveTimeoutConfig=-1
+  mAttentiveTimeoutSetting=-1
+  mAttentiveWarningDurationConfig=30000
+  mScreenOffTimeoutSetting=600000
+  mSleepTimeoutSetting=-1
+  mMaximumScreenOffTimeoutFromDeviceAdmin=9223372036854775807 (enforced=false)
+  mStayOnWhilePluggedInSetting=0
+  mScreenBrightnessModeSetting=1
+  mScreenBrightnessOverrideFromWindowManager=NaN
+  mUserActivityTimeoutOverrideFromWindowManager=-1
+  mUserInactiveOverrideFromWindowManager=false
+  mDozeScreenStateOverrideFromDreamManager=4
+  mDrawWakeLockOverrideFromSidekick=false
+  mDozeScreenBrightnessOverrideFromDreamManager=255
+  mScreenBrightnessMinimum=0.001709819
+  mScreenBrightnessMaximum=1.0
+  mScreenBrightnessDefault=0.14973131
+  mDoubleTapWakeEnabled=false
+  mIsVrModeEnabled=false
+  mForegroundProfile=0
+  mUserId=0
+
+Attentive timeout: -1 ms
+Sleep timeout: -1 ms
+Screen off timeout: 600000 ms
+Screen dim duration: 18000 ms
+mScreenProjectionEnabled: false
+mHangUpEnabled: false
+mSynergyModeEnable: false
+mSituatedDimmingDueToSynergy: false
+mLastRequestDimmingTime: 0
+mPendingSetDirtyDueToRequestDimming: false
+mUserActivityTimeoutOverrideFromMirrorManager: -1
+mBeingHangUp: false
+mDisableRotationDueToHangUp: false
+
+UID states (changing=false changed=false):
+  UID 1000:   ACTIVE  count=0 state=0
+  UID 1001:   ACTIVE  count=0 state=0
+  UID 1002:   ACTIVE  count=0 state=0
+  UID 1027:   ACTIVE  count=0 state=0
+  UID 1068:   ACTIVE  count=0 state=0
+  UID 6102: INACTIVE  count=0 state=19
+  UID 6110:   ACTIVE  count=0 state=0
+  UID u0a65:   ACTIVE  count=0 state=0
+  UID u0a66: INACTIVE  count=0 state=19
+  UID u0a69:   ACTIVE  count=0 state=4
+  UID u0a92: INACTIVE  count=0 state=19
+  UID u0a98:   ACTIVE  count=0 state=0
+  UID u0a99:   ACTIVE  count=0 state=0
+  UID u0a100:   ACTIVE  count=0 state=0
+  UID u0a103:   ACTIVE  count=0 state=0
+  UID u0a105:   ACTIVE  count=0 state=0
+  UID u0a109: INACTIVE  count=0 state=19
+  UID u0a114:   ACTIVE  count=0 state=5
+  UID u0a121:   ACTIVE  count=0 state=15
+  UID u0a122:   ACTIVE  count=0 state=5
+  UID u0a127:   ACTIVE  count=0 state=5
+  UID u0a128: INACTIVE  count=0 state=19
+  UID u0a135:   ACTIVE  count=0 state=0
+  UID u0a139: INACTIVE  count=0 state=16
+  UID u0a142: INACTIVE  count=0 state=19
+  UID u0a152: INACTIVE  count=0 state=19
+  UID u0a154:   ACTIVE  count=0 state=5
+  UID u0a160: INACTIVE  count=0 state=8
+  UID u0a166: INACTIVE  count=0 state=19
+  UID u0a167:   ACTIVE  count=0 state=0
+  UID u0a169: INACTIVE  count=0 state=19
+  UID u0a171:   ACTIVE  count=0 state=5
+  UID u0a173: INACTIVE  count=0 state=8
+  UID u0a178: INACTIVE  count=0 state=19
+  UID u0a181:   ACTIVE  count=0 state=4
+  UID u0a183:   ACTIVE  count=0 state=6
+  UID u0a190:   ACTIVE  count=0 state=4
+  UID u0a191: INACTIVE  count=0 state=10
+  UID u0a194:   ACTIVE  count=0 state=0
+  UID u0a196:   ACTIVE  count=0 state=0
+  UID u0a199: INACTIVE  count=0 state=8
+  UID u0a201:   ACTIVE  count=0 state=0
+  UID u0a204:   ACTIVE  count=0 state=6
+  UID u0a208:   ACTIVE  count=0 state=6
+  UID u0a212:   ACTIVE  count=0 state=0
+  UID u0a216:   ACTIVE  count=0 state=0
+  UID u0a224:   ACTIVE  count=0 state=0
+  UID u0a228:   ACTIVE  count=0 state=5
+  UID u0a236: INACTIVE  count=0 state=16
+  UID u0a239:   ACTIVE  count=0 state=6
+  UID u0a243:   ACTIVE  count=0 state=4
+  UID u0a254: INACTIVE  count=0 state=16
+  UID u0a255: INACTIVE  count=0 state=10
+  UID u0a261: INACTIVE  count=0 state=16
+  UID u0a264:   ACTIVE  count=0 state=2
+  UID u0a309:   ACTIVE  count=0 state=5
+  UID u0a345: INACTIVE  count=0 state=10
+  UID u0a357: INACTIVE  count=0 state=19
+  UID u0i15: INACTIVE  count=0 state=17
+  UID u0i17:   ACTIVE  count=0 state=3
+  UID u999a114:   ACTIVE  count=0 state=10
+
+Looper state:
+  Looper (PowerManagerService, tid 60) {6b2af5a}
+    Message 0: { when=+286ms what=1 target=com.android.server.display.AutomaticBrightnessController$AutomaticBrightnessHandler }
+    Message 1: { when=+352ms what=0 target=com.android.server.display.DualSensorPolicy$DualSensorPolicyHandler }
+    Message 2: { when=+57s48ms what=4 target=android.os.Handler }
+    Message 3: { when=+3m3s942ms what=1 target=android.os.Handler }
+    (Total messages: 4, polling=true, quitting=false)
+    Dump time: 2026-12-08 01:52:47.118 GMT+08:00
+    Package: system_server
+    Current looper: Looper (PowerManagerService, tid=2094)
+    History of long time messages on Looper (PowerManagerService, tid=2094):
+
+
+Wake Locks: size=0
+
+Suspend Blockers: size=5
+  PowerManagerService.Booting: ref count=0 []
+  PowerManagerService.WakeLocks: ref count=0 []
+  PowerManagerService.Display: ref count=1 [holding display: (12-08 01:09:40.886)]
+  PowerManagerService.Broadcasts: ref count=0 []
+  PowerManagerService.WirelessChargerDetector: ref count=0 []
+
+Display Power: com.android.server.power.PowerManagerService$1@51e458b
+
+Battery saving stats:
+  Battery Saver is currently: OFF
+    Times full enabled: 0
+    Times adaptive enabled: 0
+  
+  Drain stats:
+                     Battery saver OFF                          ON
+  NonDoze NonIntr:     57m     38mAh(  1%)     40.4mAh/h          0m      0mAh(  0%)      0.0mAh/h
+             Intr:      9m     92mAh(  2%)    603.0mAh/h          0m      0mAh(  0%)      0.0mAh/h
+  Deep    NonIntr:   1103m    440mAh( 10%)     24.0mAh/h          0m      0mAh(  0%)      0.0mAh/h
+             Intr:      0m      1mAh(  0%)   1283.7mAh/h          0m      0mAh(  0%)      0.0mAh/h
+  Light   NonIntr:    104m     57mAh(  1%)     33.0mAh/h          0m      0mAh(  0%)      0.0mAh/h
+             Intr:      0m      0mAh(  0%)      0.0mAh/h          0m      0mAh(  0%)      0.0mAh/h
+
+Battery saver policy (*NOTE* they only apply when battery saver is ON):
+  Settings: battery_saver_constants
+    value: 
+  Settings: (overlay)
+    value: 
+  DeviceConfig: battery_saver
+    location_mode: 
+  mAccessibilityEnabled=false
+  mAutomotiveProjectionActive=false
+  mPolicyLevel=0
+  
+  Policy 'default full'
+    advertise_is_enabled=true
+    disable_vibration=true
+    disable_animation=false
+    defer_full_backup=true
+    defer_keyvalue_backup=true
+    enable_firewall=true
+    enable_datasaver=false
+    disable_launch_boost=true
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=0.5
+    location_mode=3
+    force_all_apps_standby=true
+    force_background_check=true
+    disable_optional_sensors=true
+    disable_aod=true
+    soundtrigger_mode=1
+    enable_quick_doze=true
+    enable_night_mode=true
+  
+  Policy 'current full'
+    advertise_is_enabled=true
+    disable_vibration=true
+    disable_animation=false
+    defer_full_backup=true
+    defer_keyvalue_backup=true
+    enable_firewall=true
+    enable_datasaver=false
+    disable_launch_boost=true
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=0.5
+    location_mode=3
+    force_all_apps_standby=true
+    force_background_check=true
+    disable_optional_sensors=true
+    disable_aod=true
+    soundtrigger_mode=1
+    enable_quick_doze=true
+    enable_night_mode=true
+  
+  Policy 'default adaptive'
+    advertise_is_enabled=false
+    disable_vibration=false
+    disable_animation=false
+    defer_full_backup=false
+    defer_keyvalue_backup=false
+    enable_firewall=false
+    enable_datasaver=false
+    disable_launch_boost=false
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=1.0
+    location_mode=0
+    force_all_apps_standby=false
+    force_background_check=false
+    disable_optional_sensors=false
+    disable_aod=false
+    soundtrigger_mode=0
+    enable_quick_doze=false
+    enable_night_mode=false
+  
+  Policy 'current adaptive'
+    advertise_is_enabled=false
+    disable_vibration=false
+    disable_animation=false
+    defer_full_backup=false
+    defer_keyvalue_backup=false
+    enable_firewall=false
+    enable_datasaver=false
+    disable_launch_boost=false
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=1.0
+    location_mode=0
+    force_all_apps_standby=false
+    force_background_check=false
+    disable_optional_sensors=false
+    disable_aod=false
+    soundtrigger_mode=0
+    enable_quick_doze=false
+    enable_night_mode=false
+  
+  Policy 'effective'
+    advertise_is_enabled=false
+    disable_vibration=false
+    disable_animation=false
+    defer_full_backup=false
+    defer_keyvalue_backup=false
+    enable_firewall=false
+    enable_datasaver=false
+    disable_launch_boost=false
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=1.0
+    location_mode=0
+    force_all_apps_standby=false
+    force_background_check=false
+    disable_optional_sensors=false
+    disable_aod=false
+    soundtrigger_mode=0
+    enable_quick_doze=false
+    enable_night_mode=false
+
+Battery saver state machine:
+  Enabled=false
+    full=false
+    adaptive=false
+  mState=1
+  mLastChangedIntReason=0
+  mLastChangedStrReason=null
+  mBootCompleted=true
+  mSettingsLoaded=true
+  mBatteryStatusSet=true
+  mIsPowered=true
+  mBatteryLevel=92
+  mIsBatteryLevelLow=false
+  mSettingAutomaticBatterySaver=0
+  mSettingBatterySaverEnabled=false
+  mSettingBatterySaverEnabledSticky=false
+  mSettingBatterySaverStickyAutoDisableEnabled=true
+  mSettingBatterySaverStickyAutoDisableThreshold=90
+  mSettingBatterySaverTriggerThreshold=0
+  mBatterySaverStickyBehaviourDisabled=false
+  mDynamicPowerSavingsDefaultDisableThreshold=80
+  mDynamicPowerSavingsDisableThreshold=80
+  mDynamicPowerSavingsEnableBatterySaver=false
+  mLastAdaptiveBatterySaverChangedExternallyElapsed=0
+AttentionDetector:
+ mIsSettingEnabled=true
+ mMaxExtensionMillis=900000
+ mPreDimCheckDurationMillis=2000
+ mEffectivePostDimTimeout=0
+ mLastUserActivityTime(excludingAttention)=6187770
+ mAttentionServiceSupported=false
+ mRequested=false
+
+Profile power states: size=0
+Display Group User Activity:
+  displayGroupId=0
+  userActivitySummary=0x1
+  lastUserActivityTime=6187770 (398060 ms ago)
+  lastUserActivityTimeNoChangeLights=5065210 (1520620 ms ago)
+  mWakeLockSummary=0x0
+
+Wireless Charger Detector State:
+  mGravitySensor={Sensor name="gravity  Non-wakeup", vendor="qualcomm", version=1, type=9, maxRange=156.99008, resolution=0.01, power=0.515, minDelay=5000}
+  mPoweredWirelessly=false
+  mAtRest=false
+  mRestX=0.0, mRestY=0.0, mRestZ=0.0
+  mDetectionInProgress=false
+  mDetectionStartTime=0 (never)
+  mMustUpdateRestPosition=false
+  mTotalSamples=0
+  mMovingSamples=0
+  mFirstSampleX=0.0, mFirstSampleY=0.0, mFirstSampleZ=0.0
+  mLastSampleX=0.0, mLastSampleY=0.0, mLastSampleZ=0.0
+Wake Lock Log
+  12-08 01:14:36.735 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:14:36.750 - 1000 - REL NetworkStats
+  12-08 01:14:38.628 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:14:38.642 - 1000 - REL NetworkStats
+  12-08 01:14:40.440 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:14:40.455 - 1000 - REL NetworkStats
+  12-08 01:14:41.729 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:14:41.730 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:14:42.551 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:14:42.567 - 1000 - REL NetworkStats
+  12-08 01:14:45.049 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:14:45.063 - 1000 - REL NetworkStats
+  12-08 01:14:47.218 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:14:47.233 - 1000 - REL NetworkStats
+  12-08 01:14:49.217 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:14:49.234 - 1000 - REL NetworkStats
+  12-08 01:14:51.265 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:14:51.280 - 1000 - REL NetworkStats
+  12-08 01:14:51.641 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:14:51.648 - 1000 - REL NetworkStats
+  12-08 01:14:53.298 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:14:53.312 - 1000 - REL NetworkStats
+  12-08 01:14:55.208 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:14:55.223 - 1000 - REL NetworkStats
+  12-08 01:14:57.567 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:14:57.582 - 1000 - REL NetworkStats
+  12-08 01:14:59.558 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:14:59.572 - 1000 - REL NetworkStats
+  12-08 01:15:00.002 - 1000 - ACQ *alarm* (partial)
+  12-08 01:15:00.005 - 1000 - REL *alarm*
+  12-08 01:15:01.543 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:01.556 - 1000 - REL NetworkStats
+  12-08 01:15:01.749 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:15:01.751 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:15:03.579 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:03.595 - 1000 - REL NetworkStats
+  12-08 01:15:05.614 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:05.629 - 1000 - REL NetworkStats
+  12-08 01:15:08.595 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:08.609 - 1000 - REL NetworkStats
+  12-08 01:15:10.658 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:10.672 - 1000 - REL NetworkStats
+  12-08 01:15:12.695 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:12.709 - 1000 - REL NetworkStats
+  12-08 01:15:14.719 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:14.734 - 1000 - REL NetworkStats
+  12-08 01:15:16.888 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:16.902 - 1000 - REL NetworkStats
+  12-08 01:15:19.446 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:19.462 - 1000 - REL NetworkStats
+  12-08 01:15:21.284 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:21.298 - 1000 - REL NetworkStats
+  12-08 01:15:21.773 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:15:21.775 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:15:23.321 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:23.335 - 1000 - REL NetworkStats
+  12-08 01:15:25.303 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:25.318 - 1000 - REL NetworkStats
+  12-08 01:15:27.394 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:27.409 - 1000 - REL NetworkStats
+  12-08 01:15:29.075 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:15:29.075 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:15:29.079 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:15:29.098 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:15:30.401 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:30.416 - 1000 - REL NetworkStats
+  12-08 01:15:32.507 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:32.523 - 1000 - REL NetworkStats
+  12-08 01:15:34.666 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:34.679 - 1000 - REL NetworkStats
+  12-08 01:15:36.748 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:36.763 - 1000 - REL NetworkStats
+  12-08 01:15:38.860 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:38.874 - 1000 - REL NetworkStats
+  12-08 01:15:40.058 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:15:40.078 - 1000 - ACQ *job*/m.a/c.x/<REDACTED-ACCT>:android (partial)
+  12-08 01:15:40.079 - 1000 - ACQ *job*/m.a/c.x/<REDACTED-ACCT>:android (partial)
+  12-08 01:15:40.084 - 1000 - REL *job*/m.a/c.x/<REDACTED-ACCT>:android
+  12-08 01:15:40.084 - 1000 - REL SyncLoopWakeLock
+  12-08 01:15:40.084 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:15:40.086 - 1000 - ACQ *job*/m.a/c.x/<REDACTED-ACCT>:android (partial)
+  12-08 01:15:40.087 - 1000 - ACQ *job*/m.a/c.x/<REDACTED-ACCT>:android (partial)
+  12-08 01:15:40.090 - 1000 - REL *job*/m.a/c.x/<REDACTED-ACCT>:android
+  12-08 01:15:40.090 - 1000 - REL SyncLoopWakeLock
+  12-08 01:15:40.090 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:15:40.091 - 1000 - ACQ *sync*/miui.autofill/com.xiaomi/<REDACTED-ACCT> (partial)
+  12-08 01:15:40.097 - 1000 - REL SyncLoopWakeLock
+  12-08 01:15:40.098 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:15:40.098 - 1000 - REL SyncLoopWakeLock
+  12-08 01:15:40.098 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:15:40.098 - 1000 - REL *job*/m.a/c.x/<REDACTED-ACCT>:android
+  12-08 01:15:40.098 - 1000 - REL SyncLoopWakeLock
+  12-08 01:15:40.101 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:15:40.101 - 1000 - REL SyncLoopWakeLock
+  12-08 01:15:40.176 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:15:40.177 - 1000 - REL *job*/m.a/c.x/<REDACTED-ACCT>:android
+  12-08 01:15:40.181 - 1000 - REL *sync*/miui.autofill/com.xiaomi/<REDACTED-ACCT>
+  12-08 01:15:40.187 - 1000 - REL SyncLoopWakeLock
+  12-08 01:15:40.908 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:15:40.909 - 1001 - REL *telephony-radio*
+  12-08 01:15:40.909 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:15:41.007 - 1001 - REL *telephony-radio*
+  12-08 01:15:41.007 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:15:41.007 - 1001 - REL *telephony-radio*
+  12-08 01:15:41.788 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:15:41.790 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:15:42.016 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:42.030 - 1000 - REL NetworkStats
+  12-08 01:15:44.106 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:44.120 - 1000 - REL NetworkStats
+  12-08 01:15:46.327 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:46.343 - 1000 - REL NetworkStats
+  12-08 01:15:51.641 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:15:51.649 - 1000 - REL NetworkStats
+  12-08 01:16:00.008 - 1000 - ACQ *alarm* (partial)
+  12-08 01:16:00.008 - 1000 - REL *alarm*
+  12-08 01:16:01.816 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:16:01.817 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:16:06.633 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:16:06.642 - 1000 - REL NetworkStats
+  12-08 01:16:21.842 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:16:21.844 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:16:22.897 - 1000 - ACQ *alarm* (partial)
+  12-08 01:16:22.918 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:16:22.919 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:16:22.921 - 10255 - ACQ MicroMsg.Alarm (partial)
+  12-08 01:16:22.921 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:16:22.923 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:16:22.923 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:16:22.928 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:16:22.935 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:16:22.937 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:16:22.939 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:16:22.940 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:16:22.948 - 1000 - REL *alarm*
+  12-08 01:16:22.952 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:16:22.953 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:16:22.955 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:16:22.955 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:16:23.009 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:16:23.011 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:16:23.013 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:16:23.013 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:16:23.137 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:16:23.139 - 10255 - REL MicroMsg.Alarm
+  12-08 01:16:23.441 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:16:41.862 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:16:41.864 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:16:44.122 - 1000 - ACQ *alarm* (partial)
+  12-08 01:16:44.130 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:16:44.134 - 1000 - REL *alarm*
+  12-08 01:16:44.138 - 1000 - REL NetworkStats
+  12-08 01:16:54.501 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:16:54.501 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:16:54.505 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:16:54.525 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:17:00.003 - 1000 - ACQ *alarm* (partial)
+  12-08 01:17:00.004 - 1000 - REL *alarm*
+  12-08 01:17:01.877 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:17:01.879 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:17:02.865 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:17:02.866 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:17:02.870 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:17:02.887 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:17:08.745 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:17:08.746 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:17:08.750 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:17:08.765 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:17:12.957 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:17:12.964 - 1000 - ACQ *job*/m.a/c.x/<REDACTED-ACCT>:android (partial)
+  12-08 01:17:12.964 - 1000 - ACQ *job*/m.a/c.x/<REDACTED-ACCT>:android (partial)
+  12-08 01:17:12.969 - 1000 - REL *job*/m.a/c.x/<REDACTED-ACCT>:android
+  12-08 01:17:12.969 - 1000 - REL SyncLoopWakeLock
+  12-08 01:17:12.970 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:17:12.971 - 1000 - ACQ *sync*/miui.autofill/com.xiaomi/<REDACTED-ACCT> (partial)
+  12-08 01:17:12.978 - 1000 - REL SyncLoopWakeLock
+  12-08 01:17:12.978 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:17:12.978 - 1000 - REL SyncLoopWakeLock
+  12-08 01:17:13.023 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:17:13.023 - 1000 - REL *job*/m.a/c.x/<REDACTED-ACCT>:android
+  12-08 01:17:13.028 - 1000 - REL *sync*/miui.autofill/com.xiaomi/<REDACTED-ACCT>
+  12-08 01:17:13.031 - 1000 - REL SyncLoopWakeLock
+  12-08 01:17:21.903 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:17:21.905 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:17:41.928 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:17:41.930 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:17:51.641 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:17:51.675 - 1000 - REL NetworkStats
+  12-08 01:17:54.449 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:17:54.455 - 1000 - REL NetworkStats
+  12-08 01:18:00.010 - 1000 - ACQ *alarm* (partial)
+  12-08 01:18:00.012 - 1000 - REL *alarm*
+  12-08 01:18:01.948 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:18:01.951 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:18:03.799 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:18:03.799 - 1001 - REL *telephony-radio*
+  12-08 01:18:03.799 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:18:03.853 - 1001 - REL *telephony-radio*
+  12-08 01:18:03.853 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:18:03.854 - 1001 - REL *telephony-radio*
+  12-08 01:18:12.785 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:18:12.796 - 1000 - REL NetworkStats
+  12-08 01:18:18.048 - 1000 - ACQ *alarm* (partial)
+  12-08 01:18:18.073 - 1000 - REL *alarm*
+  12-08 01:18:21.962 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:18:21.964 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:18:29.463 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:18:29.471 - 1000 - REL NetworkStats
+  12-08 01:18:41.987 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:18:41.990 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:18:50.584 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:18:50.600 - 1000 - REL NetworkStats
+  12-08 01:18:51.643 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:18:51.650 - 1000 - REL NetworkStats
+  12-08 01:19:00.003 - 1000 - ACQ *alarm* (partial)
+  12-08 01:19:00.004 - 1000 - REL *alarm*
+  12-08 01:19:02.014 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:19:02.016 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:19:08.380 - 1000 - ACQ *alarm* (partial)
+  12-08 01:19:08.401 - 1000 - ACQ *job*/c.m.d/.m.j.HeartBeatUploadService (partial)
+  12-08 01:19:08.401 - 1000 - ACQ *job*/c.m.d/.m.j.HeartBeatUploadService (partial)
+  12-08 01:19:08.406 - 1000 - REL *job*/c.m.d/.m.j.HeartBeatUploadService
+  12-08 01:19:08.423 - 1000 - REL *job*/c.m.d/.m.j.HeartBeatUploadService
+  12-08 01:19:08.568 - 1000 - REL *alarm*
+  12-08 01:19:22.024 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:19:22.025 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:19:31.596 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:19:31.596 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:19:31.601 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:19:31.621 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:19:42.051 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:19:42.053 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:19:51.643 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:19:51.651 - 1000 - REL NetworkStats
+  12-08 01:19:52.967 - 1000 - ACQ *alarm* (partial)
+  12-08 01:19:52.970 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:19:52.983 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:19:52.984 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:19:52.986 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:19:52.987 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:19:52.988 - 10255 - ACQ MicroMsg.Alarm (partial)
+  12-08 01:19:52.989 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:19:52.991 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:19:52.991 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:19:52.993 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:19:52.994 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:19:53.001 - 1000 - REL *alarm*
+  12-08 01:19:53.002 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:19:53.003 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:19:53.004 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:19:53.004 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:19:53.063 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:19:53.064 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:19:53.066 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:19:53.067 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:19:53.119 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:19:53.189 - 10255 - REL MicroMsg.Alarm
+  12-08 01:19:53.497 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:20:00.002 - 1000 - ACQ *alarm* (partial)
+  12-08 01:20:00.004 - 1000 - REL *alarm*
+  12-08 01:20:02.078 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:20:02.080 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:20:04.350 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:20:04.351 - 1001 - REL *telephony-radio*
+  12-08 01:20:04.351 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:20:04.411 - 1001 - REL *telephony-radio*
+  12-08 01:20:04.411 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:20:04.411 - 1001 - REL *telephony-radio*
+  12-08 01:20:09.976 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:20:09.985 - 1000 - REL NetworkStats
+  12-08 01:20:16.028 - 1000 - ACQ *launch* (partial)
+  12-08 01:20:16.177 - 1000 - REL *launch*
+  12-08 01:20:19.510 - 1000 - ACQ *launch* (partial)
+  12-08 01:20:19.673 - 1000 - REL *launch*
+  12-08 01:20:22.086 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:20:22.087 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:20:24.943 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:20:24.943 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:20:24.945 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:20:24.961 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:20:29.910 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:20:29.913 - 1000 - REL NetworkStats
+  12-08 01:20:30.994 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:20:30.996 - 1000 - REL NetworkStats
+  12-08 01:20:42.110 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:20:42.112 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:20:44.803 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:20:44.803 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:20:44.807 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:20:44.822 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:20:51.642 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:20:51.652 - 1000 - REL NetworkStats
+  12-08 01:21:00.004 - 1000 - ACQ *alarm* (partial)
+  12-08 01:21:00.005 - 1000 - REL *alarm*
+  12-08 01:21:02.132 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:21:02.134 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:21:22.159 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:21:22.161 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:21:42.172 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:21:42.174 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:21:51.642 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:21:51.650 - 1000 - REL NetworkStats
+  12-08 01:21:54.804 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:21:54.804 - 1001 - REL *telephony-radio*
+  12-08 01:21:54.804 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:21:54.843 - 1001 - REL *telephony-radio*
+  12-08 01:21:54.843 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:21:54.843 - 1001 - REL *telephony-radio*
+  12-08 01:21:57.092 - 1000 - ACQ *launch* (partial)
+  12-08 01:21:57.530 - 1000 - REL *launch*
+  12-08 01:22:00.001 - 1000 - ACQ *alarm* (partial)
+  12-08 01:22:00.002 - 1000 - REL *alarm*
+  12-08 01:22:00.499 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:22:00.499 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:22:00.501 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:22:00.516 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:22:02.197 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:22:02.198 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:22:08.926 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:22:08.934 - 1000 - REL NetworkStats
+  12-08 01:22:11.346 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:22:11.346 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:22:11.351 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:22:11.372 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:22:12.483 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:22:12.492 - 1000 - REL NetworkStats
+  12-08 01:22:13.049 - 1000 - ACQ *alarm* (partial)
+  12-08 01:22:13.075 - 1000 - REL *alarm*
+  12-08 01:22:13.777 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:22:13.784 - 1000 - REL NetworkStats
+  12-08 01:22:14.830 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:22:14.835 - 1000 - REL NetworkStats
+  12-08 01:22:22.211 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:22:22.213 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:22:23.974 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:22:23.974 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:22:23.976 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:22:23.995 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:22:34.689 - 1000 - ACQ *launch* (partial)
+  12-08 01:22:35.115 - 1000 - REL *launch*
+  12-08 01:22:42.236 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:22:42.237 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:22:49.460 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:22:49.464 - 1000 - REL NetworkStats
+  12-08 01:22:50.831 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:22:50.833 - 1000 - REL NetworkStats
+  12-08 01:22:51.641 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:22:51.643 - 1000 - REL NetworkStats
+  12-08 01:22:53.712 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:22:53.719 - 1000 - REL NetworkStats
+  12-08 01:22:56.196 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:22:56.197 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:22:56.201 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:22:56.216 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:23:00.004 - 1000 - ACQ *alarm* (partial)
+  12-08 01:23:00.004 - 1000 - REL *alarm*
+  12-08 01:23:02.263 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:23:02.265 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:23:13.807 - 1000 - ACQ *launch* (partial)
+  12-08 01:23:14.224 - 1000 - REL *launch*
+  12-08 01:23:19.162 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:23:19.162 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:23:19.164 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:23:19.178 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:23:22.275 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:23:22.276 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:23:23.009 - 1000 - ACQ *alarm* (partial)
+  12-08 01:23:23.013 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:23:23.016 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:23:23.017 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:23:23.018 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:23:23.018 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:23:23.019 - 10255 - ACQ MicroMsg.Alarm (partial)
+  12-08 01:23:23.020 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:23:23.021 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:23:23.022 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:23:23.023 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:23:23.023 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:23:23.027 - 1000 - REL *alarm*
+  12-08 01:23:23.029 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:23:23.029 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:23:23.030 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:23:23.031 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:23:23.090 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:23:23.090 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:23:23.091 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:23:23.092 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:23:23.143 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:23:23.220 - 10255 - REL MicroMsg.Alarm
+  12-08 01:23:23.524 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:23:27.822 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:23:27.823 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:23:27.829 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:23:27.850 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:23:28.477 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:23:28.485 - 1000 - REL NetworkStats
+  12-08 01:23:29.839 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:23:29.847 - 1000 - REL NetworkStats
+  12-08 01:23:33.795 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:23:33.803 - 1000 - REL NetworkStats
+  12-08 01:23:41.789 - 1000 - ACQ *launch* (partial)
+  12-08 01:23:42.216 - 1000 - REL *launch*
+  12-08 01:23:42.292 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:23:42.294 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:23:51.640 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:23:51.646 - 1000 - REL NetworkStats
+  12-08 01:23:56.474 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:23:56.476 - 1000 - REL NetworkStats
+  12-08 01:23:57.812 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:23:57.814 - 1000 - REL NetworkStats
+  12-08 01:24:00.003 - 1000 - ACQ *alarm* (partial)
+  12-08 01:24:00.004 - 1000 - REL *alarm*
+  12-08 01:24:01.841 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:24:01.848 - 1000 - REL NetworkStats
+  12-08 01:24:01.849 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:24:01.849 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:24:01.853 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:24:01.873 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:24:02.302 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:24:02.310 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:24:13.052 - 1000 - ACQ *alarm* (partial)
+  12-08 01:24:13.056 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:24:13.063 - 1000 - REL *alarm*
+  12-08 01:24:13.081 - 1000 - REL NetworkStats
+  12-08 01:24:19.335 - 1000 - ACQ *launch* (partial)
+  12-08 01:24:19.645 - 1000 - ACQ WindowManager (screen-bright,on-after-release)
+  12-08 01:24:19.654 - 1000 - REL *launch*
+  12-08 01:24:22.216 - 1000 - REL WindowManager
+  12-08 01:24:22.331 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:24:22.333 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:24:22.836 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:24:22.837 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:24:22.841 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:24:22.855 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:24:32.516 - 1000 - ACQ *launch* (partial)
+  12-08 01:24:32.600 - 1000 - REL *launch*
+  12-08 01:24:32.624 - 1000 - ACQ WindowManager (screen-bright,on-after-release)
+  12-08 01:24:32.696 - 1000 - ACQ *launch* (partial)
+  12-08 01:24:33.192 - 1000 - REL *launch*
+  12-08 01:24:35.171 - 1000 - REL WindowManager
+  12-08 01:24:36.724 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:24:36.725 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:24:36.731 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:24:36.747 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:24:42.358 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:24:42.360 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:24:50.982 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:24:50.982 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:24:50.986 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:24:51.007 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:24:51.644 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:24:51.653 - 1000 - REL NetworkStats
+  12-08 01:25:00.003 - 1000 - ACQ *alarm* (partial)
+  12-08 01:25:00.007 - 1000 - REL *alarm*
+  12-08 01:25:02.384 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:25:02.385 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:25:22.410 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:25:22.413 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:25:33.117 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:25:33.125 - 1000 - REL NetworkStats
+  12-08 01:25:33.403 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:25:33.403 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:25:33.407 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:25:33.430 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:25:34.793 - 10167 - ACQ VoiceTrigger:WakeupEvent (partial)
+  12-08 01:25:34.907 - 1041 - ACQ AudioIn (partial)
+  12-08 01:25:34.908 - 1041 - REL AudioIn
+  12-08 01:25:34.916 - 1041 - ACQ AudioIn (partial)
+  12-08 01:25:34.916 - 1041 - REL AudioIn
+  12-08 01:25:34.931 - 1041 - ACQ AudioIn (partial)
+  12-08 01:25:34.931 - 1041 - REL AudioIn
+  12-08 01:25:34.932 - 1041 - ACQ AudioIn (partial)
+  12-08 01:25:35.380 - 1041 - REL AudioIn
+  12-08 01:25:35.380 - 1041 - ACQ AudioIn (partial)
+  12-08 01:25:35.505 - 1041 - REL AudioIn
+  12-08 01:25:35.515 - 1041 - ACQ AudioIn (partial)
+  12-08 01:25:35.515 - 1041 - REL AudioIn
+  12-08 01:25:35.516 - 1041 - ACQ AudioIn (partial)
+  12-08 01:25:35.516 - 1041 - REL AudioIn
+  12-08 01:25:35.594 - 10167 - REL VoiceTrigger:WakeupEvent
+  12-08 01:25:42.429 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:25:42.431 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:25:51.642 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:25:51.650 - 1000 - REL NetworkStats
+  12-08 01:26:00.004 - 1000 - ACQ *alarm* (partial)
+  12-08 01:26:00.007 - 1000 - REL *alarm*
+  12-08 01:26:02.437 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:26:02.440 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:26:08.049 - 1000 - ACQ *alarm* (partial)
+  12-08 01:26:08.077 - 1000 - REL *alarm*
+  12-08 01:26:22.463 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:26:22.465 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:26:22.593 - 1000 - ACQ *launch* (partial)
+  12-08 01:26:22.747 - 1000 - REL *launch*
+  12-08 01:26:25.986 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:26:25.987 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:26:25.991 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:26:26.011 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:26:31.163 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:26:31.239 - 1000 - REL *vibrator*
+  12-08 01:26:33.551 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:26:33.552 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:26:33.556 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:26:33.571 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:26:36.753 - 1000 - ACQ *launch* (partial)
+  12-08 01:26:37.053 - 1000 - REL *launch*
+  12-08 01:26:37.979 - 1000 - ACQ *launch* (partial)
+  12-08 01:26:38.545 - 1000 - REL *launch*
+  12-08 01:26:40.647 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:26:40.647 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:26:40.652 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:26:40.670 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:26:42.489 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:26:42.491 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:26:50.012 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:26:50.012 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:26:50.017 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:26:50.034 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:26:51.641 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:26:51.649 - 1000 - REL NetworkStats
+  12-08 01:26:53.036 - 1000 - ACQ *alarm* (partial)
+  12-08 01:26:53.040 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:26:53.050 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:26:53.051 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:26:53.053 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:26:53.053 - 10255 - ACQ MicroMsg.Alarm (partial)
+  12-08 01:26:53.054 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:26:53.055 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:26:53.056 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:26:53.057 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:26:53.058 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:26:53.059 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:26:53.065 - 1000 - REL *alarm*
+  12-08 01:26:53.068 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:26:53.068 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:26:53.070 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:26:53.070 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:26:53.129 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:26:53.131 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:26:53.133 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:26:53.134 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:26:53.184 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:26:53.254 - 10255 - REL MicroMsg.Alarm
+  12-08 01:26:53.562 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:26:56.359 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:26:56.360 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:26:56.364 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:26:56.379 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:27:00.003 - 1000 - ACQ *alarm* (partial)
+  12-08 01:27:00.006 - 1000 - REL *alarm*
+  12-08 01:27:02.513 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:27:02.515 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:27:02.666 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:27:02.681 - 1000 - ACQ *launch* (partial)
+  12-08 01:27:02.854 - 1000 - REL *vibrator*
+  12-08 01:27:03.056 - 1000 - REL *launch*
+  12-08 01:27:07.536 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:27:07.536 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:27:07.540 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:27:07.559 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:27:14.722 - 1000 - ACQ *launch* (partial)
+  12-08 01:27:14.959 - 1000 - REL *launch*
+  12-08 01:27:17.125 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:27:17.139 - 1000 - REL NetworkStats
+  12-08 01:27:18.229 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:27:18.229 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:27:18.231 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:27:18.249 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:27:22.539 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:27:22.540 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:27:23.865 - 1000 - ACQ *launch* (partial)
+  12-08 01:27:23.958 - 1000 - ACQ WindowManager (screen-bright,on-after-release)
+  12-08 01:27:24.283 - 1000 - REL *launch*
+  12-08 01:27:26.500 - 1000 - REL WindowManager
+  12-08 01:27:27.361 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:27:27.361 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:27:27.365 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:27:27.378 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:27:42.561 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:27:42.563 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:27:51.641 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:27:51.650 - 1000 - REL NetworkStats
+  12-08 01:27:59.638 - 1000 - ACQ GnssVisibilityControl (partial)
+  12-08 01:27:59.639 - 1000 - REL GnssVisibilityControl
+  12-08 01:27:59.767 - 1000 - ACQ GnssVisibilityControl (partial)
+  12-08 01:27:59.768 - 1000 - REL GnssVisibilityControl
+  12-08 01:27:59.778 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:27:59.779 - 1001 - REL *telephony-radio*
+  12-08 01:27:59.779 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:27:59.820 - 1001 - REL *telephony-radio*
+  12-08 01:27:59.820 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:27:59.820 - 1001 - REL *telephony-radio*
+  12-08 01:27:59.886 - 1000 - ACQ GnssVisibilityControl (partial)
+  12-08 01:27:59.888 - 1000 - REL GnssVisibilityControl
+  12-08 01:27:59.999 - 1000 - ACQ GnssVisibilityControl (partial)
+  12-08 01:28:00.000 - 1000 - REL GnssVisibilityControl
+  12-08 01:28:00.003 - 1000 - ACQ *alarm* (partial)
+  12-08 01:28:00.004 - 1000 - REL *alarm*
+  12-08 01:28:02.569 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:28:02.571 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:28:03.641 - 1000 - ACQ *launch* (partial)
+  12-08 01:28:03.794 - 1041 - ACQ AudioMix (partial)
+  12-08 01:28:03.795 - 1041 - ACQ AudioMix (partial)
+  12-08 01:28:03.795 - 1041 - ACQ AudioMix (partial)
+  12-08 01:28:03.795 - 1041 - ACQ AudioMix (partial)
+  12-08 01:28:03.858 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:28:03.858 - 1001 - REL *telephony-radio*
+  12-08 01:28:03.858 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:28:03.895 - 1001 - REL *telephony-radio*
+  12-08 01:28:03.896 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:28:03.896 - 1001 - REL *telephony-radio*
+  12-08 01:28:03.929 - 1000 - REL *launch*
+  12-08 01:28:06.800 - 1041 - REL AudioMix
+  12-08 01:28:06.802 - 1041 - REL AudioMix
+  12-08 01:28:06.805 - 1041 - REL AudioMix
+  12-08 01:28:06.807 - 1041 - REL AudioMix
+  12-08 01:28:09.381 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:28:09.381 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:28:09.385 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:28:09.400 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:28:16.462 - 1000 - ACQ *launch* (partial)
+  12-08 01:28:16.584 - 1000 - REL *launch*
+  12-08 01:28:22.585 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:28:22.587 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:28:35.515 - 1000 - ACQ *launch* (partial)
+  12-08 01:28:35.623 - 1000 - REL *launch*
+  12-08 01:28:38.904 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:28:38.904 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:28:38.908 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:28:38.924 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:28:42.611 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:28:42.613 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:28:43.260 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:28:43.268 - 1000 - REL NetworkStats
+  12-08 01:28:47.154 - 1000 - ACQ *launch* (partial)
+  12-08 01:28:47.156 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:28:47.227 - 1000 - REL *vibrator*
+  12-08 01:28:47.282 - 1000 - REL *launch*
+  12-08 01:28:50.575 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:28:50.575 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:28:50.580 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:28:50.596 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:28:51.643 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:28:51.652 - 1000 - REL NetworkStats
+  12-08 01:29:00.005 - 1000 - ACQ *alarm* (partial)
+  12-08 01:29:00.008 - 1000 - REL *alarm*
+  12-08 01:29:00.070 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:29:00.070 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:29:00.074 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:29:00.092 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:29:02.625 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:29:02.627 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:29:13.030 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:29:13.031 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:29:13.036 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:29:13.048 - 1000 - ACQ *alarm* (partial)
+  12-08 01:29:13.052 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:29:13.059 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:29:13.062 - 1000 - ACQ *job*/c.t.m/.m.s.MSFAliveJobService (partial)
+  12-08 01:29:13.062 - 1000 - ACQ *job*/c.t.m/.m.s.MSFAliveJobService (partial)
+  12-08 01:29:13.065 - 1000 - REL *job*/c.t.m/.m.s.MSFAliveJobService
+  12-08 01:29:13.069 - 1000 - REL NetworkStats
+  12-08 01:29:13.070 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:29:13.077 - 1000 - REL NetworkStats
+  12-08 01:29:13.082 - 1000 - REL *alarm*
+  12-08 01:29:13.095 - 1000 - REL *job*/c.t.m/.m.s.MSFAliveJobService
+  12-08 01:29:22.647 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:29:22.649 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:29:23.703 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:29:23.775 - 1000 - REL *vibrator*
+  12-08 01:29:31.367 - 1000 - ACQ *launch* (partial)
+  12-08 01:29:31.443 - 1000 - REL *launch*
+  12-08 01:29:34.992 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:29:34.992 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:29:34.997 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:29:35.014 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:29:42.661 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:29:42.664 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:29:51.642 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:29:51.649 - 1000 - REL NetworkStats
+  12-08 01:29:53.606 - 1000 - ACQ *launch* (partial)
+  12-08 01:29:53.674 - 1000 - REL *launch*
+  12-08 01:30:00.008 - 1000 - ACQ *alarm* (partial)
+  12-08 01:30:00.009 - 1000 - REL *alarm*
+  12-08 01:30:02.684 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:30:02.686 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:30:03.048 - 1000 - ACQ *alarm* (partial)
+  12-08 01:30:03.070 - 1000 - REL *alarm*
+  12-08 01:30:03.805 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:03.813 - 1000 - REL NetworkStats
+  12-08 01:30:04.418 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:30:04.418 - 1001 - REL *telephony-radio*
+  12-08 01:30:04.418 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:30:04.471 - 1001 - REL *telephony-radio*
+  12-08 01:30:04.472 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:30:04.472 - 1001 - REL *telephony-radio*
+  12-08 01:30:09.527 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:30:09.527 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:30:09.533 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:30:09.561 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:30:22.700 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:30:22.701 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:30:23.079 - 1000 - ACQ *alarm* (partial)
+  12-08 01:30:23.088 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:30:23.094 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:30:23.095 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:30:23.096 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:30:23.096 - 10255 - ACQ MicroMsg.Alarm (partial)
+  12-08 01:30:23.097 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:30:23.098 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:30:23.099 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:30:23.100 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:30:23.101 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:30:23.102 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:30:23.109 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:30:23.110 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:30:23.111 - 1000 - REL *alarm*
+  12-08 01:30:23.112 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:30:23.112 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:30:23.175 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:30:23.177 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:30:23.179 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:30:23.180 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:30:23.232 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:30:23.299 - 10255 - REL MicroMsg.Alarm
+  12-08 01:30:23.603 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:30:25.047 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:25.057 - 1000 - REL NetworkStats
+  12-08 01:30:26.235 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:26.250 - 1000 - REL NetworkStats
+  12-08 01:30:28.334 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:28.341 - 1000 - REL NetworkStats
+  12-08 01:30:29.110 - 1000 - ACQ *launch* (partial)
+  12-08 01:30:29.489 - 1000 - REL *launch*
+  12-08 01:30:29.915 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:29.922 - 1000 - REL NetworkStats
+  12-08 01:30:31.038 - 1000 - ACQ *launch* (partial)
+  12-08 01:30:31.169 - 1000 - ACQ *job*/c.s.w.s.a/c.s.w.a/漫不经心的干饭人:android (partial)
+  12-08 01:30:31.170 - 1000 - ACQ *job*/c.s.w.s.a/c.s.w.a/漫不经心的干饭人:android (partial)
+  12-08 01:30:31.183 - 1000 - REL *job*/c.s.w.s.a/c.s.w.a/漫不经心的干饭人:android
+  12-08 01:30:31.201 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:31.223 - 1000 - ACQ *sync*/com.sina.weibo.sync.authority/com.sina.weibo.account/漫不经心的干饭人 (partial)
+  12-08 01:30:31.271 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:31.574 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:31.575 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:31.745 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:31.746 - 1000 - REL *job*/c.s.w.s.a/c.s.w.a/漫不经心的干饭人:android
+  12-08 01:30:31.748 - 1000 - REL *sync*/com.sina.weibo.sync.authority/com.sina.weibo.account/漫不经心的干饭人
+  12-08 01:30:31.756 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:32.234 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:32.263 - 1000 - REL NetworkStats
+  12-08 01:30:32.882 - 1000 - REL *launch*
+  12-08 01:30:33.341 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:33.351 - 1000 - REL NetworkStats
+  12-08 01:30:34.385 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:34.395 - 1000 - REL NetworkStats
+  12-08 01:30:34.644 - 1000 - ACQ *launch* (partial)
+  12-08 01:30:35.367 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.370 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.382 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.510 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.511 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.513 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.513 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.524 - 1000 - ACQ *job*/c.s.w.s.a/c.s.w.a/微博:android (partial)
+  12-08 01:30:35.524 - 1000 - ACQ *job*/c.s.w.s.a/c.s.w.a/微博:android (partial)
+  12-08 01:30:35.527 - 1000 - REL *job*/c.s.w.s.a/c.s.w.a/微博:android
+  12-08 01:30:35.532 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.534 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.632 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.632 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.646 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.647 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.656 - 1000 - ACQ *job*/c.s.w.s.a/c.s.w.a/微博:android (partial)
+  12-08 01:30:35.656 - 1000 - ACQ *job*/c.s.w.s.a/c.s.w.a/微博:android (partial)
+  12-08 01:30:35.680 - 1000 - REL *job*/c.s.w.s.a/c.s.w.a/微博:android
+  12-08 01:30:35.680 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.680 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.689 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.689 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.698 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.699 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.704 - 1000 - ACQ *sync*/com.sina.weibo.sync.authority/com.sina.weibo.account/微博 (partial)
+  12-08 01:30:35.710 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.711 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.714 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:35.719 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.720 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.729 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.730 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.731 - 1000 - REL NetworkStats
+  12-08 01:30:35.731 - 1000 - REL *launch*
+  12-08 01:30:35.743 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.743 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.744 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.744 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.750 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.750 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.756 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.757 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.757 - 1000 - REL *job*/c.s.w.s.a/c.s.w.a/微博:android
+  12-08 01:30:35.761 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.762 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.767 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.768 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.770 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.771 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.773 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.773 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.775 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.779 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.794 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.795 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.802 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.804 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.805 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.805 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.805 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.806 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.807 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.807 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.807 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.807 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.807 - 1000 - REL *job*/c.s.w.s.a/c.s.w.a/微博:android
+  12-08 01:30:35.811 - 1000 - REL *sync*/com.sina.weibo.sync.authority/com.sina.weibo.account/微博
+  12-08 01:30:35.842 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.843 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.865 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.869 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.875 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.881 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.890 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.899 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.904 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.910 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.914 - 1000 - ACQ *job*/c.s.w.s.a/c.s.w.a/微博:android (partial)
+  12-08 01:30:35.915 - 1000 - ACQ *job*/c.s.w.s.a/c.s.w.a/微博:android (partial)
+  12-08 01:30:35.921 - 1000 - REL *job*/c.s.w.s.a/c.s.w.a/微博:android
+  12-08 01:30:35.922 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.923 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.924 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.925 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.925 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.925 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.934 - 1000 - ACQ *sync*/com.sina.weibo.sync.authority/com.sina.weibo.account/微博 (partial)
+  12-08 01:30:35.940 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:35.960 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:35.963 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:36.016 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:36.025 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:36.041 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:36.042 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:36.043 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:36.044 - 1000 - REL *job*/c.s.w.s.a/c.s.w.a/微博:android
+  12-08 01:30:36.052 - 1000 - REL *sync*/com.sina.weibo.sync.authority/com.sina.weibo.account/微博
+  12-08 01:30:36.053 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:36.636 - 10146 - ACQ ChimeExecutorApi::com.google.android.contacts (partial)
+  12-08 01:30:36.665 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:36.665 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:36.667 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:36.667 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:36.668 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:36.668 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:36.668 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:36.668 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:36.689 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:36.689 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:36.690 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:36.690 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:36.691 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:36.691 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:36.691 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:36.692 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:36.773 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:36.778 - 1000 - REL NetworkStats
+  12-08 01:30:37.020 - 1000 - ACQ *job*/c.g.a.c/a.w.i.b.s.SystemJobService (partial)
+  12-08 01:30:37.021 - 1000 - ACQ *job*/c.g.a.c/a.w.i.b.s.SystemJobService (partial)
+  12-08 01:30:37.026 - 1000 - REL *job*/c.g.a.c/a.w.i.b.s.SystemJobService
+  12-08 01:30:37.029 - 1000 - ACQ *job*/c.g.a.c/a.w.i.b.s.SystemJobService (partial)
+  12-08 01:30:37.029 - 1000 - ACQ *job*/c.g.a.c/a.w.i.b.s.SystemJobService (partial)
+  12-08 01:30:37.031 - 1000 - REL *job*/c.g.a.c/a.w.i.b.s.SystemJobService
+  12-08 01:30:37.032 - 1000 - ACQ *job*/c.g.a.c/a.w.i.b.s.SystemJobService (partial)
+  12-08 01:30:37.033 - 1000 - ACQ *job*/c.g.a.c/a.w.i.b.s.SystemJobService (partial)
+  12-08 01:30:37.037 - 1000 - REL *job*/c.g.a.c/a.w.i.b.s.SystemJobService
+  12-08 01:30:37.039 - 1000 - ACQ *job*/c.g.a.c/a.w.i.b.s.SystemJobService (partial)
+  12-08 01:30:37.039 - 1000 - ACQ *job*/c.g.a.c/a.w.i.b.s.SystemJobService (partial)
+  12-08 01:30:37.040 - 1000 - REL *job*/c.g.a.c/a.w.i.b.s.SystemJobService
+  12-08 01:30:37.075 - 10146 - REL ChimeExecutorApi::com.google.android.contacts
+  12-08 01:30:37.159 - 1000 - REL *job*/c.g.a.c/a.w.i.b.s.SystemJobService
+  12-08 01:30:37.196 - 1000 - REL *job*/c.g.a.c/a.w.i.b.s.SystemJobService
+  12-08 01:30:37.198 - 1000 - ACQ *job*/c.g.a.c/a.w.i.b.s.SystemJobService (partial)
+  12-08 01:30:37.198 - 1000 - ACQ *job*/c.g.a.c/a.w.i.b.s.SystemJobService (partial)
+  12-08 01:30:37.201 - 1000 - REL *job*/c.g.a.c/a.w.i.b.s.SystemJobService
+  12-08 01:30:37.210 - 1000 - REL *job*/c.g.a.c/a.w.i.b.s.SystemJobService
+  12-08 01:30:38.111 - 1000 - ACQ *launch* (partial)
+  12-08 01:30:38.215 - 1000 - REL *launch*
+  12-08 01:30:38.334 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:38.347 - 1000 - REL NetworkStats
+  12-08 01:30:39.114 - 1000 - ACQ *job*/c.g.a.c/a.w.i.b.s.SystemJobService (partial)
+  12-08 01:30:39.114 - 1000 - ACQ *job*/c.g.a.c/a.w.i.b.s.SystemJobService (partial)
+  12-08 01:30:39.123 - 1000 - REL *job*/c.g.a.c/a.w.i.b.s.SystemJobService
+  12-08 01:30:40.170 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:40.176 - 1000 - REL NetworkStats
+  12-08 01:30:42.504 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:42.515 - 1000 - REL NetworkStats
+  12-08 01:30:42.733 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:30:42.739 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:30:44.153 - 1000 - REL *job*/c.g.a.c/a.w.i.b.s.SystemJobService
+  12-08 01:30:44.288 - 1000 - ACQ *launch* (partial)
+  12-08 01:30:44.482 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:44.488 - 1000 - REL *job*/c.g.a.c/a.w.i.b.s.SystemJobService
+  12-08 01:30:44.495 - 1000 - REL *job*/c.g.a.c/a.w.i.b.s.SystemJobService
+  12-08 01:30:44.497 - 1000 - REL NetworkStats
+  12-08 01:30:44.767 - 1000 - REL *launch*
+  12-08 01:30:46.254 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:46.259 - 1000 - REL NetworkStats
+  12-08 01:30:47.873 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:47.881 - 1000 - REL NetworkStats
+  12-08 01:30:49.367 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:49.373 - 1000 - REL NetworkStats
+  12-08 01:30:50.607 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:50.619 - 1000 - REL NetworkStats
+  12-08 01:30:51.641 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:51.653 - 1000 - REL NetworkStats
+  12-08 01:30:52.980 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:52.987 - 1000 - REL NetworkStats
+  12-08 01:30:53.368 - 1000 - ACQ *alarm* (partial)
+  12-08 01:30:53.381 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:53.384 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:53.387 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:53.387 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:53.388 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:53.391 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:54.597 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:54.611 - 1000 - REL NetworkStats
+  12-08 01:30:56.126 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:56.140 - 1000 - REL NetworkStats
+  12-08 01:30:57.878 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:57.878 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:57.884 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:57.885 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:57.896 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:57.897 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:57.897 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:57.898 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:57.903 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:57.903 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:57.907 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:57.907 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:57.909 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:57.909 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:57.910 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:30:57.910 - 1000 - REL SyncLoopWakeLock
+  12-08 01:30:57.951 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:30:57.951 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:30:57.953 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:30:57.966 - 1000 - REL *alarm*
+  12-08 01:30:57.988 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:30:59.292 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:30:59.307 - 1000 - REL NetworkStats
+  12-08 01:31:00.004 - 1000 - ACQ *alarm* (partial)
+  12-08 01:31:00.005 - 1000 - REL *alarm*
+  12-08 01:31:02.763 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:31:02.766 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:31:05.008 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:31:05.023 - 1000 - REL NetworkStats
+  12-08 01:31:06.093 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:31:06.108 - 1000 - REL NetworkStats
+  12-08 01:31:11.956 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:31:11.957 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:31:11.960 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:31:11.979 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:31:22.775 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:31:22.777 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:31:34.520 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:31:34.534 - 1000 - REL NetworkStats
+  12-08 01:31:35.993 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:31:36.007 - 1000 - REL NetworkStats
+  12-08 01:31:37.336 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:31:37.343 - 1000 - REL NetworkStats
+  12-08 01:31:38.970 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:31:38.987 - 1000 - REL NetworkStats
+  12-08 01:31:40.528 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:31:40.602 - 1000 - REL *vibrator*
+  12-08 01:31:40.643 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:31:40.650 - 1000 - REL NetworkStats
+  12-08 01:31:40.700 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:31:40.773 - 1000 - REL *vibrator*
+  12-08 01:31:40.880 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:31:40.952 - 1000 - REL *vibrator*
+  12-08 01:31:41.057 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:31:41.129 - 1000 - REL *vibrator*
+  12-08 01:31:41.236 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:31:41.309 - 1000 - REL *vibrator*
+  12-08 01:31:41.416 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:31:41.489 - 1000 - REL *vibrator*
+  12-08 01:31:42.799 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:31:42.801 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:31:43.234 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:31:43.250 - 1000 - REL NetworkStats
+  12-08 01:31:44.964 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:31:44.970 - 1000 - REL NetworkStats
+  12-08 01:31:47.423 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:31:47.438 - 1000 - REL NetworkStats
+  12-08 01:31:49.045 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:31:49.052 - 1000 - REL NetworkStats
+  12-08 01:31:50.581 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:31:50.596 - 1000 - REL NetworkStats
+  12-08 01:31:51.642 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:31:51.666 - 1000 - REL NetworkStats
+  12-08 01:31:52.411 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:31:52.483 - 1000 - REL *vibrator*
+  12-08 01:31:52.623 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:31:52.695 - 1000 - REL *vibrator*
+  12-08 01:31:52.753 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:31:52.768 - 1000 - REL NetworkStats
+  12-08 01:31:52.833 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:31:52.905 - 1000 - REL *vibrator*
+  12-08 01:31:53.042 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:31:53.114 - 1000 - REL *vibrator*
+  12-08 01:31:53.252 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:31:53.325 - 1000 - REL *vibrator*
+  12-08 01:31:53.461 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:31:53.534 - 1000 - REL *vibrator*
+  12-08 01:31:55.850 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:31:55.865 - 1000 - REL NetworkStats
+  12-08 01:31:57.044 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:31:57.056 - 1000 - REL NetworkStats
+  12-08 01:32:00.003 - 1000 - ACQ *alarm* (partial)
+  12-08 01:32:00.004 - 1000 - REL *alarm*
+  12-08 01:32:02.825 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:32:02.827 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:32:08.477 - 1000 - ACQ *alarm* (partial)
+  12-08 01:32:08.485 - 1000 - REL *alarm*
+  12-08 01:32:10.918 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:32:10.919 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:32:10.925 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:32:10.944 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:32:16.863 - 1000 - ACQ *launch* (partial)
+  12-08 01:32:16.923 - 1000 - REL *launch*
+  12-08 01:32:19.630 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:32:19.630 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:32:19.635 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:32:19.657 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:32:22.843 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:32:22.844 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:32:25.690 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:32:25.710 - 1000 - REL NetworkStats
+  12-08 01:32:27.859 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:32:27.866 - 1000 - REL NetworkStats
+  12-08 01:32:40.473 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:32:40.474 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:32:40.479 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:32:40.507 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:32:42.868 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:32:42.870 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:32:51.644 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:32:51.653 - 1000 - REL NetworkStats
+  12-08 01:32:53.526 - 1000 - ACQ *alarm* (partial)
+  12-08 01:32:53.527 - 1000 - REL *alarm*
+  12-08 01:32:53.529 - 1000 - ACQ *job*/c.m.d/.m.j.HeartBeatUploadService (partial)
+  12-08 01:32:53.530 - 1000 - ACQ *job*/c.m.d/.m.j.HeartBeatUploadService (partial)
+  12-08 01:32:53.536 - 1000 - REL *job*/c.m.d/.m.j.HeartBeatUploadService
+  12-08 01:32:53.555 - 1000 - REL *job*/c.m.d/.m.j.HeartBeatUploadService
+  12-08 01:32:56.494 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:32:56.510 - 1000 - REL NetworkStats
+  12-08 01:32:58.283 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:32:58.290 - 1000 - REL NetworkStats
+  12-08 01:33:00.004 - 1000 - ACQ *alarm* (partial)
+  12-08 01:33:00.006 - 1000 - REL *alarm*
+  12-08 01:33:01.749 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:33:01.749 - 1001 - REL *telephony-radio*
+  12-08 01:33:01.749 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:33:01.797 - 1001 - REL *telephony-radio*
+  12-08 01:33:01.797 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:33:01.798 - 1001 - REL *telephony-radio*
+  12-08 01:33:02.886 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:33:02.890 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:33:04.731 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:33:04.746 - 1000 - REL NetworkStats
+  12-08 01:33:05.578 - 1000 - ACQ *launch* (partial)
+  12-08 01:33:05.728 - 1000 - REL *launch*
+  12-08 01:33:06.749 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:33:06.763 - 1000 - REL NetworkStats
+  12-08 01:33:11.203 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:33:11.204 - 1001 - REL *telephony-radio*
+  12-08 01:33:11.204 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:33:11.239 - 1001 - REL *telephony-radio*
+  12-08 01:33:11.239 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:33:11.242 - 1001 - REL *telephony-radio*
+  12-08 01:33:12.785 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:33:12.785 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:33:12.787 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:33:12.803 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:33:17.739 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:33:17.748 - 1000 - REL NetworkStats
+  12-08 01:33:19.318 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:33:19.332 - 1000 - REL NetworkStats
+  12-08 01:33:22.914 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:33:22.916 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:33:25.852 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:33:25.869 - 1000 - REL NetworkStats
+  12-08 01:33:28.897 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:33:28.905 - 1000 - REL NetworkStats
+  12-08 01:33:35.006 - 1000 - ACQ *launch* (partial)
+  12-08 01:33:35.056 - 1000 - REL *launch*
+  12-08 01:33:39.031 - 1000 - ACQ *alarm* (partial)
+  12-08 01:33:39.039 - 10261 - ACQ WLog.WakerLock (partial)
+  12-08 01:33:39.043 - 1000 - REL *alarm*
+  12-08 01:33:39.242 - 10261 - REL WLog.WakerLock
+  12-08 01:33:42.941 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:33:42.943 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:33:42.988 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:33:43.004 - 1000 - REL NetworkStats
+  12-08 01:33:44.676 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:33:44.683 - 1000 - REL NetworkStats
+  12-08 01:33:48.567 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:33:48.582 - 1000 - REL NetworkStats
+  12-08 01:33:50.142 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:33:50.159 - 1000 - REL NetworkStats
+  12-08 01:33:51.641 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:33:51.650 - 1000 - REL NetworkStats
+  12-08 01:33:51.741 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:33:51.747 - 1000 - REL NetworkStats
+  12-08 01:33:53.118 - 1000 - ACQ *alarm* (partial)
+  12-08 01:33:53.128 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:33:53.136 - 10255 - ACQ MicroMsg.Alarm (partial)
+  12-08 01:33:53.137 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:33:53.138 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:33:53.139 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:33:53.140 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:33:53.141 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:33:53.148 - 1000 - REL *alarm*
+  12-08 01:33:53.150 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:33:53.151 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:33:53.152 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:33:53.153 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:33:53.201 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:33:53.203 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:33:53.205 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:33:53.206 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:33:53.258 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:33:53.338 - 10255 - REL MicroMsg.Alarm
+  12-08 01:33:53.643 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:33:58.048 - 1000 - ACQ *alarm* (partial)
+  12-08 01:33:58.090 - 1000 - REL *alarm*
+  12-08 01:34:00.006 - 1000 - ACQ *alarm* (partial)
+  12-08 01:34:00.008 - 1000 - REL *alarm*
+  12-08 01:34:01.819 - 1000 - ACQ *alarm* (partial)
+  12-08 01:34:01.830 - 1000 - REL *alarm*
+  12-08 01:34:02.968 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:34:02.969 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:34:08.380 - 1000 - ACQ *alarm* (partial)
+  12-08 01:34:08.406 - 1000 - REL *alarm*
+  12-08 01:34:08.929 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:34:08.945 - 1000 - REL NetworkStats
+  12-08 01:34:10.332 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:34:10.339 - 1000 - REL NetworkStats
+  12-08 01:34:16.499 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:34:16.513 - 1000 - REL NetworkStats
+  12-08 01:34:18.095 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:34:18.111 - 1000 - REL NetworkStats
+  12-08 01:34:19.793 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:34:19.803 - 1000 - REL NetworkStats
+  12-08 01:34:22.989 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:34:22.991 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:34:36.766 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:34:36.774 - 1000 - REL NetworkStats
+  12-08 01:34:38.350 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:34:38.366 - 1000 - REL NetworkStats
+  12-08 01:34:40.040 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:34:40.054 - 1000 - REL NetworkStats
+  12-08 01:34:43.008 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:34:43.011 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:34:43.245 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:34:43.253 - 1000 - REL NetworkStats
+  12-08 01:34:47.463 - 1000 - ACQ *launch* (partial)
+  12-08 01:34:47.544 - 1000 - REL *launch*
+  12-08 01:34:47.756 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:34:47.762 - 1000 - REL NetworkStats
+  12-08 01:34:49.374 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:34:49.382 - 1000 - REL NetworkStats
+  12-08 01:34:49.606 - 1000 - ACQ *launch* (partial)
+  12-08 01:34:50.458 - 1000 - REL *launch*
+  12-08 01:34:50.749 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:34:50.762 - 1000 - REL NetworkStats
+  12-08 01:34:51.642 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:34:51.657 - 1000 - REL NetworkStats
+  12-08 01:34:51.848 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:34:51.856 - 1000 - REL NetworkStats
+  12-08 01:34:52.897 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:34:52.912 - 1000 - REL NetworkStats
+  12-08 01:34:54.586 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:34:54.602 - 1000 - REL NetworkStats
+  12-08 01:34:54.918 - 1000 - ACQ *launch* (partial)
+  12-08 01:34:55.000 - 1000 - REL *launch*
+  12-08 01:34:55.290 - 1000 - ACQ *alarm* (partial)
+  12-08 01:34:55.292 - 1000 - REL *alarm*
+  12-08 01:34:56.148 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:34:56.161 - 1000 - REL NetworkStats
+  12-08 01:34:59.723 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:34:59.736 - 1000 - REL NetworkStats
+  12-08 01:35:00.001 - 1000 - ACQ *alarm* (partial)
+  12-08 01:35:00.001 - 1000 - REL *alarm*
+  12-08 01:35:01.676 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:01.692 - 1000 - REL NetworkStats
+  12-08 01:35:03.021 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:35:03.022 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:35:03.652 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:03.667 - 1000 - REL NetworkStats
+  12-08 01:35:05.108 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:05.116 - 1000 - REL NetworkStats
+  12-08 01:35:06.437 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:06.452 - 1000 - REL NetworkStats
+  12-08 01:35:06.536 - 1000 - ACQ *launch* (partial)
+  12-08 01:35:07.033 - 1000 - REL *launch*
+  12-08 01:35:07.775 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:07.792 - 1000 - REL NetworkStats
+  12-08 01:35:09.174 - 1000 - ACQ *launch* (partial)
+  12-08 01:35:09.560 - 1000 - REL *launch*
+  12-08 01:35:09.711 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:09.724 - 1000 - REL NetworkStats
+  12-08 01:35:11.384 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:11.391 - 1000 - REL NetworkStats
+  12-08 01:35:12.989 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:13.003 - 1000 - REL NetworkStats
+  12-08 01:35:15.226 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:15.233 - 1000 - REL NetworkStats
+  12-08 01:35:16.929 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:16.937 - 1000 - REL NetworkStats
+  12-08 01:35:17.024 - 1000 - ACQ *launch* (partial)
+  12-08 01:35:17.214 - 1000 - REL *launch*
+  12-08 01:35:18.231 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:18.249 - 1000 - REL NetworkStats
+  12-08 01:35:19.407 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:19.414 - 1000 - REL NetworkStats
+  12-08 01:35:20.226 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:35:20.249 - 1000 - ACQ *launch* (partial)
+  12-08 01:35:20.298 - 1000 - REL *vibrator*
+  12-08 01:35:20.396 - 1000 - REL *launch*
+  12-08 01:35:21.041 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:21.056 - 1000 - REL NetworkStats
+  12-08 01:35:22.548 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:22.561 - 1000 - REL NetworkStats
+  12-08 01:35:23.040 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:35:23.042 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:35:25.067 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:25.083 - 1000 - REL NetworkStats
+  12-08 01:35:26.473 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:26.489 - 1000 - REL NetworkStats
+  12-08 01:35:29.125 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:29.142 - 1000 - REL NetworkStats
+  12-08 01:35:30.218 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:35:30.219 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:35:30.223 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:35:30.239 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:35:30.327 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:30.342 - 1000 - REL NetworkStats
+  12-08 01:35:30.464 - 1000 - ACQ *launch* (partial)
+  12-08 01:35:30.573 - 1000 - REL *launch*
+  12-08 01:35:31.631 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:31.642 - 1000 - REL NetworkStats
+  12-08 01:35:32.758 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:32.772 - 1000 - REL NetworkStats
+  12-08 01:35:34.200 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:34.214 - 1000 - REL NetworkStats
+  12-08 01:35:35.808 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:35.815 - 1000 - REL NetworkStats
+  12-08 01:35:37.030 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:37.045 - 1000 - REL NetworkStats
+  12-08 01:35:43.060 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:35:43.062 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:35:46.773 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:35:46.774 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:35:46.777 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:35:46.796 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:35:47.086 - 1000 - ACQ *launch* (partial)
+  12-08 01:35:47.143 - 1000 - REL *launch*
+  12-08 01:35:51.642 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:51.650 - 1000 - REL NetworkStats
+  12-08 01:35:54.594 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:54.611 - 1000 - REL NetworkStats
+  12-08 01:35:56.030 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:56.037 - 1000 - REL NetworkStats
+  12-08 01:35:57.345 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:35:57.360 - 1000 - REL NetworkStats
+  12-08 01:36:00.003 - 1000 - ACQ *alarm* (partial)
+  12-08 01:36:00.003 - 1000 - REL *alarm*
+  12-08 01:36:03.081 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:36:03.083 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:36:10.578 - 1000 - ACQ *launch* (partial)
+  12-08 01:36:10.648 - 1000 - REL *launch*
+  12-08 01:36:16.604 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:36:16.605 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:36:16.609 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:36:16.625 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:36:22.381 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:36:22.395 - 1000 - REL NetworkStats
+  12-08 01:36:23.109 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:36:23.111 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:36:24.035 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:36:24.050 - 1000 - REL NetworkStats
+  12-08 01:36:26.179 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:36:26.193 - 1000 - REL NetworkStats
+  12-08 01:36:41.397 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:36:41.398 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:36:41.402 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:36:41.420 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:36:43.120 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:36:43.122 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:36:44.636 - 1000 - ACQ *launch* (partial)
+  12-08 01:36:44.697 - 1000 - REL *launch*
+  12-08 01:36:51.642 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:36:51.676 - 1000 - REL NetworkStats
+  12-08 01:36:52.513 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:36:52.522 - 1000 - REL NetworkStats
+  12-08 01:36:53.665 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:36:53.673 - 1000 - REL NetworkStats
+  12-08 01:36:57.415 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:36:57.431 - 1000 - REL NetworkStats
+  12-08 01:37:00.003 - 1000 - ACQ *alarm* (partial)
+  12-08 01:37:00.006 - 1000 - REL *alarm*
+  12-08 01:37:03.143 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:37:03.145 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:37:16.042 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:16.058 - 1000 - REL NetworkStats
+  12-08 01:37:17.397 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:17.406 - 1000 - REL NetworkStats
+  12-08 01:37:19.099 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:19.115 - 1000 - REL NetworkStats
+  12-08 01:37:21.046 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:21.059 - 1000 - REL NetworkStats
+  12-08 01:37:22.218 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:22.234 - 1000 - REL NetworkStats
+  12-08 01:37:23.162 - 1000 - ACQ *alarm* (partial)
+  12-08 01:37:23.166 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:37:23.170 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:37:23.177 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:37:23.182 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:37:23.184 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:37:23.188 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:37:23.188 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:37:23.190 - 10255 - ACQ MicroMsg.Alarm (partial)
+  12-08 01:37:23.193 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:37:23.195 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:37:23.196 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:37:23.197 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:37:23.198 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:37:23.206 - 1000 - REL *alarm*
+  12-08 01:37:23.210 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:37:23.211 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:37:23.212 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:37:23.213 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:37:23.265 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:37:23.267 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:37:23.268 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:37:23.269 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:37:23.320 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:37:23.394 - 10255 - REL MicroMsg.Alarm
+  12-08 01:37:23.700 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:37:23.753 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:23.771 - 1000 - REL NetworkStats
+  12-08 01:37:25.047 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:25.062 - 1000 - REL NetworkStats
+  12-08 01:37:25.354 - 1000 - ACQ *launch* (partial)
+  12-08 01:37:25.542 - 1000 - REL *launch*
+  12-08 01:37:26.469 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:26.484 - 1000 - REL NetworkStats
+  12-08 01:37:28.553 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:28.560 - 1000 - REL NetworkStats
+  12-08 01:37:30.201 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:30.208 - 1000 - REL NetworkStats
+  12-08 01:37:30.609 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:37:30.632 - 1000 - ACQ *launch* (partial)
+  12-08 01:37:30.681 - 1000 - REL *vibrator*
+  12-08 01:37:30.841 - 1000 - REL *launch*
+  12-08 01:37:31.603 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:31.618 - 1000 - REL NetworkStats
+  12-08 01:37:33.828 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:33.843 - 1000 - REL NetworkStats
+  12-08 01:37:35.127 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:35.134 - 1000 - REL NetworkStats
+  12-08 01:37:36.560 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:36.573 - 1000 - REL NetworkStats
+  12-08 01:37:37.149 - 1000 - ACQ *launch* (partial)
+  12-08 01:37:37.246 - 1000 - REL *launch*
+  12-08 01:37:38.219 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:38.234 - 1000 - REL NetworkStats
+  12-08 01:37:40.195 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:40.208 - 1000 - REL NetworkStats
+  12-08 01:37:41.627 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:41.640 - 1000 - REL NetworkStats
+  12-08 01:37:43.193 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:37:43.195 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:37:43.355 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:43.360 - 1000 - REL NetworkStats
+  12-08 01:37:44.456 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:44.473 - 1000 - REL NetworkStats
+  12-08 01:37:51.237 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:37:51.238 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:37:51.242 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:37:51.259 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:37:51.642 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:37:51.651 - 1000 - REL NetworkStats
+  12-08 01:37:53.048 - 1000 - ACQ *alarm* (partial)
+  12-08 01:37:53.075 - 1000 - REL *alarm*
+  12-08 01:37:54.794 - 1000 - ACQ *launch* (partial)
+  12-08 01:37:54.842 - 1000 - REL *launch*
+  12-08 01:38:00.005 - 1000 - ACQ *alarm* (partial)
+  12-08 01:38:00.005 - 1000 - REL *alarm*
+  12-08 01:38:02.188 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:38:02.204 - 1000 - REL NetworkStats
+  12-08 01:38:03.219 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:38:03.222 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:38:03.650 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:38:03.657 - 1000 - REL NetworkStats
+  12-08 01:38:03.909 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:38:03.910 - 1001 - REL *telephony-radio*
+  12-08 01:38:03.910 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:38:03.981 - 1001 - REL *telephony-radio*
+  12-08 01:38:03.981 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:38:03.981 - 1001 - REL *telephony-radio*
+  12-08 01:38:05.627 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:38:05.642 - 1000 - REL NetworkStats
+  12-08 01:38:07.894 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:38:07.910 - 1000 - REL NetworkStats
+  12-08 01:38:09.392 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:38:09.407 - 1000 - REL NetworkStats
+  12-08 01:38:11.035 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:38:11.048 - 1000 - REL NetworkStats
+  12-08 01:38:23.241 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:38:23.243 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:38:25.500 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:38:25.515 - 1000 - REL NetworkStats
+  12-08 01:38:34.872 - 1000 - ACQ *alarm* (partial)
+  12-08 01:38:34.873 - 1000 - REL *alarm*
+  12-08 01:38:37.877 - 1000 - ACQ *alarm* (partial)
+  12-08 01:38:37.878 - 1000 - REL *alarm*
+  12-08 01:38:37.913 - 1000 - ACQ *alarm* (partial)
+  12-08 01:38:37.913 - 1000 - REL *alarm*
+  12-08 01:38:39.747 - 1000 - ACQ *launch* (partial)
+  12-08 01:38:39.825 - 1000 - REL *launch*
+  12-08 01:38:43.267 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:38:43.269 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:38:45.214 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:38:45.216 - 1001 - REL *telephony-radio*
+  12-08 01:38:45.216 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:38:45.257 - 1001 - REL *telephony-radio*
+  12-08 01:38:45.257 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:38:45.258 - 1001 - REL *telephony-radio*
+  12-08 01:38:51.640 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:38:51.648 - 1000 - REL NetworkStats
+  12-08 01:38:54.959 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:38:54.959 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:38:54.961 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:38:54.982 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:39:00.002 - 1000 - ACQ *alarm* (partial)
+  12-08 01:39:00.003 - 1000 - REL *alarm*
+  12-08 01:39:00.350 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:39:00.365 - 1000 - REL NetworkStats
+  12-08 01:39:01.559 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:39:01.572 - 1000 - REL NetworkStats
+  12-08 01:39:03.271 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:39:03.285 - 1000 - REL NetworkStats
+  12-08 01:39:03.292 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:39:03.293 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:39:04.910 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:39:04.925 - 1000 - REL NetworkStats
+  12-08 01:39:06.364 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:39:06.371 - 1000 - REL NetworkStats
+  12-08 01:39:12.333 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:39:12.334 - 1001 - REL *telephony-radio*
+  12-08 01:39:12.334 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:39:12.352 - 1001 - REL *telephony-radio*
+  12-08 01:39:12.352 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:39:12.353 - 1001 - REL *telephony-radio*
+  12-08 01:39:13.050 - 1000 - ACQ *alarm* (partial)
+  12-08 01:39:13.054 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:39:13.064 - 1000 - REL *alarm*
+  12-08 01:39:13.079 - 1000 - REL NetworkStats
+  12-08 01:39:21.995 - 1000 - ACQ *launch* (partial)
+  12-08 01:39:22.101 - 1000 - REL *launch*
+  12-08 01:39:23.319 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:39:23.320 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:39:33.227 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:39:33.300 - 1000 - REL *vibrator*
+  12-08 01:39:39.865 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:39:39.874 - 1000 - REL NetworkStats
+  12-08 01:39:43.333 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:39:43.335 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:39:47.109 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:39:47.110 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:39:47.114 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:39:47.131 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:39:51.643 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:39:51.652 - 1000 - REL NetworkStats
+  12-08 01:39:55.511 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:39:55.512 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:39:55.516 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:39:55.539 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:40:00.004 - 1000 - ACQ *alarm* (partial)
+  12-08 01:40:00.006 - 1000 - REL *alarm*
+  12-08 01:40:03.341 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:40:03.343 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:40:04.476 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:40:04.477 - 1001 - REL *telephony-radio*
+  12-08 01:40:04.477 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:40:04.552 - 1001 - REL *telephony-radio*
+  12-08 01:40:04.552 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:40:04.552 - 1001 - REL *telephony-radio*
+  12-08 01:40:06.702 - 1000 - ACQ *alarm* (partial)
+  12-08 01:40:06.704 - 1000 - REL *alarm*
+  12-08 01:40:14.760 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:40:14.760 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:40:14.765 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:40:14.781 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:40:23.368 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:40:23.370 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:40:32.110 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:40:32.110 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:40:32.114 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:40:32.129 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:40:40.647 - 1000 - ACQ *alarm* (partial)
+  12-08 01:40:40.648 - 1000 - REL *alarm*
+  12-08 01:40:43.394 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:40:43.396 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:40:51.642 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:40:51.650 - 1000 - REL NetworkStats
+  12-08 01:40:51.943 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:40:51.943 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:40:51.947 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:40:51.965 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:40:53.227 - 1000 - ACQ *alarm* (partial)
+  12-08 01:40:53.229 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:40:53.232 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:40:53.233 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:40:53.234 - 10255 - ACQ MicroMsg.Alarm (partial)
+  12-08 01:40:53.235 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:40:53.236 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:40:53.236 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:40:53.237 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:40:53.238 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:40:53.239 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:40:53.239 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:40:53.246 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:40:53.247 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:40:53.247 - 1000 - REL *alarm*
+  12-08 01:40:53.248 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:40:53.248 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:40:53.307 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:40:53.308 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:40:53.310 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:40:53.310 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:40:53.362 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:40:53.436 - 10255 - REL MicroMsg.Alarm
+  12-08 01:40:53.744 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:41:00.001 - 1000 - ACQ *alarm* (partial)
+  12-08 01:41:00.002 - 1000 - REL *alarm*
+  12-08 01:41:03.418 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:41:03.419 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:41:09.967 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:41:09.967 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:41:09.970 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:41:09.987 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:41:10.646 - 1000 - ACQ *alarm* (partial)
+  12-08 01:41:10.648 - 1000 - REL *alarm*
+  12-08 01:41:15.945 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:41:16.017 - 1000 - REL *vibrator*
+  12-08 01:41:23.093 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:41:23.097 - 1000 - REL NetworkStats
+  12-08 01:41:23.439 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:41:23.442 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:41:29.877 - 1000 - ACQ *launch* (partial)
+  12-08 01:41:29.944 - 1000 - REL *launch*
+  12-08 01:41:31.051 - 1000 - ACQ *launch* (partial)
+  12-08 01:41:31.146 - 1000 - REL *launch*
+  12-08 01:41:39.836 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:41:39.836 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:41:39.841 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:41:39.862 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:41:43.466 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:41:43.468 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:41:48.047 - 1000 - ACQ *alarm* (partial)
+  12-08 01:41:48.068 - 1000 - REL *alarm*
+  12-08 01:41:51.642 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:41:51.650 - 1000 - REL NetworkStats
+  12-08 01:41:59.136 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:41:59.137 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:41:59.141 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:41:59.160 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:42:00.003 - 1000 - ACQ *alarm* (partial)
+  12-08 01:42:00.004 - 1000 - REL *alarm*
+  12-08 01:42:03.489 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:42:03.491 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:42:17.852 - 1000 - ACQ *launch* (partial)
+  12-08 01:42:17.905 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.912 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.912 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.932 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.932 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.932 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.933 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.933 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.933 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.939 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.939 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.944 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.944 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.959 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.959 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.960 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.961 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.961 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.962 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.962 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.962 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.970 - 1000 - ACQ *job*/c.m.d/.p.s.s.MeminfoService (partial)
+  12-08 01:42:17.970 - 1000 - ACQ *job*/c.m.d/.p.s.s.MeminfoService (partial)
+  12-08 01:42:17.977 - 1000 - REL *job*/c.m.d/.p.s.s.MeminfoService
+  12-08 01:42:17.978 - 1000 - ACQ *job*/c.m.d/.p.s.s.IonService (partial)
+  12-08 01:42:17.979 - 1000 - ACQ *job*/c.m.d/.p.s.s.IonService (partial)
+  12-08 01:42:17.980 - 1000 - REL *job*/c.m.d/.p.s.s.IonService
+  12-08 01:42:17.981 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.982 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.983 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.983 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.983 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.985 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.986 - 1000 - REL *job*/c.m.d/.p.s.s.MeminfoService
+  12-08 01:42:17.989 - 1000 - REL *job*/c.m.d/.p.s.s.IonService
+  12-08 01:42:17.989 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.990 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.990 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.990 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.990 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.990 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.990 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.990 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.990 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.990 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.997 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.998 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.998 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.998 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.998 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:17.998 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:17.999 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:18.270 - 1000 - REL *launch*
+  12-08 01:42:23.500 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:42:23.502 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:42:27.944 - 1000 - ACQ *alarm* (partial)
+  12-08 01:42:27.945 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:42:27.948 - 1000 - REL *alarm*
+  12-08 01:42:27.952 - 1000 - REL NetworkStats
+  12-08 01:42:27.956 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:27.961 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:27.962 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:27.963 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:27.964 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:27.964 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:27.965 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:27.965 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:28.380 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:42:28.381 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:42:28.382 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:42:28.397 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:42:43.518 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:42:43.520 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:42:47.855 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:42:47.855 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:42:47.860 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:42:47.883 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:42:48.377 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:48.382 - 1000 - ACQ *job*/c.a.c/c.w/WhatsApp:android (partial)
+  12-08 01:42:48.382 - 1000 - ACQ *job*/c.a.c/c.w/WhatsApp:android (partial)
+  12-08 01:42:48.385 - 1000 - REL *job*/c.a.c/c.w/WhatsApp:android
+  12-08 01:42:48.385 - 1000 - ACQ *job*/c.t.m/.m.s.MSFAliveJobService (partial)
+  12-08 01:42:48.385 - 1000 - ACQ *job*/c.t.m/.m.s.MSFAliveJobService (partial)
+  12-08 01:42:48.390 - 1000 - REL *job*/c.t.m/.m.s.MSFAliveJobService
+  12-08 01:42:48.397 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:48.397 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:48.400 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:48.401 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:48.403 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:48.403 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:48.404 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:48.405 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:48.406 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:48.406 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:48.407 - 1000 - REL *job*/c.t.m/.m.s.MSFAliveJobService
+  12-08 01:42:48.411 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:48.412 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:48.413 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:48.414 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:48.416 - 1000 - ACQ *sync*/com.android.contacts/com.whatsapp/WhatsApp (partial)
+  12-08 01:42:48.419 - 1000 - REL *sync*/com.android.contacts/com.whatsapp/WhatsApp
+  12-08 01:42:48.420 - 1000 - REL *job*/c.a.c/c.w/WhatsApp:android
+  12-08 01:42:48.420 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:48.421 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:48.431 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:48.433 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:48.441 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:48.443 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:48.445 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:48.447 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:48.447 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:48.448 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:48.448 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:51.456 - 10255 - ACQ MicroMsg.MMAutoAuth (partial)
+  12-08 01:42:51.466 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:42:51.471 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:42:51.477 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:42:51.483 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:42:51.483 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:42:51.484 - 10255 - REL MicroMsg.MMAutoAuth
+  12-08 01:42:51.486 - 10255 - ACQ MicroMsg.MMAutoAuth (partial)
+  12-08 01:42:51.486 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:42:51.501 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:42:51.505 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:42:51.640 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:42:51.648 - 1000 - REL NetworkStats
+  12-08 01:42:51.672 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:42:51.681 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:42:51.872 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:42:51.977 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:42:51.977 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:42:51.979 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:42:51.979 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:42:51.980 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:42:51.983 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:42:51.984 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:42:51.984 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:42:51.985 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:42:51.987 - 10255 - REL MicroMsg.MMAutoAuth
+  12-08 01:42:51.989 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:42:51.990 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:42:51.990 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:42:51.991 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:42:52.028 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:42:52.034 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:42:52.035 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:42:52.036 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:42:52.036 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:42:52.088 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:42:52.772 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:42:52.786 - 1000 - REL NetworkStats
+  12-08 01:42:53.264 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:42:53.339 - 1000 - REL *vibrator*
+  12-08 01:42:58.437 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:58.441 - 1000 - REL SyncLoopWakeLock
+  12-08 01:42:58.442 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:42:58.442 - 1000 - REL SyncLoopWakeLock
+  12-08 01:43:00.007 - 1000 - ACQ *alarm* (partial)
+  12-08 01:43:00.007 - 1000 - REL *alarm*
+  12-08 01:43:02.637 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:43:02.637 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:43:02.641 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:43:02.664 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:43:03.312 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:43:03.323 - 1000 - REL SyncLoopWakeLock
+  12-08 01:43:03.325 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:43:03.327 - 1000 - REL SyncLoopWakeLock
+  12-08 01:43:03.329 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:43:03.331 - 1000 - REL SyncLoopWakeLock
+  12-08 01:43:03.332 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-08 01:43:03.333 - 1000 - REL SyncLoopWakeLock
+  12-08 01:43:03.537 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:43:03.539 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:43:10.287 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:43:10.361 - 1000 - REL *vibrator*
+  12-08 01:43:18.874 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:43:18.947 - 1000 - REL *vibrator*
+  12-08 01:43:23.560 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:43:23.562 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:43:32.006 - 1000 - ACQ *vibrator* (partial)
+  12-08 01:43:32.081 - 1000 - REL *vibrator*
+  12-08 01:43:37.786 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:43:37.787 - 1000 - ACQ *job*/c.a.p.m.m/c.a.p.m.MediaService (partial)
+  12-08 01:43:37.791 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:43:37.811 - 1000 - REL *job*/c.a.p.m.m/c.a.p.m.MediaService
+  12-08 01:43:43.584 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:43:43.587 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:43:43.801 - 1000 - ACQ *launch* (partial)
+  12-08 01:43:43.869 - 1000 - REL *launch*
+  12-08 01:43:51.641 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:43:51.667 - 1000 - REL NetworkStats
+  12-08 01:44:00.004 - 1000 - ACQ *alarm* (partial)
+  12-08 01:44:00.006 - 1000 - REL *alarm*
+  12-08 01:44:03.591 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:44:03.594 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:44:04.882 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:44:04.882 - 1001 - REL *telephony-radio*
+  12-08 01:44:04.882 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:44:04.926 - 1001 - REL *telephony-radio*
+  12-08 01:44:04.927 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:44:04.927 - 1001 - REL *telephony-radio*
+  12-08 01:44:23.598 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:44:23.601 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:44:43.623 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:44:43.624 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:44:51.641 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:44:51.650 - 1000 - REL NetworkStats
+  12-08 01:45:00.004 - 1000 - ACQ *alarm* (partial)
+  12-08 01:45:00.004 - 1000 - REL *alarm*
+  12-08 01:45:03.641 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:45:03.643 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:45:10.124 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:45:10.134 - 1000 - REL NetworkStats
+  12-08 01:45:10.605 - 1000 - ACQ *launch* (partial)
+  12-08 01:45:11.205 - 1000 - ACQ *job*/c.x.m/.j.KeepAliveJobService (partial)
+  12-08 01:45:11.206 - 1000 - ACQ *job*/c.x.m/.j.KeepAliveJobService (partial)
+  12-08 01:45:11.215 - 1000 - REL *job*/c.x.m/.j.KeepAliveJobService
+  12-08 01:45:11.228 - 1000 - ACQ *job*/a/c.a.s.MountServiceIdler (partial)
+  12-08 01:45:11.229 - 1000 - ACQ *job*/a/c.a.s.MountServiceIdler (partial)
+  12-08 01:45:11.239 - 1000 - REL *job*/a/c.a.s.MountServiceIdler
+  12-08 01:45:11.239 - 1000 - REL *job*/c.x.m/.j.KeepAliveJobService
+  12-08 01:45:11.241 - 1000 - REL *launch*
+  12-08 01:45:11.250 - 1000 - REL *job*/a/c.a.s.MountServiceIdler
+  12-08 01:45:23.665 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:45:23.666 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:45:26.775 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:45:26.779 - 1000 - REL NetworkStats
+  12-08 01:45:27.787 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:45:27.789 - 1000 - REL NetworkStats
+  12-08 01:45:28.923 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:45:28.929 - 1000 - REL NetworkStats
+  12-08 01:45:32.730 - 1000 - ACQ *launch* (partial)
+  12-08 01:45:32.851 - 1000 - REL *launch*
+  12-08 01:45:43.049 - 1000 - ACQ *alarm* (partial)
+  12-08 01:45:43.071 - 1000 - REL *alarm*
+  12-08 01:45:43.691 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:45:43.694 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:45:51.643 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:45:51.652 - 1000 - REL NetworkStats
+  12-08 01:46:00.005 - 1000 - ACQ *alarm* (partial)
+  12-08 01:46:00.006 - 1000 - REL *alarm*
+  12-08 01:46:03.718 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:46:03.721 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:46:09.072 - 1000 - ACQ *launch* (partial)
+  12-08 01:46:09.133 - 1000 - REL *launch*
+  12-08 01:46:21.999 - 1000 - ACQ *alarm* (partial)
+  12-08 01:46:22.000 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:46:22.014 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:46:22.015 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:46:22.016 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:46:22.016 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:46:22.019 - 10255 - ACQ MicroMsg.Alarm (partial)
+  12-08 01:46:22.020 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:46:22.021 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:46:22.022 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:46:22.023 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:46:22.024 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:46:22.032 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:46:22.033 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:46:22.033 - 1000 - REL *alarm*
+  12-08 01:46:22.035 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:46:22.035 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:46:22.081 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:46:22.083 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:46:22.084 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:46:22.084 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:46:22.136 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:46:22.221 - 10255 - REL MicroMsg.Alarm
+  12-08 01:46:22.526 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:46:23.446 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:46:23.454 - 1000 - REL NetworkStats
+  12-08 01:46:23.741 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:46:23.743 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:46:43.765 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:46:43.767 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:46:51.643 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:46:51.652 - 1000 - REL NetworkStats
+  12-08 01:47:00.007 - 1000 - ACQ *alarm* (partial)
+  12-08 01:47:00.008 - 1000 - REL *alarm*
+  12-08 01:47:03.791 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:47:03.793 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:47:23.805 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:47:23.807 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:47:26.258 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:47:26.267 - 1000 - REL NetworkStats
+  12-08 01:47:43.830 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:47:43.832 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:47:51.642 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:47:51.650 - 1000 - REL NetworkStats
+  12-08 01:48:00.005 - 1000 - ACQ *alarm* (partial)
+  12-08 01:48:00.006 - 1000 - REL *alarm*
+  12-08 01:48:03.856 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:48:03.858 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:48:03.993 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:48:03.994 - 1001 - REL *telephony-radio*
+  12-08 01:48:03.994 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:48:04.032 - 1001 - REL *telephony-radio*
+  12-08 01:48:04.032 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:48:04.033 - 1001 - REL *telephony-radio*
+  12-08 01:48:23.882 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:48:23.885 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:48:30.330 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:48:30.349 - 1000 - REL NetworkStats
+  12-08 01:48:43.911 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:48:43.912 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:48:51.641 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:48:51.651 - 1000 - REL NetworkStats
+  12-08 01:49:00.007 - 1000 - ACQ *alarm* (partial)
+  12-08 01:49:00.008 - 1000 - REL *alarm*
+  12-08 01:49:03.934 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:49:03.936 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:49:08.384 - 1000 - ACQ *alarm* (partial)
+  12-08 01:49:08.393 - 1000 - ACQ *job*/c.m.d/.m.j.HeartBeatUploadService (partial)
+  12-08 01:49:08.393 - 1000 - ACQ *job*/c.m.d/.m.j.HeartBeatUploadService (partial)
+  12-08 01:49:08.398 - 1000 - REL *job*/c.m.d/.m.j.HeartBeatUploadService
+  12-08 01:49:08.405 - 1000 - REL *job*/c.m.d/.m.j.HeartBeatUploadService
+  12-08 01:49:08.413 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:49:08.413 - 1000 - REL *alarm*
+  12-08 01:49:08.420 - 1000 - REL NetworkStats
+  12-08 01:49:23.952 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:49:23.955 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:49:29.743 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:49:29.744 - 1001 - REL *telephony-radio*
+  12-08 01:49:29.744 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:49:29.783 - 1001 - REL *telephony-radio*
+  12-08 01:49:29.783 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:49:29.784 - 1001 - REL *telephony-radio*
+  12-08 01:49:33.826 - 10167 - ACQ VoiceTrigger:WakeupEvent (partial)
+  12-08 01:49:33.892 - 1041 - ACQ AudioIn (partial)
+  12-08 01:49:33.892 - 1041 - REL AudioIn
+  12-08 01:49:33.897 - 1041 - ACQ AudioIn (partial)
+  12-08 01:49:33.897 - 1041 - REL AudioIn
+  12-08 01:49:33.912 - 1041 - ACQ AudioIn (partial)
+  12-08 01:49:33.913 - 1041 - REL AudioIn
+  12-08 01:49:33.913 - 1041 - ACQ AudioIn (partial)
+  12-08 01:49:34.447 - 1041 - REL AudioIn
+  12-08 01:49:34.447 - 1041 - ACQ AudioIn (partial)
+  12-08 01:49:34.568 - 1041 - REL AudioIn
+  12-08 01:49:34.572 - 1041 - ACQ AudioIn (partial)
+  12-08 01:49:34.573 - 1041 - REL AudioIn
+  12-08 01:49:34.575 - 1041 - ACQ AudioIn (partial)
+  12-08 01:49:34.575 - 1041 - REL AudioIn
+  12-08 01:49:34.628 - 10167 - REL VoiceTrigger:WakeupEvent
+  12-08 01:49:36.395 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:49:36.403 - 1000 - REL NetworkStats
+  12-08 01:49:38.049 - 1000 - ACQ *alarm* (partial)
+  12-08 01:49:38.072 - 1000 - REL *alarm*
+  12-08 01:49:43.965 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:49:43.967 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:49:51.640 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:49:51.649 - 1000 - REL NetworkStats
+  12-08 01:49:52.041 - 1000 - ACQ *alarm* (partial)
+  12-08 01:49:52.043 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:49:52.052 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:49:52.053 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:49:52.054 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:49:52.054 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:49:52.059 - 10255 - ACQ MicroMsg.Alarm (partial)
+  12-08 01:49:52.060 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:49:52.061 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:49:52.062 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:49:52.063 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:49:52.063 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:49:52.072 - 1000 - REL *alarm*
+  12-08 01:49:52.073 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:49:52.074 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:49:52.075 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:49:52.076 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:49:52.132 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-08 01:49:52.133 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:49:52.134 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-08 01:49:52.135 - 10255 - REL MicroMsg:ReentrantGuard
+  12-08 01:49:52.186 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:49:52.261 - 10255 - REL MicroMsg.Alarm
+  12-08 01:49:52.566 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-08 01:50:00.002 - 1000 - ACQ *alarm* (partial)
+  12-08 01:50:00.003 - 1000 - REL *alarm*
+  12-08 01:50:03.989 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:50:03.992 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:50:04.557 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:50:04.558 - 1001 - REL *telephony-radio*
+  12-08 01:50:04.558 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:50:04.605 - 1001 - REL *telephony-radio*
+  12-08 01:50:04.605 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:50:04.606 - 1001 - REL *telephony-radio*
+  12-08 01:50:24.006 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:50:24.008 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:50:34.451 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:50:34.460 - 1000 - REL NetworkStats
+  12-08 01:50:44.033 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:50:44.036 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:50:51.642 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:50:51.650 - 1000 - REL NetworkStats
+  12-08 01:51:00.003 - 1000 - ACQ *alarm* (partial)
+  12-08 01:51:00.007 - 1000 - REL *alarm*
+  12-08 01:51:04.059 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:51:04.061 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:51:24.083 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:51:24.086 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:51:38.155 - 1000 - ACQ *alarm* (partial)
+  12-08 01:51:38.157 - 1000 - REL *alarm*
+  12-08 01:51:41.078 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:51:41.086 - 1000 - REL NetworkStats
+  12-08 01:51:44.109 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:51:44.111 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:51:51.641 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:51:51.649 - 1000 - REL NetworkStats
+  12-08 01:51:54.202 - 1000 - ACQ *alarm* (partial)
+  12-08 01:51:54.203 - 1000 - REL *alarm*
+  12-08 01:52:00.004 - 1000 - ACQ *alarm* (partial)
+  12-08 01:52:00.004 - 1000 - REL *alarm*
+  12-08 01:52:04.125 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:52:04.127 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:52:24.150 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:52:24.152 - 10196 - REL QcrilOemhookMsgTunnel
+  12-08 01:52:29.041 - 1000 - ACQ *launch* (partial)
+  12-08 01:52:29.101 - 1000 - REL *launch*
+  12-08 01:52:34.513 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:52:34.514 - 1001 - REL *telephony-radio*
+  12-08 01:52:34.514 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:52:34.554 - 1001 - REL *telephony-radio*
+  12-08 01:52:34.554 - 1001 - ACQ *telephony-radio* (partial)
+  12-08 01:52:34.555 - 1001 - REL *telephony-radio*
+  12-08 01:52:42.578 - 1000 - ACQ NetworkStats (partial)
+  12-08 01:52:42.586 - 1000 - REL NetworkStats
+  12-08 01:52:44.166 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-08 01:52:44.168 - 10196 - REL QcrilOemhookMsgTunnel
+  -
+  Events: 2022, Time-Resets: 576
+  Buffer, Bytes used: 10239
+FaceDownDetector:
+  mFaceDown=false
+  mActive=false
+  mLastFlipTime=0
+  mSensorMaxLatencyMicros=2000000
+  mUserInteractionBackoffMillis=60000
+  mPreviousResultTime=0
+  mPreviousResultType=1
+  mMillisSaved=0
+  mZAccelerationThreshold=-9.5
+  mAccelerationThreshold=0.2
+  mTimeThreshold=PT1S
+AmbientDisplaySuppressionController:
+ ambientDisplaySuppressed=false
+ mSuppressionTokens={}
+
+Low Power Standby Controller:
+  mIsActive=false
+  mIsEnabled=false
+  mSupportedConfig=false
+  mEnabledByDefaultConfig=false
+  mStandbyTimeoutConfig=0
+  mAllowlistUids=[]

@@ -1,0 +1,6 @@
+=== A 侧 B6 run2 (2026-12-08 02:10) ===
+  mCurrentFocus=Window{938d2a1 u0 com.miui.notes/com.miui.notes.ui.NotesListActivity}
+FOUND: 'dsh test 0808'
+FOUND: 'dsh test 0808'
+dsh test 条目数: 2
+判定：通过（第2次同样真实新建；列表共 2 条 dsh test 0808，待清理）

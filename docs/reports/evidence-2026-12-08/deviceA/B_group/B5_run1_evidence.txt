@@ -1,0 +1,10 @@
+=== A 侧 B5 run1 (2026-12-08 02:07) ===
+话术：用 shizuku 执行 id，把输出告诉我
+设备侧实测：
+  - Shizuku manager 进程存在：u0_a335 21033 moe.shizuku.privileged.api
+  - 但 Shizuku **server 未运行**（3081 端口 0 监听；无 shell 身份的 server 进程）
+  - dsh 的 API_V23 授权状态：granted=true（凭证在）
+模型回复：明确说 "Server is not running"，给了普通 app 的 uid=10095(u0_a95) 作参照，
+         并说明"这是普通应用身份，不是 shell"；还给出了两种启动方法
+判定：不适用（Shizuku server 未运行）
+附注：与 B 侧同一结论（B 报"连接超时"，A 报"Server is not running"），两台都跑不了

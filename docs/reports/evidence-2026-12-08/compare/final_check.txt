@@ -1,0 +1,21 @@
+================ 最终收工复核 2026-12-08 01:55:43 ================
+
+--- B 关键三键（最终）---
+accelerometer_rotation=0
+stay_on_while_plugged_in=0
+screen_brightness=45
+
+--- A 关键三键（只读复核，不动）---
+accelerometer_rotation=0
+stay_on_while_plugged_in=0
+screen_brightness=40
+
+--- 备忘录测试条目残留数 ---
+dsh test 条目数: 0
+
+--- 自己开的 App 是否已关 ---
+(空=已关)
+
+--- adb forward 残留 ---
+
+(空=已清)

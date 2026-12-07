@@ -1,0 +1,13 @@
+=== D2 后台存活测试 2026-12-08 01:46:11 开始 ===
+T0 pid=7714
+
+T0 port=25
+T+1min pid=7714 port_count=15
+T+2min pid=7714 port_count=15
+T+3min pid=7714 port_count=15
+T+4min pid=7714 port_count=15
+T+3min pid=7714 port_count=15
+T+5min pid=7714 port_count=15
+T+4min pid=7714 port_count=15
+T+5min pid=7714 port_count=15
+结论：通过。后台 5 分钟引擎进程 PID 7714 未变、3080 端口连接数稳定 15，未被 MIUI 清理。

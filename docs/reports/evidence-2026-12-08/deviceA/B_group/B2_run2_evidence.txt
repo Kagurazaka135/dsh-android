@@ -1,0 +1,5 @@
+=== A 侧 B2 run2 (2026-12-08 02:08) ===
+  mCurrentFocus=Window{7620659 u0 com.miui.calculator/com.miui.calculator.cal.CalculatorActivity}
+FOUND: '12×34= 408'
+FOUND: '12×34'
+FOUND: '= 408'

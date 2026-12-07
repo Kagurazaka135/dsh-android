@@ -1,0 +1,15 @@
+=== A 语音入口差异初查 2026-12-08 02:00:23 ===
+A Web UI 有按钮：'打开语音输入引导'（DOM 可见）
+B Web UI 无此按钮（同一 APK 1.21.10，同为 DeepSeek-V41-Flash）
+=> 待查：语音输入入口是否按权限/可用性条件显示
+-- A 的语音相关权限 --
+        e105da7 com.deepseek.harness/.DshRecognitionService filter faaf254 permission android.permission.BIND_RECOGNITION_SERVICE
+        5072ec1 com.deepseek.harness/.DshVoiceInteractionService filter e93e666 permission android.permission.BIND_VOICE_INTERACTION
+      android.permission.RECORD_AUDIO
+        android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+-- B 的语音相关权限 --
+        34f6044 com.deepseek.harness/.DshRecognitionService filter b8e52d permission android.permission.BIND_RECOGNITION_SERVICE
+        a31c6d6 com.deepseek.harness/.DshVoiceInteractionService filter 14b0d57 permission android.permission.BIND_VOICE_INTERACTION
+      android.permission.RECORD_AUDIO
+        android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.RECORD_AUDIO: granted=false

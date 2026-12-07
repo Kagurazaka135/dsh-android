@@ -1,0 +1,25 @@
+
+=== B Shizuku 安装详情 2026-12-08 02:21:56 ===
+-- primaryCpuAbi / 安装路径 --
+    codePath=/data/app/~~FHjeq4R9-mxYQ5VpoATOMg==/moe.shizuku.privileged.api-zt7ovTaWPYELEyUS0DxtYg==
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    versionName=13.6.0.r1086.2650830c
+    splits=[base]
+    installerPackageName=com.android.vending
+-- APK 内 native libs --
+apk=/data/app/~~FHjeq4R9-mxYQ5VpoATOMg==/moe.shizuku.privileged.api-zt7ovTaWPYELEyUS0DxtYg==/base.apk
+    16384  1981-01-01 01:01   lib/x86_64/libshizuku.so
+    21512  1981-01-01 01:01   lib/arm64-v8a/librish.so
+   109948  1981-01-01 01:01   lib/x86/libadb.so
+    13876  1981-01-01 01:01   lib/x86/libshizuku.so
+    12980  1981-01-01 01:01   lib/armeabi-v7a/librish.so
+   138088  1981-01-01 01:01   lib/x86_64/libadb.so
+    16680  1981-01-01 01:01   lib/arm64-v8a/libshizuku.so
+    62624  1981-01-01 01:01   lib/armeabi-v7a/libadb.so
+    18840  1981-01-01 01:01   lib/x86_64/librish.so
+    11716  1981-01-01 01:01   lib/armeabi-v7a/libshizuku.so
+    90792  1981-01-01 01:01   lib/arm64-v8a/libadb.so
+    16328  1981-01-01 01:01   lib/x86/librish.so
+-- 设备 ABI --
+arm64-v8a,armeabi-v7a,armeabi

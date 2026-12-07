@@ -1,0 +1,21 @@
+=== B2 run1 device-side evidence 2026-12-08 01:31:17 ===
+-- current focus --
+  mCurrentFocus=Window{e7881ad u0 com.miui.calculator/com.miui.calculator.cal.CalculatorActivity}
+-- calculator activity --
+    topResumedActivity=ActivityRecord{c0e9ac5 u0 com.miui.calculator/.cal.CalculatorActivity} t53}
+  ResumedActivity: ActivityRecord{c0e9ac5 u0 com.miui.calculator/.cal.CalculatorActivity} t53}
+-- calculator process --
+u0_a236      32237   903 6635424 141832 0                   0 S com.miui.calculator
+-- display text --
+text="计算"
+text="换算"
+text="= 408"
+text="7"
+text="4"
+text="1"
+text="e"
+text="8"
+text="5"
+text="2"
+text="0"
+text="9"

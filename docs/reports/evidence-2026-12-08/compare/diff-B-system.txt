@@ -1,0 +1,8 @@
+15c15
+< accelerometer_rotation=0
+---
+> accelerometer_rotation=1
+201c201
+< key_opened_search_launch_time=1796584988147
+---
+> key_opened_search_launch_time=1796664629517

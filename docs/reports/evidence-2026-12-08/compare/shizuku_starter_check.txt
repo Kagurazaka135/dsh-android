@@ -1,0 +1,11 @@
+=== starter 文件身份核查 2026-12-08 02:28:24 ===
+--- A ---
+starter 时间/大小: -rw-rw---- 1 u0_a335 ext_data_rw 16448 2025-12-04 01:09 /sdcard/Android/data/moe.shizuku.privileged.api/starter
+starter md5: d08ac917fe1059473b746570bcd53dc0  /sdcard/Android/data/moe.shizuku.privileged.api/starter
+starter 文件类型: 0000000 177   E   L   F 002 001 001  \0  \0  \0  \0  \0  \0  \0  \0  \0
+APK 内 libshizuku.so md5: 24cfabcfe55e665fecae845bccde7111  -
+--- B ---
+starter 时间/大小: -rw-rw---- 1 u0_a415 sdcard_rw 16448 2024-09-03 10:54 /sdcard/Android/data/moe.shizuku.privileged.api/starter
+starter md5: d08ac917fe1059473b746570bcd53dc0  /sdcard/Android/data/moe.shizuku.privileged.api/starter
+starter 文件类型: 0000000 177   E   L   F 002 001 001  \0  \0  \0  \0  \0  \0  \0  \0  \0
+APK 内 libshizuku.so md5: 24cfabcfe55e665fecae845bccde7111  -

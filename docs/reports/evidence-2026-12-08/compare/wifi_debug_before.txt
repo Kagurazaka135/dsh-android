@@ -1,0 +1,9 @@
+=== 无线调试原值（改动前）2026-12-08 02:24:31 ===
+--- B ---
+adb_wifi_enabled=0
+adb_enabled=1
+开发者选项=1
+--- A ---
+adb_wifi_enabled=0
+adb_enabled=1
+开发者选项=1

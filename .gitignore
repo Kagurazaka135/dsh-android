@@ -62,6 +62,10 @@ memory/摸清报告.md
 # 取证原件（logcat 全量 dump、cookie、大文件；只留本机，报告里引用即可）
 取证-*-evidence/
 
+# 真机测试原始证据（含真实设备序列号 / MAC / 账号 / 截图里的私人笔记）
+# 只留本地核对；公开仓库里只放脱敏副本 evidence-YYYY-MM-DD/
+docs/reports/evidence-*-raw/
+
 # ⚠️ 逆向审计产物：只留本机，绝不入库
 #   - 逆向/ 目录：反编译出来的 APK、Manifest、so 清单、ROM 提取物
 #   - 逆向审计-*.md：含逆向内容的报告（引用了闭源代码结构）

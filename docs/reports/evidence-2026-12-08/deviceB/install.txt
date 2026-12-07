@@ -1,0 +1,3 @@
+Performing Streamed Install
+adb.exe: failed to install G:/code/dsh-android/_apk/DeepSeekHarness-1.21.10-confirm.apk: Failure [INSTALL_FAILED_USER_RESTRICTED: Install canceled by user]
+

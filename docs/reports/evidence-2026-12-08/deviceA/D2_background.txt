@@ -1,0 +1,16 @@
+=== A 侧 D2：后台 5 分钟存活 2026-12-08 02:14:19 ===
+T0 pid=18124
+
+T0 port=30
+T+1min pid=18124 port_count=25
+T+2min pid=18124 port_count=15
+T+補采(02:17:17) pid=18124 port_count=15
+T+3min pid=18124 port_count=15
+T+4min pid=18124 port_count=15
+T+5min(约) 02:19:02 pid=18124 port=15
+focus=  mCurrentFocus=Window{ab766d2 u0 com.miui.home/com.miui.home.launcher.Launcher}
+T+5min pid=18124 port_count=15
+T+5min 02:20:02 pid=18124 port_count=15
+结论：通过（后台 5 分钟 PID 18124 未变、端口连接稳定 15；未被 HyperOS 清理）
+回前台 focus=  mCurrentFocus=Window{c2a3fcb u0 com.deepseek.harness/com.deepseek.harness.MainActivity}
+回前台 pid=18124

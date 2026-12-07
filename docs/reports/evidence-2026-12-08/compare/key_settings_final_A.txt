@@ -1,0 +1,20 @@
+=== A 三键 final 2026-12-08 02:17:04 ===
+accelerometer_rotation=1
+stay_on_while_plugged_in=0
+screen_brightness=40
+screen_brightness_mode=1
+enabled_accessibility_services=cn.litiaotiao.app/com.litiaotiao.app.LttService
+
+!!! A 侧 accelerometer_rotation 漂移 !!!
+baseline=0 -> after=1（主人故意关的旋转锁定被打开了）
+核查：本任务对 A 从未发出 settings put / svc / wm 改旋转；未点过控制中心旋转图标。
+      与历史记录一致（该键在 MIUI 上反复 0->1 漂移，任务书 §3 已列为已知漂移）。
+处置：必须还原到原值 0。
+
+还原后 accelerometer_rotation=0（settings get 复核）
+
+=== 最终三键复核 2026-12-08 02:17:12 ===
+accelerometer_rotation=0
+stay_on_while_plugged_in=0
+screen_brightness=40
+（baseline: 0 / 0 / 36；brightness 40 系自动亮度 mode=1 所致）

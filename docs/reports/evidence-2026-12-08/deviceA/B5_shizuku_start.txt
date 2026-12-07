@@ -1,0 +1,34 @@
+
+=== A Shizuku 对照 ===
+    codePath=/data/app/~~Q5PCb7kM8GH63mzLd4CyJQ==/moe.shizuku.privileged.api-gqFtQb5IO3VDKNccOSj6nw==
+    primaryCpuAbi=arm64-v8a
+    versionName=13.6.0.r1086.2650830c
+    splits=[base]
+    installerPackageName=com.android.vending
+--- A: ABI list ---
+arm64-v8a,armeabi-v7a,armeabi
+--- A: 启动尝试 ---
+info: start.sh begin
+info: attempt to copy starter from /storage/emulated/0/Android/data/moe.shizuku.privileged.api/starter to /data/local/tmp/shizuku_starter
+info: exec /data/local/tmp/shizuku_starter
+info: starter begin
+info: killing old process...
+info: apk path is /data/app/~~Q5PCb7kM8GH63mzLd4CyJQ==/moe.shizuku.privileged.api-gqFtQb5IO3VDKNccOSj6nw==/base.apk
+info: starting server...
+info: shizuku_starter exit with 0
+--- A: logcat ---
+12-08 02:22:02.486 D/Shizuku (26435): exec app_process
+12-08 02:22:02.573 W/app_process(26435): type=1400 audit(0.0:95586): avc:  denied  { read } for  name="u:object_r:vendor_audio_prop:s0" dev="tmpfs" ino=413 scontext=u:r:shell:s0 tcontext=u:object_r:vendor_audio_prop:s0 tclass=file permissive=0
+12-08 02:22:02.583 I/shizuku_server(26435): Using CollectorTypeCC GC.
+12-08 02:22:02.583 I/shizuku_server(26435): MMAP_TRYLOCK is supported in uffd errno:2 addr:0x7277c7c000 size:4096
+12-08 02:22:02.659 D/shizuku_server(26435): u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/8/icu") succeeded. 
+12-08 02:22:02.659 D/shizuku_server(26435): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt75l.dat
+12-08 02:22:02.704 D/AndroidRuntime(26435): Calling main entry rikka.shizuku.server.ShizukuService
+12-08 02:22:02.713 W/MiuiStubRegistry(26435): 	at rikka.shizuku.server.ShizukuService.main(SourceFile:15)
+12-08 02:22:02.718 E/shizuku_server(26435): register_android_view_SurfaceRuntimeShader  
+12-08 02:22:02.718 E/shizuku_server(26435): register_android_view_SurfaceRuntimeShader  0
+12-08 02:22:02.724 E/AndroidRuntime(26435): java.lang.UnsatisfiedLinkError: dlopen failed: library "/data/app/~~Q5PCb7kM8GH63mzLd4CyJQ==/moe.shizuku.privileged.api-gqFtQb5IO3VDKNccOSj6nw==/base.apk!/lib/arm64-v8a/librish.so" not found
+12-08 02:22:02.724 E/AndroidRuntime(26435): 	at rikka.shizuku.server.ShizukuService.<init>(SourceFile:1)
+12-08 02:22:02.724 E/AndroidRuntime(26435): 	at rikka.shizuku.server.ShizukuService.main(SourceFile:20)
+--- A: 进程 ---
+21033 u0_a335      moe.shizuku.privileged.api

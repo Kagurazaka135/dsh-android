@@ -1,0 +1,6 @@
+=== A 侧 B3 run1 (2026-12-08 02:04) ===
+话术：打开设置
+设备侧实测：
+  focus = com.android.settings/com.android.settings.MainSettings
+  节点：搜索系统设置项 | 漫不经心の干饭人 | 我的设备 | WLAN | 干饭人の网 | 蓝牙 | 已开启 ...
+判定：通过

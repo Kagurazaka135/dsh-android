@@ -1,0 +1,10 @@
+=========== D 组保活测试 2026-12-08 01:43:47 ===========
+=== D1 通知渠道（B） ===
+mId='dsh_engine', mName=引擎保活, mDescription=hasDescription , mImportance=2
+mId='dsh_voice', mName=语音服务, mDescription=hasDescription , mImportance=2
+
+=== D1 通知渠道（A 对照） ===
+mId='dsh_engine', mName=引擎保活, mDescription=hasDescription , mImportance=2
+mId='dsh_voice', mName=语音服务, mDescription=hasDescription , mImportance=2
+mId='dsh_ai_notify', mName=AI 通知, mDescription=hasDescription , mImportance=3
+mId='dsh_overlay', mName=黑鲸鱼悬浮窗, mDescription=hasDescription , mImportance=2

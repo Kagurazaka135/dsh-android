@@ -1,0 +1,4 @@
+=== D4 保活入口跳转（B） 2026-12-08 01:45:32 ===
+Status: ok
+Activity: com.miui.powerkeeper/.ui.HiddenAppsConfigActivity
+  mCurrentFocus=Window{d21e726 u0 com.deepseek.harness/com.deepseek.harness.MainActivity}

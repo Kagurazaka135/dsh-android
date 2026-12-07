@@ -1,0 +1,18 @@
+143,144c143,144
+< ble_scan_low_power_interval_ms=660
+< ble_scan_low_power_window_ms=66
+---
+> ble_scan_low_power_interval_ms=3000
+> ble_scan_low_power_window_ms=200
+256c256
+< extent_move_time=0
+---
+> extent_move_time=1
+258c258
+< fast_connect_ble_scan_mode=1
+---
+> fast_connect_ble_scan_mode=2
+508c508
+< sensor_state_extent_move=2
+---
+> sensor_state_extent_move=0

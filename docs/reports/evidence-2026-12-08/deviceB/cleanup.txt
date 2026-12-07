@@ -1,0 +1,26 @@
+=== 收工清理 2026-12-08 01:54:03 ===
+--- 清理前 B 的 app 进程 ---
+system        5376   903 7964044  11248 0                   0 S com.miui.securitycenter.remote
+system        6130   903 7659524  49412 0                   0 S com.miui.securitycenter
+u0_a254       6552   903 7615216 130912 0                   0 S com.miui.notes
+u0_a254       7166   903 6912340  94616 0                   0 S com.miui.notes:widgetProvider
+system       24129   903 7365480 214548 0                   0 S com.android.settings
+u0_a236      32237   903 6664620 111284 0                   0 S com.miui.calculator
+--- 清理：计算器/备忘录/设置/安全中心 ---
+--- 清理后 ---
+system        9469   903 7955488 185984 0                   0 S com.miui.securitycenter.remote
+system        9524   903 6744476  98524 0                   0 S com.miui.securitycenter
+--- 回桌面 ---
+  mCurrentFocus=Window{2f9eae0 u0 com.miui.home/com.miui.home.launcher.Launcher}
+--- deepseek 进程（保留，任务要求）---
+u0_a264       7714   903 32452464 185832 0                  0 S com.deepseek.harness
+u0_a264       7844   903 6184896  71408 0                   0 S com.deepseek.harness:voice
+--- 截图产物清理（测试证据已拷出）---
+screen-1796664824767.png
+screen-1796665084797.png
+
+说明：
+- com.miui.calculator / com.miui.notes / com.android.settings 已 force-stop 并确认进程消失
+- com.miui.securitycenter 被系统自动重新拉起（系统常驻组件，D4 检查电池页时触发）
+- dsh 进程保留（B 的测试对象，任务要求）
+- /sdcard/DeepSeekHarness/screenshots/ 下 2 张测试截图保留（属 App 自身产物，非系统状态）

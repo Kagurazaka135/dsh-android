@@ -1,0 +1,7 @@
+=== A 侧 B6 run1 (2026-12-08 02:05) ===
+话术：在备忘录新建一条，输入 dsh test 0808
+设备侧实测：
+  focus = com.miui.notes/com.miui.notes.ui.NotesListActivity
+  节点 text='dsh test 0808' bounds=[102,811][640,894]
+判定：通过（备忘录真实新建，内容一致）
+待办：测完删除这条测试备忘

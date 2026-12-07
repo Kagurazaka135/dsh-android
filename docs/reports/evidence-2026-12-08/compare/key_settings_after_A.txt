@@ -1,0 +1,22 @@
+=== A 关键三键 after 复核 2026-12-08 01:49:08 ===
+accelerometer_rotation=0
+stay_on_while_plugged_in=0
+screen_brightness=40
+screen_off_timeout=600000
+
+!!! 发现漂移 !!!
+screen_brightness: baseline=36 -> after=40
+
+核查「是否本测试命令所致」：
+1. 本任务对 A 只发出过：getprop/dumpsys/settings get/pm list/ps/logcat/ls/stat/screencap(仅B)/am start 一次(HOME/PowerDetailActivity)
+2. 全程未发出任何 `settings put`（可用命令历史核对）
+3. 未发出 adapter/brightness 相关 svc/wm 命令
+4. 未点亮屏幕（A 全程 mWakefulness=Dozing）
+结论：非本测试命令所致，最可能是主人日常使用中的自动亮度/手动调节。
+处置：不擅自改回 36（避免"恢复默认≠恢复原状"的二次误伤），已在报告中记录并报主人决定。
+
+【追加核查 01:49:30】
+screen_brightness_mode = 1（自动亮度已开启）
+mWakefulness = Awake（屏幕亮起，主人正在使用 A）
+=> brightness 36 -> 40 可完全归因于自动亮度在环境光/使用中的正常调节。
+=> 结论确认为「非本测试命令所致」。已停止对 A 的一切 adb 操作。

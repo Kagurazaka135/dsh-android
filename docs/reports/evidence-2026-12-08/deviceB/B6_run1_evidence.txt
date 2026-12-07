@@ -1,0 +1,15 @@
+=== B6 run1 evidence 2026-12-08 01:35:36 ===
+  mCurrentFocus=Window{8434873 u0 com.miui.notes/com.miui.notes.ui.NotesListActivity}
+text="笔记"
+text="待办"
+text="全部"
+text="通话笔记"
+text="未分类"
+text="凌晨1:35"
+text="10月22日"
+text="10月25日"
+text="10月17日"
+text="10月16日"
+-- 笔记列表实测 --
+text="dsh test 0808\n\n无附加文案" class=android.widget.TextView resource-id=com.miui.notes:id/preview bounds=[93,619][482,758]
+判定：通过（备忘录真实新建条目，内容与话术完全一致；11 字）

@@ -1,0 +1,6 @@
+# A/B 映射表（2026-12-08，adb devices -l 实测）
+# A = 已装 dsh-android 的日常机
+A  serial=A-0001-SERIAL  model=2206122SC  manufacturer=Xiaomi  device=unicorn   Android=15/SDK35  ROM=V816 / OS3.0.4.0.VLECNXM
+# B = 本任务新装 dsh-android 的测试机
+B  serial=B-0002-SERIAL  model=M2102J2SC  manufacturer=Xiaomi  device=thyme     Android=13/SDK33  ROM=V140 / V14.0.23.4.17.DEV (test-keys)
+# adb: C:/Tools/scrcpy/scrcpy-win64-v5.0.1/adb.exe (1.0.41 / 37.0.1)

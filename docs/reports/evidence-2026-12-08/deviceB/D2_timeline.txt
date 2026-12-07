@@ -1,0 +1,20 @@
+2026-12-08 01:43:51
+u0_a264      28574   903 33217108 119344 0                  0 S com.deepseek.harness
+u0_a264      28662   903 6154176  75140 0                   0 S com.deepseek.harness:voice
+PID before force-stop: 28574
+2026-12-08 01:44:00 force-stop
+T+10s pidof=
+T+20s pidof=
+T+30s pidof=
+T+40s pidof=
+T+50s pidof=
+T+60s pidof=
+=== 结论：force-stop 后引擎不自恢复（60 秒观测） ===
+2026-12-08 01:45:10 launch
+T+5s port3080_count=0
+T+10s port3080_count=0
+T+15s port3080_count=14
+=== D3 result ===
+force-stop 后：引擎 60 秒内无自恢复（pidof 空、3080 端口 0 连接）
+手动点 App 图标冷启动：15 秒内 3080 端口恢复监听（node 进程重新拉起）
+对应 App 行为：需用户手动打开 App 触发；不是系统级自启

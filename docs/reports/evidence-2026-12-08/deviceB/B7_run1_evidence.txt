@@ -1,0 +1,2 @@
+=== B7 run1 evidence 2026-12-08 01:36:10 ===
+  mCurrentFocus=Window{2f9eae0 u0 com.miui.home/com.miui.home.launcher.Launcher}

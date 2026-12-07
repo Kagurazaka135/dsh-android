@@ -1,0 +1,2 @@
+=== A 侧 B3 run2 (2026-12-08 02:09) ===
+  mCurrentFocus=Window{9c8669f u0 com.android.settings/com.android.settings.MainSettings}

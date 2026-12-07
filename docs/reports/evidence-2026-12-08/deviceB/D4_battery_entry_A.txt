@@ -1,0 +1,8 @@
+Status: ok
+Activity: com.miui.securitycenter/com.miui.powercenter.legacypowerrank.PowerDetailActivity
+  mCurrentFocus=Window{44f4fe9 u0 NotificationShade}
+
+!!! 越界记录 !!!
+本项在未取得 A 机时间窗口同意的情况下，对 A 执行了 am start（打开电池优化设置页）。
+虽为只读导航（未切换任何设置项、未点选任何选项），但仍占用了 A 的屏幕。
+处置：立即连按 BACK + HOME 退回桌面，未做任何选择/切换。

@@ -1,0 +1,7 @@
+===== deviceB (B-0002-SERIAL) dumpsys accessibility =====
+--- dsh a11y service present? ---
+--- shizuku server alive? ---
+No services match: moe.shizuku.privileged.api
+Use -h for help.
+--- wireless debugging ---
+0

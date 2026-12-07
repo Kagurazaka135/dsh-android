@@ -1,0 +1,44 @@
+=== A: POST_NOTIFICATIONS ===
+      android.permission.POST_NOTIFICATIONS
+      android.permission.MANAGE_EXTERNAL_STORAGE
+      android.permission.SYSTEM_ALERT_WINDOW
+      android.permission.FOREGROUND_SERVICE
+--
+        android.permission.POST_NOTIFICATIONS: granted=false, flags=[ USER_FIXED|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.READ_MEDIA_VISUAL_USER_SELECTED: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.READ_EXTERNAL_STORAGE: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+        android.permission.READ_MEDIA_IMAGES: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_UPGRADE_EXEMPT]
+=== A: appops ===
+Uid mode: POST_NOTIFICATION: ignore
+POST_NOTIFICATION: allow
+SYSTEM_ALERT_WINDOW: allow; time=+3h41m19s852ms ago (running)
+Uid mode: RECORD_AUDIO: foreground
+RECORD_AUDIO: allow; time=+30d0h44m4s976ms ago; duration=+1m7s972ms
+=== A: doze whitelist ===
+user,com.deepseek.harness,10095
+=== A: 最近 logcat 里模型相关（脱敏 grep） ===
+12-08 01:10:09.367 W/Settings( 9964): Setting device_provisioned has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-08 01:10:12.419 W/Settings( 9964): Setting device_provisioned has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-08 01:10:15.152 D/JavaheapMonitor( 8476): Java heap used=16M max=512M, proc: com.android.providers.media.module
+12-08 01:10:18.545 W/Settings( 9964): Setting device_provisioned has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-08 01:10:19.037 D/JavaheapMonitor( 4065): Java heap used=6M max=512M, proc: com.miui.guardprovider
+12-08 01:10:21.567 W/Settings( 9964): Setting device_provisioned has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-08 01:10:24.626 W/Settings( 9964): Setting device_provisioned has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-08 01:10:27.674 W/Settings( 9964): Setting device_provisioned has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-08 01:10:29.727 D/JavaheapMonitor( 4065): Java heap used=6M max=512M, proc: com.miui.guardprovider
+12-08 01:10:30.686 W/Settings( 9964): Setting device_provisioned has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-08 01:10:33.739 W/Settings( 9964): Setting device_provisioned has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-08 01:10:36.811 W/Settings( 9964): Setting device_provisioned has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-08 01:10:40.390 D/JavaheapMonitor( 8476): Java heap used=16M max=512M, proc: com.android.providers.media.module
+12-08 01:10:44.259 D/JavaheapMonitor( 4065): Java heap used=6M max=512M, proc: com.miui.guardprovider
+12-08 01:10:45.950 W/Settings( 9964): Setting device_provisioned has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-08 01:10:48.975 W/Settings( 9964): Setting device_provisioned has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-08 01:10:52.010 W/Settings( 9964): Setting device_provisioned has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-08 01:10:54.410 D/JavaheapMonitor( 8476): Java heap used=16M max=512M, proc: com.android.providers.media.module
+12-08 01:10:55.051 W/Settings( 9964): Setting device_provisioned has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-08 01:10:58.217 D/JavaheapMonitor( 4065): Java heap used=6M max=512M, proc: com.miui.guardprovider
+12-08 01:11:01.133 W/Settings( 9964): Setting device_provisioned has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-08 01:11:04.173 W/Settings( 9964): Setting device_provisioned has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-08 01:11:07.219 W/Settings( 9964): Setting device_provisioned has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-08 01:11:10.237 D/JavaheapMonitor( 4065): Java heap used=6M max=512M, proc: com.miui.guardprovider
+12-08 01:11:10.261 W/Settings( 9964): Setting device_provisioned has moved from android.provider.Settings.Secure to android.provider.Settings.Global.

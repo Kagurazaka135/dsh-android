@@ -1,0 +1,2 @@
+=== B2 run2 evidence 2026-12-08 01:32:16 ===
+  mCurrentFocus=Window{e7881ad u0 com.miui.calculator/com.miui.calculator.cal.CalculatorActivity}

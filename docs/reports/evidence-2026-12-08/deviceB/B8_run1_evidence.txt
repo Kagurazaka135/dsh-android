@@ -1,0 +1,19 @@
+=== B8 run1 evidence 2026-12-08 01:36:38 ===
+-- focus --
+  mCurrentFocus=Window{a5a2064 u0 com.android.settings/com.android.settings.MiuiSettings}
+-- after nodes --
+text="设置"
+text="WLAN"
+text="干饭人の网"
+text="蓝牙"
+text="已开启"
+text="个人热点"
+text="已关闭"
+text="VPN"
+text="连接与共享"
+text="壁纸与个性化"
+-- 前后对比 --
+before(01:36:0x): 设置 / 我的设备 / WLAN / 干饭人の网 / 蓝牙 / 已开启 ...
+after (01:36:38): 设置 / WLAN / 干饭人の网 / 蓝牙 / 已开启 / 个人热点 / 已关闭 / VPN / 连接与共享 / 壁纸与个性化
+差异：「我的设备」从可见列表消失；「壁纸与个性化」进入可见区 => 列表真实下移约一屏
+判定：通过
