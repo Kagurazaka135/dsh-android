@@ -1,0 +1,12 @@
+dsh web: http://127.0.0.1:3080/?token=<REDACTED>
+dsh web: opening the default browser; pass --no-open to disable
+web-app: could not open the default browser because spawn xdg-open EACCES; use the dsh web URL printed at startup
+dsh web: http://127.0.0.1:3080/?token=<REDACTED>
+dsh web: opening the default browser; pass --no-open to disable
+web-app: could not open the default browser because spawn xdg-open EACCES; use the dsh web URL printed at startup
+dsh web: http://127.0.0.1:3080/?token=<REDACTED>
+dsh web: opening the default browser; pass --no-open to disable
+web-app: could not open the default browser because spawn xdg-open EACCES; use the dsh web URL printed at startup
+dsh web: http://127.0.0.1:3080/?token=<REDACTED>
+dsh web: opening the default browser; pass --no-open to disable
+web-app: could not open the default browser because spawn xdg-open EACCES; use the dsh web URL printed at startup

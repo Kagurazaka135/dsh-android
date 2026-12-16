@@ -171,7 +171,9 @@ if [ -z "$DIR" ] || [ ! -f "$DIR/../pnpm/bin/pnpm.cjs" ]; then
   echo "dsh: 内置 pnpm 缺失（$DIR/../pnpm/bin/pnpm.cjs）" >&2
   exit 127
 fi
-exec "$NODE" "$DIR/../pnpm/bin/pnpm.cjs" --config.package-import-method=copy "$@"
+# --config 参数必须放 "$@" 之后：pnpm 启动器靠 argv[0] 判断 view/info 等是否需要透传给 npm，
+# 放在前面会顶掉 argv[0]，让 view 变成被 spawn 的外部命令（Android 上直接 EACCES）
+exec "$NODE" "$DIR/../pnpm/bin/pnpm.cjs" "$@" --config.package-import-method=copy
 PNPMEOF
   chmod +x "$P/staging/bin/pnpm"
   echo "  内置 pnpm: bin/pnpm + pnpm/ ($(du -sh "$P/staging/pnpm" | cut -f1))"

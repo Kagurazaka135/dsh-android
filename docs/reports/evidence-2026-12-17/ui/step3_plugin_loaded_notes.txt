@@ -1,0 +1,9 @@
+# 插件启用后界面/日志文本记录（已脱敏）
+# 来源：raw/ui/step3_after_enable.xml、raw/screenshots/step3_after_enable.png
+- 侧栏新增入口：`QQ 机器人`（content-desc，位于 插件 / 自动化任务 之间）
+- 插件页「已安装 1」分区：
+  - 名称：QQ 机器人 (dsh-qqbot)
+  - 描述：在 QQ 私聊和群聊里直接对话 DeepSeek Harness。
+  - 操作：启用 QQ 机器人 (dsh-qqbot)
+- 无错误提示、无白屏、Web UI 正常响应
+- dsh-web.log 行数 15 -> 43（新增 28 行：含 ASCII 二维码 22 行 + 两行提示 + 一行链接 + 空行）

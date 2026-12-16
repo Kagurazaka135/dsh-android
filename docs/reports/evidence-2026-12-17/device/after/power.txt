@@ -1,0 +1,2905 @@
+POWER MANAGER (dumpsys power)
+
+Power Manager State:
+  Settings power_manager_constants:
+    no_cached_wake_locks=true
+  mDirty=0x0
+  mWakefulness=Awake
+  mWakefulnessChanging=false
+  mIsPowered=true
+  mPlugType=1
+  mBatteryLevel=99
+  mBatteryLevelWhenDreamStarted=99
+  mDockState=0
+  mStayOn=false
+  mProximityPositive=false
+  mBootCompleted=true
+  mSystemReady=true
+  mEnhancedDischargeTimeElapsed=0
+  mLastEnhancedDischargeTimeUpdatedElapsed=0
+  mEnhancedDischargePredictionIsPersonalized=false
+  mHalAutoSuspendModeEnabled=false
+  mHalInteractiveModeEnabled=true
+  mWakeLockSummary=0x0
+  mNotifyLongScheduled=+54s521ms
+  mNotifyLongDispatched=-5s532ms
+  mNotifyLongNextCheck=(none)
+  mRequestWaitForNegativeProximity=false
+  mInterceptedPowerKeyForProximity=false
+  mSandmanScheduled=false
+  mBatteryLevelLow=false
+  mLightDeviceIdleMode=false
+  mDeviceIdleMode=false
+  mDeviceIdleWhitelist=[1000, 1001, 2000, 6101, 6102, 10069, 10070, 10073, 10109, 10112, 10114, 10123, 10125, 10127, 10128, 10129, 10130, 10131, 10132, 10147, 10152, 10154, 10156, 10160, 10162, 10172, 10173, 10178, 10181, 10183, 10184, 10190, 10191, 10196, 10197, 10199, 10201, 10203, 10220, 10234, 10235, 10237, 10239, 10240, 10254, 10255, 10260, 10264, 10280, 10309, 10345, 10427]
+  mDeviceIdleTempWhitelist=[]
+  mLowPowerStandbyActive=false
+  mLastWakeTime=136438834 (326357 ms ago)
+  mLastSleepTime=136425391 (339800 ms ago)
+  mLastSleepReason=timeout
+  mLastInteractivePowerHintTime=136728281 (36910 ms ago)
+  mLastScreenBrightnessBoostTime=0 (136765191 ms ago)
+  mScreenBrightnessBoostInProgress=false
+  mHoldingWakeLockSuspendBlocker=false
+  mHoldingDisplaySuspendBlocker=true
+  mLastFlipTime=0
+  mIsFaceDown=false
+
+Settings and Configuration:
+  mDecoupleHalAutoSuspendModeFromDisplayConfig=true
+  mDecoupleHalInteractiveModeFromDisplayConfig=false
+  mWakeUpWhenPluggedOrUnpluggedConfig=true
+  mWakeUpWhenPluggedOrUnpluggedInTheaterModeConfig=false
+  mTheaterModeEnabled=false
+  mSuspendWhenScreenOffDueToProximityConfig=false
+  mDreamsSupportedConfig=true
+  mDreamsEnabledByDefaultConfig=true
+  mDreamsActivatedOnSleepByDefaultConfig=false
+  mDreamsActivatedOnDockByDefaultConfig=true
+  mDreamsEnabledOnBatteryConfig=false
+  mDreamsBatteryLevelMinimumWhenPoweredConfig=-1
+  mDreamsBatteryLevelMinimumWhenNotPoweredConfig=15
+  mDreamsBatteryLevelDrainCutoffConfig=5
+  mDreamsEnabledSetting=true
+  mDreamsActivateOnSleepSetting=false
+  mDreamsActivateOnDockSetting=true
+  mDozeAfterScreenOff=true
+  mMinimumScreenOffTimeoutConfig=6000
+  mMaximumScreenDimDurationConfig=18000
+  mMaximumScreenDimRatioConfig=0.29999995
+  mAttentiveTimeoutConfig=-1
+  mAttentiveTimeoutSetting=-1
+  mAttentiveWarningDurationConfig=30000
+  mScreenOffTimeoutSetting=60000
+  mSleepTimeoutSetting=-1
+  mMaximumScreenOffTimeoutFromDeviceAdmin=9223372036854775807 (enforced=false)
+  mStayOnWhilePluggedInSetting=0
+  mScreenBrightnessModeSetting=1
+  mScreenBrightnessOverrideFromWindowManager=NaN
+  mUserActivityTimeoutOverrideFromWindowManager=-1
+  mUserInactiveOverrideFromWindowManager=false
+  mDozeScreenStateOverrideFromDreamManager=1
+  mDrawWakeLockOverrideFromSidekick=false
+  mDozeScreenBrightnessOverrideFromDreamManager=255
+  mScreenBrightnessMinimum=0.001709819
+  mScreenBrightnessMaximum=1.0
+  mScreenBrightnessDefault=0.14973131
+  mDoubleTapWakeEnabled=false
+  mIsVrModeEnabled=false
+  mForegroundProfile=0
+  mUserId=0
+
+Attentive timeout: -1 ms
+Sleep timeout: -1 ms
+Screen off timeout: 60000 ms
+Screen dim duration: 17999 ms
+mScreenProjectionEnabled: false
+mHangUpEnabled: false
+mSynergyModeEnable: false
+mSituatedDimmingDueToSynergy: false
+mLastRequestDimmingTime: 0
+mPendingSetDirtyDueToRequestDimming: false
+mUserActivityTimeoutOverrideFromMirrorManager: -1
+mBeingHangUp: false
+mDisableRotationDueToHangUp: false
+
+UID states (changing=false changed=false):
+  UID 1000:   ACTIVE  count=0 state=0
+  UID 1001:   ACTIVE  count=0 state=0
+  UID 1002:   ACTIVE  count=0 state=0
+  UID 1027:   ACTIVE  count=0 state=0
+  UID 1068:   ACTIVE  count=0 state=0
+  UID 6101: INACTIVE  count=0 state=19
+  UID 6102: INACTIVE  count=0 state=10
+  UID 6110:   ACTIVE  count=0 state=0
+  UID u0a65:   ACTIVE  count=0 state=0
+  UID u0a69: INACTIVE  count=0 state=10
+  UID u0a92: INACTIVE  count=0 state=19
+  UID u0a98:   ACTIVE  count=0 state=0
+  UID u0a99:   ACTIVE  count=0 state=0
+  UID u0a100:   ACTIVE  count=0 state=0
+  UID u0a103:   ACTIVE  count=0 state=0
+  UID u0a105:   ACTIVE  count=0 state=0
+  UID u0a109: INACTIVE  count=0 state=19
+  UID u0a113: INACTIVE  count=0 state=19
+  UID u0a114: INACTIVE  count=0 state=8
+  UID u0a121: INACTIVE  count=0 state=19
+  UID u0a122:   ACTIVE  count=0 state=5
+  UID u0a124: INACTIVE  count=0 state=19
+  UID u0a127:   ACTIVE  count=0 state=5
+  UID u0a129: INACTIVE  count=0 state=19
+  UID u0a135:   ACTIVE  count=0 state=0
+  UID u0a138:   ACTIVE  count=0 state=4
+  UID u0a139: INACTIVE  count=0 state=16
+  UID u0a152: INACTIVE  count=0 state=19
+  UID u0a154: INACTIVE  count=0 state=10
+  UID u0a160: INACTIVE  count=0 state=8
+  UID u0a167:   ACTIVE  count=0 state=0
+  UID u0a168: INACTIVE  count=0 state=19
+  UID u0a169: INACTIVE  count=0 state=19
+  UID u0a171:   ACTIVE  count=0 state=5
+  UID u0a173: INACTIVE  count=0 state=8
+  UID u0a178: INACTIVE  count=0 state=19
+  UID u0a181:   ACTIVE  count=0 state=4
+  UID u0a183:   ACTIVE  count=0 state=6
+  UID u0a190:   ACTIVE  count=0 state=4
+  UID u0a191: INACTIVE  count=0 state=19
+  UID u0a194:   ACTIVE  count=0 state=0
+  UID u0a196:   ACTIVE  count=0 state=0
+  UID u0a199: INACTIVE  count=0 state=19
+  UID u0a201:   ACTIVE  count=0 state=0
+  UID u0a204:   ACTIVE  count=0 state=6
+  UID u0a208:   ACTIVE  count=0 state=6
+  UID u0a212:   ACTIVE  count=0 state=0
+  UID u0a216:   ACTIVE  count=0 state=0
+  UID u0a224:   ACTIVE  count=0 state=0
+  UID u0a228:   ACTIVE  count=0 state=5
+  UID u0a230:   ACTIVE  count=0 state=6
+  UID u0a239:   ACTIVE  count=0 state=6
+  UID u0a243:   ACTIVE  count=0 state=4
+  UID u0a264:   ACTIVE  count=0 state=2
+  UID u0a273: INACTIVE  count=0 state=19
+  UID u0a309:   ACTIVE  count=0 state=5
+  UID u0a345: INACTIVE  count=0 state=10
+  UID u0a404:   ACTIVE  count=0 state=4
+  UID u0i77:   ACTIVE  count=0 state=3
+  UID u999a114:   ACTIVE  count=0 state=10
+
+Looper state:
+  Looper (PowerManagerService, tid 60) {6b2af5a}
+    Message 0: { when=+878ms what=1 target=com.android.server.display.AutomaticBrightnessController$AutomaticBrightnessHandler }
+    Message 1: { when=+878ms what=0 target=com.android.server.display.DualSensorPolicy$DualSensorPolicyHandler }
+    Message 2: { when=+5s91ms what=1 target=android.os.Handler }
+    Message 3: { when=+54s521ms what=4 target=android.os.Handler }
+    (Total messages: 4, polling=true, quitting=false)
+    Dump time: 2026-12-17 02:52:17.857 GMT+08:00
+    Package: system_server
+    Current looper: Looper (PowerManagerService, tid=2094)
+    History of long time messages on Looper (PowerManagerService, tid=2094):
+
+
+Wake Locks: size=0
+
+Suspend Blockers: size=5
+  PowerManagerService.Booting: ref count=0 []
+  PowerManagerService.WakeLocks: ref count=0 []
+  PowerManagerService.Display: ref count=1 [holding display: (12-17 02:46:51.503)]
+  PowerManagerService.Broadcasts: ref count=0 []
+  PowerManagerService.WirelessChargerDetector: ref count=0 []
+
+Display Power: com.android.server.power.PowerManagerService$1@51e458b
+
+Battery saving stats:
+  Battery Saver is currently: OFF
+    Times full enabled: 0
+    Times adaptive enabled: 0
+  
+  Drain stats:
+                     Battery saver OFF                          ON
+  NonDoze NonIntr:    377m    185mAh( 10%)     29.5mAh/h          0m      0mAh(  0%)      0.0mAh/h
+             Intr:    109m   1072mAh( 20%)    587.7mAh/h          0m      0mAh(  0%)      0.0mAh/h
+  Deep    NonIntr:  10905m   4977mAh( 83%)     27.4mAh/h          0m      0mAh(  0%)      0.0mAh/h
+             Intr:      0m      3mAh(  0%)    540.9mAh/h          0m      0mAh(  0%)      0.0mAh/h
+  Light   NonIntr:   1252m   1015mAh( 14%)     48.7mAh/h          0m      0mAh(  0%)      0.0mAh/h
+             Intr:      0m      2mAh(  0%)    621.0mAh/h          0m      0mAh(  0%)      0.0mAh/h
+
+Battery saver policy (*NOTE* they only apply when battery saver is ON):
+  Settings: battery_saver_constants
+    value: 
+  Settings: (overlay)
+    value: 
+  DeviceConfig: battery_saver
+    location_mode: 
+  mAccessibilityEnabled=false
+  mAutomotiveProjectionActive=false
+  mPolicyLevel=0
+  
+  Policy 'default full'
+    advertise_is_enabled=true
+    disable_vibration=true
+    disable_animation=false
+    defer_full_backup=true
+    defer_keyvalue_backup=true
+    enable_firewall=true
+    enable_datasaver=false
+    disable_launch_boost=true
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=0.5
+    location_mode=3
+    force_all_apps_standby=true
+    force_background_check=true
+    disable_optional_sensors=true
+    disable_aod=true
+    soundtrigger_mode=1
+    enable_quick_doze=true
+    enable_night_mode=true
+  
+  Policy 'current full'
+    advertise_is_enabled=true
+    disable_vibration=true
+    disable_animation=false
+    defer_full_backup=true
+    defer_keyvalue_backup=true
+    enable_firewall=true
+    enable_datasaver=false
+    disable_launch_boost=true
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=0.5
+    location_mode=3
+    force_all_apps_standby=true
+    force_background_check=true
+    disable_optional_sensors=true
+    disable_aod=true
+    soundtrigger_mode=1
+    enable_quick_doze=true
+    enable_night_mode=true
+  
+  Policy 'default adaptive'
+    advertise_is_enabled=false
+    disable_vibration=false
+    disable_animation=false
+    defer_full_backup=false
+    defer_keyvalue_backup=false
+    enable_firewall=false
+    enable_datasaver=false
+    disable_launch_boost=false
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=1.0
+    location_mode=0
+    force_all_apps_standby=false
+    force_background_check=false
+    disable_optional_sensors=false
+    disable_aod=false
+    soundtrigger_mode=0
+    enable_quick_doze=false
+    enable_night_mode=false
+  
+  Policy 'current adaptive'
+    advertise_is_enabled=false
+    disable_vibration=false
+    disable_animation=false
+    defer_full_backup=false
+    defer_keyvalue_backup=false
+    enable_firewall=false
+    enable_datasaver=false
+    disable_launch_boost=false
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=1.0
+    location_mode=0
+    force_all_apps_standby=false
+    force_background_check=false
+    disable_optional_sensors=false
+    disable_aod=false
+    soundtrigger_mode=0
+    enable_quick_doze=false
+    enable_night_mode=false
+  
+  Policy 'effective'
+    advertise_is_enabled=false
+    disable_vibration=false
+    disable_animation=false
+    defer_full_backup=false
+    defer_keyvalue_backup=false
+    enable_firewall=false
+    enable_datasaver=false
+    disable_launch_boost=false
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=1.0
+    location_mode=0
+    force_all_apps_standby=false
+    force_background_check=false
+    disable_optional_sensors=false
+    disable_aod=false
+    soundtrigger_mode=0
+    enable_quick_doze=false
+    enable_night_mode=false
+
+Battery saver state machine:
+  Enabled=false
+    full=false
+    adaptive=false
+  mState=1
+  mLastChangedIntReason=0
+  mLastChangedStrReason=null
+  mBootCompleted=true
+  mSettingsLoaded=true
+  mBatteryStatusSet=true
+  mIsPowered=true
+  mBatteryLevel=99
+  mIsBatteryLevelLow=false
+  mSettingAutomaticBatterySaver=0
+  mSettingBatterySaverEnabled=false
+  mSettingBatterySaverEnabledSticky=false
+  mSettingBatterySaverStickyAutoDisableEnabled=true
+  mSettingBatterySaverStickyAutoDisableThreshold=90
+  mSettingBatterySaverTriggerThreshold=0
+  mBatterySaverStickyBehaviourDisabled=false
+  mDynamicPowerSavingsDefaultDisableThreshold=80
+  mDynamicPowerSavingsDisableThreshold=80
+  mDynamicPowerSavingsEnableBatterySaver=false
+  mLastAdaptiveBatterySaverChangedExternallyElapsed=0
+AttentionDetector:
+ mIsSettingEnabled=true
+ mMaxExtensionMillis=900000
+ mPreDimCheckDurationMillis=2000
+ mEffectivePostDimTimeout=0
+ mLastUserActivityTime(excludingAttention)=136728281
+ mAttentionServiceSupported=false
+ mRequested=false
+
+Profile power states: size=0
+Display Group User Activity:
+  displayGroupId=0
+  userActivitySummary=0x1
+  lastUserActivityTime=136728281 (36912 ms ago)
+  lastUserActivityTimeNoChangeLights=134333788 (2431405 ms ago)
+  mWakeLockSummary=0x0
+
+Wireless Charger Detector State:
+  mGravitySensor={Sensor name="gravity  Non-wakeup", vendor="qualcomm", version=1, type=9, maxRange=156.99008, resolution=0.01, power=0.515, minDelay=5000}
+  mPoweredWirelessly=false
+  mAtRest=false
+  mRestX=0.0, mRestY=0.0, mRestZ=0.0
+  mDetectionInProgress=false
+  mDetectionStartTime=0 (never)
+  mMustUpdateRestPosition=false
+  mTotalSamples=0
+  mMovingSamples=0
+  mFirstSampleX=0.0, mFirstSampleY=0.0, mFirstSampleZ=0.0
+  mLastSampleX=0.0, mLastSampleY=0.0, mLastSampleZ=0.0
+Wake Lock Log
+  12-17 02:15:31.002 - 99910114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:15:31.005 - 10114 - REL CallbackRunner
+  12-17 02:15:31.007 - 10114 - REL GCM_WORK
+  12-17 02:15:31.020 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:15:31.030 - 1000 - ACQ DozeHost (partial)
+  12-17 02:15:31.033 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:15:31.038 - 1000 - REL DozeHost
+  12-17 02:15:31.039 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:15:31.104 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.a.s.GcmSchedulerWakeupService (partial)
+  12-17 02:15:31.108 - 1000 - REL Doze
+  12-17 02:15:31.145 - 1041 - ACQ AudioMix (partial)
+  12-17 02:15:31.145 - 1041 - ACQ AudioMix (partial)
+  12-17 02:15:31.145 - 1041 - ACQ AudioMix (partial)
+  12-17 02:15:31.146 - 1041 - ACQ AudioMix (partial)
+  12-17 02:15:31.152 - 1041 - REL AudioMix
+  12-17 02:15:31.152 - 1041 - ACQ AudioMix (partial)
+  12-17 02:15:31.179 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.a.s.GcmSchedulerWakeupService (partial)
+  12-17 02:15:31.208 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.a.j.NegotiationService (partial)
+  12-17 02:15:31.211 - 1001 - ACQ RILJ_ACK_WL (partial)
+  12-17 02:15:31.213 - 1001 - ACQ RILJ_ACK_WL (partial)
+  12-17 02:15:31.239 - 10099 - ACQ IWLAN_PROXY_WL (partial)
+  12-17 02:15:31.241 - 10099 - ACQ IWLAN_PROXY_WL (partial)
+  12-17 02:15:31.258 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:15:31.263 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:15:31.313 - 10099 - REL IWLAN_PROXY_WL
+  12-17 02:15:31.322 - 10099 - REL IWLAN_PROXY_WL
+  12-17 02:15:31.346 - 1001 - REL *telephony-radio*
+  12-17 02:15:31.346 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:15:31.347 - 1001 - REL *telephony-radio*
+  12-17 02:15:31.369 - 1001 - REL *telephony-radio*
+  12-17 02:15:31.369 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:15:31.369 - 1001 - REL *telephony-radio*
+  12-17 02:15:31.383 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:15:31.384 - 1001 - REL *telephony-radio*
+  12-17 02:15:31.384 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:15:31.385 - 10099 - ACQ IWLAN_PROXY_WL (partial)
+  12-17 02:15:31.396 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:15:31.398 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:15:31.404 - 10099 - REL IWLAN_PROXY_WL
+  12-17 02:15:31.411 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.a.j.NegotiationService (partial)
+  12-17 02:15:31.412 - 1001 - REL RILJ_ACK_WL
+  12-17 02:15:31.424 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:15:31.444 - 1001 - REL *telephony-radio*
+  12-17 02:15:31.444 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:15:31.444 - 1001 - REL *telephony-radio*
+  12-17 02:15:31.452 - 10114 - REL *gms_scheduler*/c.g.a.g/.a.j.NegotiationService
+  12-17 02:15:31.457 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:15:31.482 - 10114 - REL *gms_scheduler*/c.g.a.g/.a.j.NegotiationService
+  12-17 02:15:31.571 - 1001 - REL RILJ_ACK_WL
+  12-17 02:15:31.595 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:15:31.609 - 99910114 - REL CallbackRunner
+  12-17 02:15:31.624 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:15:31.630 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:15:31.632 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:15:31.632 - 10114 - REL CallbackRunner
+  12-17 02:15:31.681 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:15:31.684 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:15:31.702 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:15:31.739 - 1000 - REL *vibrator*
+  12-17 02:15:31.890 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:15:31.891 - 1001 - REL *telephony-radio*
+  12-17 02:15:31.891 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:15:31.893 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:15:31.893 - 1001 - REL *telephony-radio*
+  12-17 02:15:31.893 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:15:31.894 - 1001 - REL *telephony-radio*
+  12-17 02:15:31.894 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:15:31.895 - 1001 - REL *telephony-radio*
+  12-17 02:15:31.897 - 1001 - REL *telephony-radio*
+  12-17 02:15:31.897 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:15:31.898 - 1001 - REL *telephony-radio*
+  12-17 02:15:31.904 - 1000 - ACQ *job*/c.a.v/c.g.a.f.s.p.m.PhoneskyJobServiceMain (partial)
+  12-17 02:15:31.904 - 1000 - ACQ *job*/c.a.v/c.g.a.f.s.p.m.PhoneskyJobServiceMain (partial)
+  12-17 02:15:31.909 - 1000 - REL *job*/c.a.v/c.g.a.f.s.p.m.PhoneskyJobServiceMain
+  12-17 02:15:31.910 - 1000 - ACQ *job*/c.a.v/c.g.a.f.s.p.m.PhoneskyJobServiceMain (partial)
+  12-17 02:15:31.910 - 1000 - ACQ *job*/c.a.v/c.g.a.f.s.p.m.PhoneskyJobServiceMain (partial)
+  12-17 02:15:31.912 - 1000 - REL *job*/c.a.v/c.g.a.f.s.p.m.PhoneskyJobServiceMain
+  12-17 02:15:31.937 - 10109 - ACQ FlushLogs (partial)
+  12-17 02:15:32.311 - 10109 - REL FlushLogs
+  12-17 02:15:32.728 - 1000 - REL IpReachabilityMonitor.wlan0
+  12-17 02:15:33.087 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:15:33.109 - 1000 - REL NetworkStats
+  12-17 02:15:33.156 - 1041 - REL AudioMix
+  12-17 02:15:33.156 - 1041 - ACQ AudioMix (partial)
+  12-17 02:15:33.475 - 10114 - REL *gms_scheduler*/c.g.a.g/.a.s.GcmSchedulerWakeupService
+  12-17 02:15:33.478 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:15:33.487 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:15:33.488 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:15:33.494 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:15:34.145 - 1041 - REL AudioMix
+  12-17 02:15:34.146 - 1041 - REL AudioMix
+  12-17 02:15:34.158 - 1041 - REL AudioMix
+  12-17 02:15:35.470 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:15:35.496 - 1000 - REL NetworkStats
+  12-17 02:15:36.120 - 1000 - ACQ IpReachabilityMonitor.wlan0 (partial)
+  12-17 02:15:36.194 - 1041 - REL AudioMix
+  12-17 02:15:37.335 - 10114 - REL *gms_scheduler*/c.g.a.g/.a.s.GcmSchedulerWakeupService
+  12-17 02:15:37.337 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:15:37.357 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:15:37.358 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:15:37.365 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:15:39.744 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:15:39.749 - 1000 - REL NetworkStats
+  12-17 02:15:40.371 - 1000 - REL IpReachabilityMonitor.wlan0
+  12-17 02:15:42.132 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:15:42.144 - 1000 - REL NetworkStats
+  12-17 02:15:43.151 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:15:43.314 - 1000 - REL NetworkStats
+  12-17 02:15:43.987 - 1000 - ACQ *alarm* (partial)
+  12-17 02:15:43.990 - 1000 - REL *alarm*
+  12-17 02:15:43.999 - 10114 - ACQ GCM_WORK (partial)
+  12-17 02:15:44.001 - 10114 - ACQ GCM_CONN_ALARM (partial)
+  12-17 02:15:44.003 - 10114 - REL GCM_WORK
+  12-17 02:15:44.319 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:15:44.336 - 1000 - REL NetworkStats
+  12-17 02:15:45.339 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:15:45.349 - 1000 - REL NetworkStats
+  12-17 02:15:46.364 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:15:46.374 - 1000 - REL NetworkStats
+  12-17 02:15:46.882 - 10114 - ACQ GCM_WORK (partial)
+  12-17 02:15:46.900 - 10114 - REL GCM_WORK
+  12-17 02:15:46.901 - 10114 - ACQ GCM_WORK (partial)
+  12-17 02:15:46.904 - 10114 - REL GCM_WORK
+  12-17 02:15:47.308 - 10114 - ACQ GCM_READ (partial)
+  12-17 02:15:47.313 - 10114 - ACQ GCM_WORK (partial)
+  12-17 02:15:47.314 - 10114 - REL GCM_READ
+  12-17 02:15:47.315 - 10114 - ACQ GCM_READ (partial)
+  12-17 02:15:47.316 - 10114 - REL GCM_READ
+  12-17 02:15:47.325 - 10114 - REL GCM_CONN_ALARM
+  12-17 02:15:47.330 - 10114 - REL GCM_WORK
+  12-17 02:15:47.385 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:15:47.396 - 1000 - REL NetworkStats
+  12-17 02:15:48.401 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:15:48.411 - 1000 - REL NetworkStats
+  12-17 02:15:50.754 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:15:50.787 - 1000 - REL NetworkStats
+  12-17 02:15:50.990 - 1000 - REL wireless_charge
+  12-17 02:15:51.033 - 1000 - ACQ startDream (partial)
+  12-17 02:15:51.050 - 1000 - ACQ DozeHost (partial)
+  12-17 02:15:51.063 - 1000 - REL DozeHost
+  12-17 02:15:51.064 - 1000 - ACQ Doze (partial)
+  12-17 02:15:51.071 - 1000 - ACQ Scrims (partial)
+  12-17 02:15:51.095 - 1000 - ACQ MamlViewContainer (draw)
+  12-17 02:15:51.109 - 1000 - ACQ aod:dozeHostDrawWakeLock (draw)
+  12-17 02:15:51.111 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:15:51.111 - 1000 - ACQ DozeService (partial)
+  12-17 02:15:51.112 - 1000 - REL startDream
+  12-17 02:15:51.168 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:15:51.171 - 1000 - ACQ DreamManagerService (doze)
+  12-17 02:15:51.196 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:15:51.197 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:15:51.209 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:15:51.219 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:15:51.219 - 1000 - REL Doze
+  12-17 02:15:51.238 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:15:51.239 - 1001 - REL *telephony-radio*
+  12-17 02:15:51.239 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:15:51.243 - 1000 - ACQ *job*/c.x.x/a.w.i.b.s.SystemJobService (partial)
+  12-17 02:15:51.243 - 1000 - ACQ *job*/c.x.x/a.w.i.b.s.SystemJobService (partial)
+  12-17 02:15:51.249 - 1000 - REL *job*/c.x.x/a.w.i.b.s.SystemJobService
+  12-17 02:15:51.291 - 1001 - REL *telephony-radio*
+  12-17 02:15:51.292 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:15:51.292 - 1001 - REL *telephony-radio*
+  12-17 02:15:51.301 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:15:51.304 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:15:51.400 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:15:51.402 - 99910114 - REL CallbackRunner
+  12-17 02:15:51.417 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:15:51.428 - 10114 - REL CallbackRunner
+  12-17 02:15:51.428 - 1000 - REL *job*/c.x.x/a.w.i.b.s.SystemJobService
+  12-17 02:15:51.470 - 1000 - ACQ WifiSuspend (partial)
+  12-17 02:15:51.475 - 1000 - REL WifiSuspend
+  12-17 02:15:51.794 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:15:51.804 - 1000 - REL NetworkStats
+  12-17 02:15:52.172 - 1000 - REL DozeService
+  12-17 02:15:52.199 - 1000 - REL Scrims
+  12-17 02:15:52.860 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:15:52.871 - 1000 - REL NetworkStats
+  12-17 02:15:54.110 - 1000 - REL aod:dozeHostDrawWakeLock
+  12-17 02:15:55.513 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:15:55.522 - 1000 - REL NetworkStats
+  12-17 02:15:55.725 - 1000 - ACQ gxzw (draw)
+  12-17 02:15:55.726 - 1000 - ACQ *alarm* (partial)
+  12-17 02:15:55.727 - 1000 - REL *alarm*
+  12-17 02:15:55.727 - 1000 - ACQ DozeHost (partial)
+  12-17 02:15:55.730 - 1000 - ACQ Doze (partial)
+  12-17 02:15:55.739 - 1000 - REL DozeHost
+  12-17 02:15:55.840 - 1000 - REL Doze
+  12-17 02:15:56.027 - 1000 - REL gxzw
+  12-17 02:15:56.097 - 1000 - REL MamlViewContainer
+  12-17 02:15:56.635 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:15:56.650 - 1000 - REL NetworkStats
+  12-17 02:15:57.985 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:15:58.000 - 1000 - REL NetworkStats
+  12-17 02:15:59.758 - 1000 - ACQ gxzw (draw)
+  12-17 02:15:59.759 - 1000 - ACQ DozeHost (partial)
+  12-17 02:15:59.761 - 1000 - ACQ Doze (partial)
+  12-17 02:15:59.762 - 1000 - ACQ MamlViewContainer (draw)
+  12-17 02:15:59.763 - 1000 - ACQ DozeUi (draw)
+  12-17 02:15:59.768 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:15:59.769 - 1000 - ACQ aod:dozeHostDrawWakeLock (draw)
+  12-17 02:15:59.770 - 1000 - REL DozeHost
+  12-17 02:15:59.771 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:15:59.786 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:15:59.788 - 1000 - ACQ MiuiDozeBrightnessTimeoutAdapter (partial)
+  12-17 02:15:59.797 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:15:59.869 - 1000 - REL Doze
+  12-17 02:16:00.000 - 1000 - ACQ *alarm* (partial)
+  12-17 02:16:00.006 - 1000 - REL *alarm*
+  12-17 02:16:00.060 - 1000 - REL gxzw
+  12-17 02:16:00.224 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:00.236 - 1000 - REL NetworkStats
+  12-17 02:16:00.364 - 1000 - REL DozeUi
+  12-17 02:16:00.763 - 1000 - REL MamlViewContainer
+  12-17 02:16:01.792 - 1000 - REL MiuiDozeBrightnessTimeoutAdapter
+  12-17 02:16:02.538 - 1000 - ACQ gxzw (draw)
+  12-17 02:16:02.770 - 1000 - REL aod:dozeHostDrawWakeLock
+  12-17 02:16:02.827 - 1000 - ACQ wake-and-unlock:wakelock (partial)
+  12-17 02:16:02.842 - 1000 - ACQ LockoutResetMonitor:SendLockoutReset (partial)
+  12-17 02:16:02.849 - 1000 - ACQ lockoutResetCallback (partial)
+  12-17 02:16:02.849 - 1000 - REL LockoutResetMonitor:SendLockoutReset
+  12-17 02:16:02.853 - 1000 - REL wake-and-unlock:wakelock
+  12-17 02:16:02.921 - 1000 - REL DreamManagerService
+  12-17 02:16:02.936 - 1000 - ACQ Doze (partial)
+  12-17 02:16:02.948 - 1000 - REL lockoutResetCallback
+  12-17 02:16:02.954 - 1000 - ACQ SysUI:BroadcastSender (partial)
+  12-17 02:16:02.955 - 1000 - ACQ NotificationAnimationView (draw)
+  12-17 02:16:02.955 - 1000 - REL NotificationAnimationView
+  12-17 02:16:02.956 - 1000 - ACQ NotificationAnimationView (draw)
+  12-17 02:16:02.963 - 1000 - REL NotificationAnimationView
+  12-17 02:16:02.968 - 1000 - REL SysUI:BroadcastSender
+  12-17 02:16:03.062 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:16:03.063 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:16:03.068 - 10114 - REL CallbackRunner
+  12-17 02:16:03.070 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:16:03.072 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:16:03.073 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:16:03.073 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:16:03.074 - 99910114 - REL CallbackRunner
+  12-17 02:16:03.081 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:16:03.097 - 1000 - REL Doze
+  12-17 02:16:03.101 - 1000 - ACQ *launch* (partial)
+  12-17 02:16:03.110 - 10114 - ACQ IntentOp:c.g.a.g/.c.GmsIntentOperationService (partial)
+  12-17 02:16:03.126 - 10114 - ACQ IntentOp:c.g.a.g/.c.PersistentIntentOperationService (partial)
+  12-17 02:16:03.136 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:16:03.138 - 99910114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:16:03.138 - 1000 - ACQ *vibrator* (partial)
+  12-17 02:16:03.150 - 99910114 - ACQ IntentOp:c.g.a.g/.c.GmsIntentOperationService (partial)
+  12-17 02:16:03.157 - 99910114 - ACQ IntentOp:c.g.a.g/.c.PersistentIntentOperationService (partial)
+  12-17 02:16:03.160 - 10114 - ACQ IntentOp:.p.p.UserPresentIntentOperation (partial)
+  12-17 02:16:03.165 - 99910114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:16:03.174 - 10114 - ACQ IntentOp:.e.m.MultiDeviceSwitchIntentOperation (partial)
+  12-17 02:16:03.175 - 10114 - REL IntentOp:.e.m.MultiDeviceSwitchIntentOperation
+  12-17 02:16:03.182 - 10114 - REL IntentOp:c.g.a.g/.c.GmsIntentOperationService
+  12-17 02:16:03.186 - 99910114 - ACQ IntentOp:.e.m.MultiDeviceSwitchIntentOperation (partial)
+  12-17 02:16:03.189 - 99910114 - REL IntentOp:.e.m.MultiDeviceSwitchIntentOperation
+  12-17 02:16:03.190 - 10114 - REL IntentOp:c.g.a.g/.c.PersistentIntentOperationService
+  12-17 02:16:03.192 - 99910114 - REL IntentOp:c.g.a.g/.c.PersistentIntentOperationService
+  12-17 02:16:03.202 - 1000 - REL *vibrator*
+  12-17 02:16:03.205 - 99910114 - ACQ IntentOp:.p.p.UserPresentIntentOperation (partial)
+  12-17 02:16:03.208 - 10114 - REL IntentOp:.p.p.UserPresentIntentOperation
+  12-17 02:16:03.210 - 99910114 - REL IntentOp:c.g.a.g/.c.GmsIntentOperationService
+  12-17 02:16:03.220 - 99910114 - REL IntentOp:.p.p.UserPresentIntentOperation
+  12-17 02:16:03.247 - 1000 - REL gxzw
+  12-17 02:16:03.288 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:16:03.289 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:16:03.400 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:03.424 - 1000 - REL NetworkStats
+  12-17 02:16:03.455 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:16:03.459 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:16:03.545 - 1000 - REL *launch*
+  12-17 02:16:03.577 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:16:03.582 - 99910114 - REL CallbackRunner
+  12-17 02:16:03.592 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:16:03.595 - 10114 - REL CallbackRunner
+  12-17 02:16:04.862 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:04.872 - 1000 - REL NetworkStats
+  12-17 02:16:04.882 - 1000 - ACQ *launch* (partial)
+  12-17 02:16:04.911 - 1000 - REL *launch*
+  12-17 02:16:05.178 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:16:05.250 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:16:06.019 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:16:06.034 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:16:06.053 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:16:06.065 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:16:06.072 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:16:06.078 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:16:06.102 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:16:06.111 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:16:06.121 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:16:06.136 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:16:06.226 - 10114 - ACQ Icing (partial)
+  12-17 02:16:06.363 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:16:06.367 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:16:06.371 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:16:06.372 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:16:06.375 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:16:06.398 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:16:06.405 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:16:06.416 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:16:06.559 - 10114 - REL Icing
+  12-17 02:16:06.818 - 10114 - ACQ Icing (partial)
+  12-17 02:16:06.914 - 10114 - REL Icing
+  12-17 02:16:06.937 - 10114 - ACQ Icing (partial)
+  12-17 02:16:07.085 - 10114 - REL Icing
+  12-17 02:16:07.258 - 10114 - ACQ Icing (partial)
+  12-17 02:16:07.362 - 10114 - REL Icing
+  12-17 02:16:07.376 - 10114 - ACQ Icing (partial)
+  12-17 02:16:07.394 - 10114 - REL Icing
+  12-17 02:16:07.413 - 10114 - ACQ Icing (partial)
+  12-17 02:16:07.423 - 10114 - REL Icing
+  12-17 02:16:07.501 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:07.511 - 1000 - REL NetworkStats
+  12-17 02:16:11.512 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:11.519 - 1000 - REL NetworkStats
+  12-17 02:16:15.438 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:15.445 - 1000 - REL NetworkStats
+  12-17 02:16:16.514 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-17 02:16:16.515 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-17 02:16:16.516 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-17 02:16:16.517 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-17 02:16:16.517 - 10255 - REL MicroMsg:ReentrantGuard
+  12-17 02:16:16.524 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-17 02:16:16.524 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-17 02:16:16.525 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-17 02:16:16.526 - 10255 - REL MicroMsg:ReentrantGuard
+  12-17 02:16:16.579 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-17 02:16:16.580 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-17 02:16:16.581 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-17 02:16:16.582 - 10255 - REL MicroMsg:ReentrantGuard
+  12-17 02:16:16.893 - 1000 - ACQ *alarm* (partial)
+  12-17 02:16:16.904 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:16.908 - 1000 - REL *alarm*
+  12-17 02:16:16.909 - 1000 - REL NetworkStats
+  12-17 02:16:16.915 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:16:16.928 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy (partial)
+  12-17 02:16:16.994 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:16:17.016 - 10114 - REL *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy
+  12-17 02:16:17.016 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:16:17.020 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:16:17.020 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:16:17.036 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy (partial)
+  12-17 02:16:17.049 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:16:17.067 - 10114 - REL *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy
+  12-17 02:16:17.068 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:16:17.071 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:16:17.071 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:16:17.075 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:16:17.085 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-17 02:16:20.014 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:20.019 - 1000 - REL NetworkStats
+  12-17 02:16:23.257 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:23.265 - 1000 - REL NetworkStats
+  12-17 02:16:23.475 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:16:23.477 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:16:24.269 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:24.296 - 1000 - REL NetworkStats
+  12-17 02:16:25.383 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:25.393 - 1000 - REL NetworkStats
+  12-17 02:16:27.140 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:16:27.179 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:16:27.182 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:16:27.184 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:16:27.186 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:16:27.203 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:16:27.217 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:16:27.225 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:16:27.240 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:16:27.264 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:16:27.330 - 10114 - ACQ Icing (partial)
+  12-17 02:16:27.378 - 10114 - REL Icing
+  12-17 02:16:27.414 - 10114 - ACQ Icing (partial)
+  12-17 02:16:27.471 - 10114 - REL Icing
+  12-17 02:16:27.650 - 10114 - ACQ Icing (partial)
+  12-17 02:16:27.740 - 10114 - REL Icing
+  12-17 02:16:27.771 - 10114 - ACQ Icing (partial)
+  12-17 02:16:27.816 - 10114 - REL Icing
+  12-17 02:16:29.417 - 1000 - ACQ *alarm* (partial)
+  12-17 02:16:29.419 - 1000 - REL *alarm*
+  12-17 02:16:31.548 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:31.556 - 1000 - REL NetworkStats
+  12-17 02:16:33.739 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:33.770 - 1000 - REL NetworkStats
+  12-17 02:16:34.776 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:34.795 - 1000 - REL NetworkStats
+  12-17 02:16:37.437 - 1000 - ACQ *alarm* (partial)
+  12-17 02:16:37.443 - 1000 - REL *alarm*
+  12-17 02:16:37.449 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:16:37.463 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy (partial)
+  12-17 02:16:37.477 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:16:37.495 - 10114 - REL *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy
+  12-17 02:16:37.496 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:16:37.500 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:16:37.501 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:16:37.514 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy (partial)
+  12-17 02:16:37.526 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:16:37.543 - 10114 - REL *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy
+  12-17 02:16:37.544 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:16:37.550 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:16:37.945 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:37.952 - 1000 - REL NetworkStats
+  12-17 02:16:41.381 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:41.388 - 1000 - REL NetworkStats
+  12-17 02:16:42.392 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:42.423 - 1000 - REL NetworkStats
+  12-17 02:16:43.427 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:43.433 - 1000 - REL NetworkStats
+  12-17 02:16:43.499 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:16:43.500 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:16:47.052 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:47.060 - 1000 - REL NetworkStats
+  12-17 02:16:48.071 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:48.077 - 1000 - REL NetworkStats
+  12-17 02:16:48.818 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:16:48.819 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:16:48.840 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:16:48.845 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:16:48.854 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:16:48.881 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:16:48.925 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:16:48.930 - 10114 - ACQ Icing (partial)
+  12-17 02:16:48.938 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:16:48.942 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:16:48.980 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:16:49.105 - 10114 - REL Icing
+  12-17 02:16:49.214 - 10114 - ACQ Icing (partial)
+  12-17 02:16:49.232 - 10114 - REL Icing
+  12-17 02:16:49.258 - 10114 - ACQ Icing (partial)
+  12-17 02:16:49.366 - 10114 - REL Icing
+  12-17 02:16:49.422 - 10114 - ACQ Icing (partial)
+  12-17 02:16:49.507 - 10114 - REL Icing
+  12-17 02:16:53.280 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:53.286 - 1000 - REL NetworkStats
+  12-17 02:16:55.932 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:55.972 - 1000 - REL NetworkStats
+  12-17 02:16:56.976 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:56.991 - 1000 - REL NetworkStats
+  12-17 02:16:57.988 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:16:57.997 - 1000 - REL NetworkStats
+  12-17 02:16:59.058 - 1000 - ACQ *alarm* (partial)
+  12-17 02:16:59.063 - 1000 - REL *alarm*
+  12-17 02:16:59.069 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:16:59.083 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy (partial)
+  12-17 02:16:59.096 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:16:59.115 - 10114 - REL *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy
+  12-17 02:16:59.115 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:16:59.119 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:16:59.120 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:16:59.133 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy (partial)
+  12-17 02:16:59.146 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:16:59.163 - 10114 - REL *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy
+  12-17 02:16:59.163 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:16:59.175 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:16:59.176 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:16:59.179 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:17:00.001 - 1000 - ACQ *alarm* (partial)
+  12-17 02:17:00.003 - 1000 - REL *alarm*
+  12-17 02:17:01.106 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:01.113 - 1000 - REL NetworkStats
+  12-17 02:17:03.521 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:17:03.523 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:17:04.565 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:04.580 - 1000 - REL NetworkStats
+  12-17 02:17:04.612 - 1000 - ACQ gxzw (draw)
+  12-17 02:17:04.676 - 1000 - ACQ ActivityManager-Sleep (partial)
+  12-17 02:17:04.735 - 1000 - REL ActivityManager-Sleep
+  12-17 02:17:04.882 - 1000 - ACQ startDream (partial)
+  12-17 02:17:04.884 - 1000 - ACQ show keyguard (partial)
+  12-17 02:17:04.893 - 1000 - ACQ SysUI:BroadcastSender (partial)
+  12-17 02:17:04.896 - 1000 - REL SysUI:BroadcastSender
+  12-17 02:17:04.930 - 1000 - ACQ Doze (partial)
+  12-17 02:17:04.953 - 1000 - REL show keyguard
+  12-17 02:17:04.955 - 1000 - ACQ Scrims (partial)
+  12-17 02:17:04.966 - 1000 - ACQ DozeHost (partial)
+  12-17 02:17:05.000 - 1000 - REL gxzw
+  12-17 02:17:05.060 - 1000 - ACQ MamlViewContainer (draw)
+  12-17 02:17:05.072 - 1000 - ACQ aod:dozeHostDrawWakeLock (draw)
+  12-17 02:17:05.077 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:17:05.078 - 1000 - ACQ DozeService (partial)
+  12-17 02:17:05.078 - 1000 - REL DozeHost
+  12-17 02:17:05.079 - 1000 - REL startDream
+  12-17 02:17:05.107 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:17:05.108 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:17:05.123 - 1000 - REL Scrims
+  12-17 02:17:05.169 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:17:05.169 - 1001 - REL *telephony-radio*
+  12-17 02:17:05.169 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:17:05.187 - 1000 - ACQ *job*/c.x.x/a.w.i.b.s.SystemJobService (partial)
+  12-17 02:17:05.187 - 1000 - ACQ *job*/c.x.x/a.w.i.b.s.SystemJobService (partial)
+  12-17 02:17:05.191 - 1000 - REL *job*/c.x.x/a.w.i.b.s.SystemJobService
+  12-17 02:17:05.212 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:17:05.217 - 1000 - ACQ DreamManagerService (doze)
+  12-17 02:17:05.218 - 1001 - REL *telephony-radio*
+  12-17 02:17:05.218 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:17:05.219 - 1001 - REL *telephony-radio*
+  12-17 02:17:05.232 - 1000 - REL Doze
+  12-17 02:17:05.269 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:17:05.270 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:17:05.348 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:17:05.349 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:17:05.388 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:17:05.391 - 99910114 - REL CallbackRunner
+  12-17 02:17:05.398 - 1000 - REL *job*/c.x.x/a.w.i.b.s.SystemJobService
+  12-17 02:17:05.407 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:17:05.409 - 10114 - REL CallbackRunner
+  12-17 02:17:05.440 - 1000 - ACQ WifiSuspend (partial)
+  12-17 02:17:05.452 - 1000 - REL WifiSuspend
+  12-17 02:17:06.218 - 1000 - REL DozeService
+  12-17 02:17:07.717 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:07.740 - 1000 - REL NetworkStats
+  12-17 02:17:08.073 - 1000 - REL aod:dozeHostDrawWakeLock
+  12-17 02:17:09.573 - 1000 - ACQ *alarm* (partial)
+  12-17 02:17:09.574 - 1000 - ACQ gxzw (draw)
+  12-17 02:17:09.576 - 1000 - ACQ DozeHost (partial)
+  12-17 02:17:09.576 - 1000 - REL *alarm*
+  12-17 02:17:09.579 - 1000 - ACQ Doze (partial)
+  12-17 02:17:09.589 - 1000 - REL DozeHost
+  12-17 02:17:09.688 - 1000 - REL Doze
+  12-17 02:17:09.691 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:09.875 - 1000 - REL gxzw
+  12-17 02:17:09.888 - 1000 - REL NetworkStats
+  12-17 02:17:10.061 - 1000 - REL MamlViewContainer
+  12-17 02:17:10.893 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:10.975 - 1000 - REL NetworkStats
+  12-17 02:17:11.977 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:11.990 - 1000 - REL NetworkStats
+  12-17 02:17:12.993 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:13.041 - 1000 - REL NetworkStats
+  12-17 02:17:14.045 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:14.105 - 1000 - REL NetworkStats
+  12-17 02:17:14.256 - 1000 - ACQ *alarm* (partial)
+  12-17 02:17:14.296 - 1000 - REL *alarm*
+  12-17 02:17:17.007 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:17.017 - 1000 - REL NetworkStats
+  12-17 02:17:18.071 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:17:18.071 - 1001 - REL *telephony-radio*
+  12-17 02:17:18.072 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:17:18.117 - 1001 - REL *telephony-radio*
+  12-17 02:17:18.117 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:17:18.118 - 1001 - REL *telephony-radio*
+  12-17 02:17:20.833 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:17:20.835 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:17:20.839 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:17:20.860 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:17:20.868 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:17:20.878 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:17:20.891 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:17:20.899 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:17:20.918 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:17:20.933 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:17:21.031 - 10114 - ACQ Icing (partial)
+  12-17 02:17:21.303 - 10114 - REL Icing
+  12-17 02:17:21.318 - 10114 - ACQ Icing (partial)
+  12-17 02:17:21.455 - 10114 - REL Icing
+  12-17 02:17:25.093 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:25.107 - 1000 - REL NetworkStats
+  12-17 02:17:29.931 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:29.972 - 1000 - REL NetworkStats
+  12-17 02:17:30.980 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:30.995 - 1000 - REL NetworkStats
+  12-17 02:17:32.331 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:17:32.340 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:17:32.341 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:17:32.344 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:17:32.346 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:17:32.348 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:17:32.356 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:17:32.392 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:17:32.405 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:17:32.433 - 10114 - ACQ Icing (partial)
+  12-17 02:17:32.503 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:17:32.569 - 10114 - REL Icing
+  12-17 02:17:32.631 - 10114 - ACQ Icing (partial)
+  12-17 02:17:32.666 - 10114 - REL Icing
+  12-17 02:17:32.866 - 10114 - ACQ Icing (partial)
+  12-17 02:17:33.027 - 10114 - REL Icing
+  12-17 02:17:33.090 - 10114 - ACQ Icing (partial)
+  12-17 02:17:33.162 - 10114 - REL Icing
+  12-17 02:17:37.886 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:37.893 - 1000 - REL NetworkStats
+  12-17 02:17:38.922 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:38.936 - 1000 - REL NetworkStats
+  12-17 02:17:42.586 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:42.603 - 1000 - REL NetworkStats
+  12-17 02:17:43.609 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:43.621 - 1000 - REL NetworkStats
+  12-17 02:17:46.746 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:46.764 - 1000 - REL NetworkStats
+  12-17 02:17:47.775 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:47.872 - 1000 - REL NetworkStats
+  12-17 02:17:51.692 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:17:51.708 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:17:51.711 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:17:51.718 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:17:51.728 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:17:51.749 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:17:51.765 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:17:51.772 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:17:51.801 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:17:51.835 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:17:51.845 - 10114 - ACQ Icing (partial)
+  12-17 02:17:51.915 - 10114 - REL Icing
+  12-17 02:17:51.968 - 10114 - ACQ Icing (partial)
+  12-17 02:17:52.015 - 10114 - REL Icing
+  12-17 02:17:52.154 - 10114 - ACQ Icing (partial)
+  12-17 02:17:52.174 - 10114 - REL Icing
+  12-17 02:17:52.192 - 10114 - ACQ Icing (partial)
+  12-17 02:17:52.413 - 10114 - REL Icing
+  12-17 02:17:53.315 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:53.323 - 1000 - REL NetworkStats
+  12-17 02:17:57.985 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:58.005 - 1000 - REL NetworkStats
+  12-17 02:17:59.037 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:17:59.058 - 1000 - REL NetworkStats
+  12-17 02:18:03.199 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:18:03.210 - 1000 - REL NetworkStats
+  12-17 02:18:06.200 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:18:06.217 - 1000 - REL NetworkStats
+  12-17 02:18:08.372 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:18:08.373 - 1001 - REL *telephony-radio*
+  12-17 02:18:08.373 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:18:08.481 - 1001 - REL *telephony-radio*
+  12-17 02:18:08.481 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:18:08.482 - 1001 - REL *telephony-radio*
+  12-17 02:18:10.302 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:18:10.311 - 1000 - REL NetworkStats
+  12-17 02:18:12.170 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:18:12.185 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:18:12.232 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:18:12.242 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:18:12.270 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:18:12.284 - 10114 - ACQ Icing (partial)
+  12-17 02:18:12.320 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:18:12.340 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:18:12.346 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:18:12.368 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:18:12.446 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:18:12.784 - 10114 - REL Icing
+  12-17 02:18:14.382 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:18:14.401 - 1000 - REL NetworkStats
+  12-17 02:18:17.504 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:18:17.520 - 1000 - REL NetworkStats
+  12-17 02:18:20.186 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:18:20.202 - 1000 - REL NetworkStats
+  12-17 02:18:23.091 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:18:23.110 - 1000 - REL NetworkStats
+  12-17 02:18:24.117 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:18:24.131 - 1000 - REL NetworkStats
+  12-17 02:18:26.760 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:18:26.776 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:18:26.792 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:18:26.799 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:18:26.801 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:18:26.805 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:18:26.813 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:18:26.824 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:18:26.851 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:18:26.868 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:18:26.901 - 10114 - ACQ Icing (partial)
+  12-17 02:18:27.129 - 10114 - REL Icing
+  12-17 02:18:27.353 - 10114 - ACQ Icing (partial)
+  12-17 02:18:27.397 - 10114 - REL Icing
+  12-17 02:18:27.459 - 10114 - ACQ Icing (partial)
+  12-17 02:18:27.501 - 10114 - REL Icing
+  12-17 02:18:30.881 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:18:30.892 - 1000 - REL NetworkStats
+  12-17 02:18:32.038 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:18:32.053 - 1000 - REL NetworkStats
+  12-17 02:18:33.057 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:18:33.071 - 1000 - REL NetworkStats
+  12-17 02:18:39.410 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:18:39.422 - 1000 - REL NetworkStats
+  12-17 02:18:43.695 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:18:43.714 - 1000 - REL NetworkStats
+  12-17 02:18:44.720 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:18:44.846 - 1000 - REL NetworkStats
+  12-17 02:18:45.849 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:18:45.863 - 1000 - REL NetworkStats
+  12-17 02:18:57.985 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:18:57.998 - 1000 - REL NetworkStats
+  12-17 02:19:28.215 - 1000 - ACQ *job*/c.m.d/.m.j.HeartBeatUploadService (partial)
+  12-17 02:19:28.216 - 1000 - ACQ *job*/c.m.d/.m.j.HeartBeatUploadService (partial)
+  12-17 02:19:28.221 - 1000 - REL *job*/c.m.d/.m.j.HeartBeatUploadService
+  12-17 02:19:28.246 - 1000 - REL *job*/c.m.d/.m.j.HeartBeatUploadService
+  12-17 02:19:28.298 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:19:28.310 - 1000 - REL NetworkStats
+  12-17 02:19:31.239 - 1000 - ACQ *alarm* (partial)
+  12-17 02:19:31.251 - 1000 - ACQ *job*/c.a.v/c.g.a.f.s.p.b.PhoneskyJobServiceBackground (partial)
+  12-17 02:19:31.251 - 1000 - ACQ *job*/c.a.v/c.g.a.f.s.p.b.PhoneskyJobServiceBackground (partial)
+  12-17 02:19:31.256 - 1000 - REL *job*/c.a.v/c.g.a.f.s.p.b.PhoneskyJobServiceBackground
+  12-17 02:19:31.260 - 1000 - REL *alarm*
+  12-17 02:19:31.271 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:19:31.305 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy (partial)
+  12-17 02:19:31.324 - 1000 - REL *job*/c.a.v/c.g.a.f.s.p.b.PhoneskyJobServiceBackground
+  12-17 02:19:31.335 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy (partial)
+  12-17 02:19:31.348 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:19:31.371 - 10114 - REL *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy
+  12-17 02:19:31.372 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:19:31.374 - 10114 - REL *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy
+  12-17 02:19:31.380 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:19:31.381 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:19:31.408 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.p.s.s.PhenotypeConfigurator (partial)
+  12-17 02:19:31.429 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:19:31.430 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:19:31.436 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:19:34.131 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:19:34.145 - 1000 - REL NetworkStats
+  12-17 02:19:35.907 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:19:35.924 - 1000 - REL NetworkStats
+  12-17 02:19:37.753 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:19:37.768 - 1000 - REL NetworkStats
+  12-17 02:19:37.893 - 10114 - ACQ CMWakeLock (partial)
+  12-17 02:19:37.895 - 10114 - REL CMWakeLock
+  12-17 02:19:37.974 - 10114 - ACQ CMWakeLock (partial)
+  12-17 02:19:37.981 - 10114 - REL CMWakeLock
+  12-17 02:19:37.989 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:19:38.018 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.t.g.TapAndPayGcmTaskService (partial)
+  12-17 02:19:38.044 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:19:38.046 - 10114 - REL *gms_scheduler*/c.g.a.g/.p.s.s.PhenotypeConfigurator
+  12-17 02:19:38.054 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:19:38.057 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:19:38.059 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:19:38.082 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.a.s.GcmSchedulerWakeupService (partial)
+  12-17 02:19:38.121 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.a.s.GcmSchedulerWakeupService (partial)
+  12-17 02:19:38.125 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:19:38.131 - 10114 - REL *gms_scheduler*/c.g.a.g/.t.g.TapAndPayGcmTaskService
+  12-17 02:19:38.133 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:19:38.138 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:19:38.139 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:19:38.148 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:19:38.439 - 10114 - ACQ CMWakeLock (partial)
+  12-17 02:19:38.440 - 10114 - REL CMWakeLock
+  12-17 02:19:38.602 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:19:38.630 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.p.g.PayGcmTaskService (partial)
+  12-17 02:19:38.650 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:19:38.707 - 10114 - REL *gms_scheduler*/c.g.a.g/.p.g.PayGcmTaskService
+  12-17 02:19:38.709 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:19:38.712 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:19:38.713 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:19:38.718 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:19:38.758 - 10114 - ACQ IntentOp:.a.a.AuthInitIntentOperation (partial)
+  12-17 02:19:38.776 - 10114 - REL IntentOp:.a.a.AuthInitIntentOperation
+  12-17 02:19:38.777 - 10114 - REL *gms_scheduler*/c.g.a.g/.a.s.GcmSchedulerWakeupService
+  12-17 02:19:38.777 - 10114 - ACQ IntentOp:.a.f.FrpUpdateIntentOperation (partial)
+  12-17 02:19:38.779 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:19:38.783 - 10114 - REL IntentOp:.a.f.FrpUpdateIntentOperation
+  12-17 02:19:38.790 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:19:38.791 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:19:38.798 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:19:40.237 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:19:40.247 - 1000 - REL NetworkStats
+  12-17 02:19:42.779 - 10114 - REL *gms_scheduler*/c.g.a.g/.a.s.GcmSchedulerWakeupService
+  12-17 02:19:42.781 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:19:42.792 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:19:42.793 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:19:42.802 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:19:43.775 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:19:43.792 - 1000 - REL NetworkStats
+  12-17 02:19:46.536 - 1000 - ACQ *alarm* (partial)
+  12-17 02:19:46.573 - 10255 - ACQ MicroMsg.Alarm (partial)
+  12-17 02:19:46.588 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-17 02:19:46.591 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-17 02:19:46.593 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-17 02:19:46.600 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-17 02:19:46.601 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-17 02:19:46.602 - 10255 - REL MicroMsg:ReentrantGuard
+  12-17 02:19:46.607 - 1000 - REL *alarm*
+  12-17 02:19:46.614 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-17 02:19:46.614 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-17 02:19:46.616 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-17 02:19:46.616 - 10255 - REL MicroMsg:ReentrantGuard
+  12-17 02:19:46.625 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-17 02:19:46.625 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-17 02:19:46.627 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-17 02:19:46.627 - 10255 - REL MicroMsg:ReentrantGuard
+  12-17 02:19:46.691 - 10255 - ACQ MicroMsg:ReentrantGuard (partial)
+  12-17 02:19:46.692 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-17 02:19:46.695 - 10255 - ACQ MicroMsg.PlatformCommC2JavaCallBack (partial)
+  12-17 02:19:46.696 - 10255 - REL MicroMsg:ReentrantGuard
+  12-17 02:19:46.786 - 10255 - REL MicroMsg.Alarm
+  12-17 02:19:47.199 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-17 02:19:47.605 - 10255 - REL MicroMsg.PlatformCommC2JavaCallBack
+  12-17 02:19:48.730 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:19:48.744 - 1000 - REL NetworkStats
+  12-17 02:19:49.757 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:19:49.768 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:19:49.789 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:19:49.793 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:19:49.793 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:19:49.800 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:19:49.818 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:19:49.834 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:19:49.879 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:19:49.915 - 10114 - ACQ Icing (partial)
+  12-17 02:19:49.926 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:19:50.013 - 10114 - REL Icing
+  12-17 02:19:50.048 - 10114 - ACQ Icing (partial)
+  12-17 02:19:50.120 - 10114 - REL Icing
+  12-17 02:19:50.412 - 10114 - ACQ Icing (partial)
+  12-17 02:19:50.465 - 10114 - REL Icing
+  12-17 02:19:50.513 - 10114 - ACQ Icing (partial)
+  12-17 02:19:50.719 - 10114 - REL Icing
+  12-17 02:19:51.426 - 10273 - ACQ fiid-sync (partial)
+  12-17 02:19:52.929 - 10273 - REL fiid-sync
+  12-17 02:19:53.546 - 10273 - ACQ fiid-sync (partial)
+  12-17 02:19:53.569 - 10273 - REL fiid-sync
+  12-17 02:19:54.494 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:19:54.506 - 1000 - REL NetworkStats
+  12-17 02:19:55.454 - 10273 - ACQ fiid-sync (partial)
+  12-17 02:19:55.463 - 10273 - REL fiid-sync
+  12-17 02:19:56.502 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:19:56.519 - 1000 - REL NetworkStats
+  12-17 02:19:57.986 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:19:58.001 - 1000 - REL NetworkStats
+  12-17 02:19:59.079 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:19:59.103 - 1000 - REL NetworkStats
+  12-17 02:19:59.270 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:19:59.300 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:19:59.347 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:19:59.356 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:19:59.371 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:19:59.388 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:19:59.418 - 10114 - ACQ Icing (partial)
+  12-17 02:19:59.428 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:19:59.449 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:19:59.522 - 10114 - REL Icing
+  12-17 02:19:59.531 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:19:59.568 - 10114 - ACQ Icing (partial)
+  12-17 02:19:59.656 - 10114 - REL Icing
+  12-17 02:19:59.662 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:19:59.680 - 10114 - ACQ Icing (partial)
+  12-17 02:19:59.704 - 10114 - REL Icing
+  12-17 02:19:59.922 - 10114 - ACQ Icing (partial)
+  12-17 02:20:00.041 - 10114 - REL Icing
+  12-17 02:20:05.758 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:20:05.768 - 1000 - REL NetworkStats
+  12-17 02:20:07.601 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:20:07.619 - 1000 - REL NetworkStats
+  12-17 02:20:08.626 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:20:08.642 - 1000 - REL NetworkStats
+  12-17 02:20:11.307 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:20:11.317 - 1000 - REL NetworkStats
+  12-17 02:20:13.746 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:20:13.766 - 1000 - REL NetworkStats
+  12-17 02:20:14.772 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:20:14.790 - 1000 - REL NetworkStats
+  12-17 02:20:18.015 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:20:18.032 - 1000 - REL NetworkStats
+  12-17 02:20:20.617 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:20:20.635 - 1000 - REL NetworkStats
+  12-17 02:20:21.641 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:20:21.658 - 1000 - REL NetworkStats
+  12-17 02:20:26.636 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:20:26.758 - 1000 - REL NetworkStats
+  12-17 02:20:28.975 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:20:28.979 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:20:28.988 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:20:28.995 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:20:29.007 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:20:29.049 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:20:29.067 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:20:29.094 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:20:29.135 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:20:29.151 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:20:29.255 - 10114 - ACQ Icing (partial)
+  12-17 02:20:29.826 - 10114 - REL Icing
+  12-17 02:20:30.634 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:20:30.638 - 1000 - REL NetworkStats
+  12-17 02:20:35.438 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:20:35.452 - 1000 - REL NetworkStats
+  12-17 02:20:41.275 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:20:41.295 - 1000 - REL NetworkStats
+  12-17 02:20:42.322 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:20:42.338 - 1000 - REL NetworkStats
+  12-17 02:20:44.940 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:20:44.957 - 1000 - REL NetworkStats
+  12-17 02:20:45.964 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:20:46.129 - 1000 - REL NetworkStats
+  12-17 02:20:47.133 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:20:47.150 - 1000 - REL NetworkStats
+  12-17 02:20:50.044 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:20:50.059 - 1000 - REL NetworkStats
+  12-17 02:20:53.648 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:20:53.651 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:20:53.657 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:20:53.689 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:20:53.703 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:20:53.718 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:20:53.768 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:20:53.786 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:20:53.796 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:20:53.819 - 10114 - ACQ Icing (partial)
+  12-17 02:20:53.849 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:20:54.043 - 10114 - REL Icing
+  12-17 02:20:54.067 - 10114 - ACQ Icing (partial)
+  12-17 02:20:54.080 - 10114 - REL Icing
+  12-17 02:20:54.291 - 10114 - ACQ Icing (partial)
+  12-17 02:20:54.326 - 10114 - REL Icing
+  12-17 02:20:54.333 - 10114 - ACQ Icing (partial)
+  12-17 02:20:54.378 - 10114 - REL Icing
+  12-17 02:20:54.399 - 10114 - ACQ Icing (partial)
+  12-17 02:20:54.428 - 10114 - REL Icing
+  12-17 02:20:55.086 - 1000 - ACQ *alarm* (partial)
+  12-17 02:20:55.095 - 1000 - REL *alarm*
+  12-17 02:20:55.098 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:20:55.138 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy (partial)
+  12-17 02:20:55.195 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy (partial)
+  12-17 02:20:55.240 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:20:55.241 - 10114 - REL *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy
+  12-17 02:20:55.242 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:20:55.260 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:20:55.263 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:20:55.334 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.s.d.s.StoreVisitsProcessingService (partial)
+  12-17 02:20:55.367 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.p.s.s.PhenotypeConfigurator (partial)
+  12-17 02:20:55.424 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:20:55.426 - 10114 - REL *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy
+  12-17 02:20:55.430 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:20:55.446 - 10114 - REL *gms_scheduler*/c.g.a.g/.s.d.s.StoreVisitsProcessingService
+  12-17 02:20:55.452 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:20:55.457 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:20:55.476 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:20:55.477 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:20:55.486 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:20:57.843 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:20:57.848 - 1000 - REL NetworkStats
+  12-17 02:20:58.462 - 10114 - ACQ GCM_READ (partial)
+  12-17 02:20:58.511 - 10114 - ACQ GCM_WORK (partial)
+  12-17 02:20:58.516 - 10114 - REL GCM_READ
+  12-17 02:20:58.581 - 10114 - ACQ GOOGLE_C2DM (partial)
+  12-17 02:20:58.693 - 10114 - REL GOOGLE_C2DM
+  12-17 02:20:58.702 - 10114 - REL GCM_WORK
+  12-17 02:20:58.704 - 10114 - ACQ GCM_WORK (partial)
+  12-17 02:20:58.708 - 10114 - REL GCM_WORK
+  12-17 02:21:00.663 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:21:00.703 - 1000 - REL NetworkStats
+  12-17 02:21:01.711 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:21:01.742 - 1000 - REL NetworkStats
+  12-17 02:21:02.745 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:21:02.750 - 10114 - REL *gms_scheduler*/c.g.a.g/.p.s.s.PhenotypeConfigurator
+  12-17 02:21:02.753 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:21:02.774 - 1000 - REL NetworkStats
+  12-17 02:21:02.775 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:21:02.782 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:21:02.795 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:21:03.780 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:21:03.985 - 1000 - REL NetworkStats
+  12-17 02:21:04.997 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:21:05.010 - 1000 - REL NetworkStats
+  12-17 02:21:06.017 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:21:06.028 - 1000 - REL NetworkStats
+  12-17 02:21:07.055 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:21:07.067 - 1000 - REL NetworkStats
+  12-17 02:21:08.079 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:21:08.092 - 1000 - REL NetworkStats
+  12-17 02:21:09.256 - 1000 - ACQ *alarm* (partial)
+  12-17 02:21:09.304 - 1000 - REL *alarm*
+  12-17 02:21:10.875 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:21:10.890 - 1000 - REL NetworkStats
+  12-17 02:21:11.896 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:21:11.903 - 1000 - REL NetworkStats
+  12-17 02:21:14.478 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:21:14.493 - 1000 - REL NetworkStats
+  12-17 02:21:18.075 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:21:18.087 - 1000 - REL NetworkStats
+  12-17 02:21:19.710 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:21:19.728 - 1000 - REL NetworkStats
+  12-17 02:22:14.607 - 1000 - ACQ MamlViewContainer (draw)
+  12-17 02:22:15.610 - 1000 - REL MamlViewContainer
+  12-17 02:22:54.555 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:22:54.556 - 1001 - REL *telephony-radio*
+  12-17 02:22:54.556 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:22:54.677 - 1001 - REL *telephony-radio*
+  12-17 02:22:54.677 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:22:54.678 - 1001 - REL *telephony-radio*
+  12-17 02:23:11.019 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:23:11.031 - 1000 - REL NetworkStats
+  12-17 02:24:20.276 - 1000 - ACQ *alarm* (partial)
+  12-17 02:24:20.293 - 1000 - ACQ *job*/c.a.v/c.g.a.f.i.m.LogFlushJob (partial)
+  12-17 02:24:20.294 - 1000 - ACQ *job*/c.a.v/c.g.a.f.i.m.LogFlushJob (partial)
+  12-17 02:24:20.320 - 1000 - REL *job*/c.a.v/c.g.a.f.i.m.LogFlushJob
+  12-17 02:24:20.321 - 1000 - ACQ *job*/c.a.v/c.g.a.f.s.p.b.PhoneskyJobServiceBackground (partial)
+  12-17 02:24:20.321 - 1000 - ACQ *job*/c.a.v/c.g.a.f.s.p.b.PhoneskyJobServiceBackground (partial)
+  12-17 02:24:20.323 - 1000 - REL *job*/c.a.v/c.g.a.f.s.p.b.PhoneskyJobServiceBackground
+  12-17 02:24:20.324 - 1000 - REL *alarm*
+  12-17 02:24:20.331 - 1000 - REL *job*/c.a.v/c.g.a.f.i.m.LogFlushJob
+  12-17 02:24:20.369 - 1000 - REL *job*/c.a.v/c.g.a.f.s.p.b.PhoneskyJobServiceBackground
+  12-17 02:24:20.602 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:24:20.602 - 1001 - REL *telephony-radio*
+  12-17 02:24:20.602 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:24:20.651 - 1001 - REL *telephony-radio*
+  12-17 02:24:20.651 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:24:20.651 - 1001 - REL *telephony-radio*
+  12-17 02:24:23.175 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:24:23.185 - 1000 - REL NetworkStats
+  12-17 02:24:26.343 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:24:26.365 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:24:26.371 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:24:26.402 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:24:26.422 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:24:26.429 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:24:26.435 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:24:26.437 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:24:26.459 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:24:26.475 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:24:26.566 - 10114 - ACQ Icing (partial)
+  12-17 02:24:26.663 - 10114 - REL Icing
+  12-17 02:24:26.991 - 10114 - ACQ Icing (partial)
+  12-17 02:24:27.004 - 10114 - REL Icing
+  12-17 02:24:27.034 - 10114 - ACQ Icing (partial)
+  12-17 02:24:27.123 - 10114 - REL Icing
+  12-17 02:24:27.130 - 10114 - ACQ Icing (partial)
+  12-17 02:24:27.138 - 10114 - REL Icing
+  12-17 02:24:29.010 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:24:29.022 - 1000 - REL NetworkStats
+  12-17 02:24:33.116 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:24:33.124 - 1000 - REL NetworkStats
+  12-17 02:24:36.995 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:24:37.048 - 1000 - REL NetworkStats
+  12-17 02:24:38.053 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:24:38.198 - 1000 - REL NetworkStats
+  12-17 02:24:39.201 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:24:39.217 - 1000 - REL NetworkStats
+  12-17 02:24:39.666 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:24:39.667 - 1001 - REL *telephony-radio*
+  12-17 02:24:39.667 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:24:39.887 - 1001 - REL *telephony-radio*
+  12-17 02:24:39.887 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:24:39.889 - 1001 - REL *telephony-radio*
+  12-17 02:24:43.159 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:24:43.170 - 1000 - REL NetworkStats
+  12-17 02:24:44.992 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:24:44.999 - 1000 - REL NetworkStats
+  12-17 02:24:46.290 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:24:46.307 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:24:46.310 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:24:46.339 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:24:46.353 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:24:46.369 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:24:46.373 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:24:46.409 - 10114 - ACQ Icing (partial)
+  12-17 02:24:46.438 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:24:46.442 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:24:46.453 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:24:46.737 - 10114 - REL Icing
+  12-17 02:24:46.898 - 10114 - ACQ Icing (partial)
+  12-17 02:24:47.127 - 10114 - REL Icing
+  12-17 02:24:51.761 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:24:51.766 - 1000 - REL NetworkStats
+  12-17 02:24:53.559 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:24:53.573 - 1000 - REL NetworkStats
+  12-17 02:24:54.581 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:24:54.595 - 1000 - REL NetworkStats
+  12-17 02:24:55.645 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:24:55.660 - 1000 - REL NetworkStats
+  12-17 02:24:57.655 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:24:57.674 - 1000 - REL NetworkStats
+  12-17 02:24:58.684 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:24:58.701 - 1000 - REL NetworkStats
+  12-17 02:25:04.256 - 1000 - ACQ *alarm* (partial)
+  12-17 02:25:04.300 - 1000 - REL *alarm*
+  12-17 02:25:04.311 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:25:04.348 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy (partial)
+  12-17 02:25:04.404 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy (partial)
+  12-17 02:25:04.426 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:25:04.428 - 10114 - REL *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy
+  12-17 02:25:04.429 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:25:04.436 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:25:04.437 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:25:04.444 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:25:04.445 - 10114 - REL *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy
+  12-17 02:25:04.446 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:25:04.451 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:25:04.453 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:25:04.456 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:25:09.030 - 1000 - ACQ *job*/c.a.s/.s.StatRecordJobService (partial)
+  12-17 02:25:09.031 - 1000 - ACQ *job*/c.a.s/.s.StatRecordJobService (partial)
+  12-17 02:25:09.034 - 1000 - REL *job*/c.a.s/.s.StatRecordJobService
+  12-17 02:25:09.035 - 1000 - ACQ *job*/c.a.s/.s.SettingsCollectorService (partial)
+  12-17 02:25:09.036 - 1000 - ACQ *job*/c.a.s/.s.SettingsCollectorService (partial)
+  12-17 02:25:09.038 - 1000 - REL *job*/c.a.s/.s.SettingsCollectorService
+  12-17 02:25:09.421 - 1000 - REL *job*/c.a.s/.s.StatRecordJobService
+  12-17 02:25:09.470 - 1000 - REL *job*/c.a.s/.s.SettingsCollectorService
+  12-17 02:25:19.571 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:25:19.584 - 1000 - REL NetworkStats
+  12-17 02:25:35.942 - 1000 - ACQ *alarm* (partial)
+  12-17 02:25:35.952 - 1000 - ACQ *job*/c.a.v/c.g.a.f.s.p.b.PhoneskyJobServiceBackground (partial)
+  12-17 02:25:35.952 - 1000 - ACQ *job*/c.a.v/c.g.a.f.s.p.b.PhoneskyJobServiceBackground (partial)
+  12-17 02:25:35.960 - 1000 - REL *job*/c.a.v/c.g.a.f.s.p.b.PhoneskyJobServiceBackground
+  12-17 02:25:35.981 - 1000 - REL *alarm*
+  12-17 02:25:36.040 - 1000 - REL *job*/c.a.v/c.g.a.f.s.p.b.PhoneskyJobServiceBackground
+  12-17 02:25:39.229 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:25:39.246 - 1000 - REL NetworkStats
+  12-17 02:26:28.963 - 1000 - ACQ gxzw (draw)
+  12-17 02:26:28.965 - 1000 - ACQ DozeHost (partial)
+  12-17 02:26:28.970 - 1000 - ACQ Doze (partial)
+  12-17 02:26:28.986 - 1000 - ACQ MamlViewContainer (draw)
+  12-17 02:26:28.988 - 1000 - ACQ DozeUi (draw)
+  12-17 02:26:28.998 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:26:28.998 - 1000 - ACQ aod:dozeHostDrawWakeLock (draw)
+  12-17 02:26:28.999 - 1000 - REL DozeHost
+  12-17 02:26:29.000 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:26:29.068 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:26:29.068 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:26:29.098 - 1000 - REL Doze
+  12-17 02:26:29.588 - 1000 - REL DozeUi
+  12-17 02:26:29.987 - 1000 - REL MamlViewContainer
+  12-17 02:26:30.221 - 1000 - ACQ wake-and-unlock:wakelock (partial)
+  12-17 02:26:30.231 - 1000 - ACQ LockoutResetMonitor:SendLockoutReset (partial)
+  12-17 02:26:30.231 - 1000 - ACQ lockoutResetCallback (partial)
+  12-17 02:26:30.232 - 1000 - REL LockoutResetMonitor:SendLockoutReset
+  12-17 02:26:30.264 - 1000 - ACQ *alarm* (partial)
+  12-17 02:26:30.264 - 1000 - REL wake-and-unlock:wakelock
+  12-17 02:26:30.268 - 1000 - REL *alarm*
+  12-17 02:26:30.270 - 1000 - ACQ *job*/c.a.v/c.g.a.f.s.p.b.PhoneskyJobServiceBackground (partial)
+  12-17 02:26:30.270 - 1000 - ACQ *job*/c.a.v/c.g.a.f.s.p.b.PhoneskyJobServiceBackground (partial)
+  12-17 02:26:30.279 - 1000 - REL *job*/c.a.v/c.g.a.f.s.p.b.PhoneskyJobServiceBackground
+  12-17 02:26:30.297 - 1000 - REL DreamManagerService
+  12-17 02:26:30.299 - 1000 - REL aod:dozeHostDrawWakeLock
+  12-17 02:26:30.301 - 1000 - ACQ Doze (partial)
+  12-17 02:26:30.323 - 1000 - ACQ NotificationAnimationView (draw)
+  12-17 02:26:30.323 - 1000 - REL NotificationAnimationView
+  12-17 02:26:30.324 - 1000 - ACQ NotificationAnimationView (draw)
+  12-17 02:26:30.324 - 1000 - REL NotificationAnimationView
+  12-17 02:26:30.352 - 1000 - REL lockoutResetCallback
+  12-17 02:26:30.362 - 1000 - ACQ SysUI:BroadcastSender (partial)
+  12-17 02:26:30.367 - 1000 - REL SysUI:BroadcastSender
+  12-17 02:26:30.412 - 1000 - REL *job*/c.a.v/c.g.a.f.s.p.b.PhoneskyJobServiceBackground
+  12-17 02:26:30.447 - 1000 - REL Doze
+  12-17 02:26:30.471 - 1000 - ACQ *vibrator* (partial)
+  12-17 02:26:30.509 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:26:30.511 - 10114 - REL CallbackRunner
+  12-17 02:26:30.512 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:26:30.517 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:26:30.518 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:26:30.530 - 99910114 - REL CallbackRunner
+  12-17 02:26:30.540 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:26:30.543 - 1000 - REL *vibrator*
+  12-17 02:26:30.546 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:26:30.555 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:26:30.567 - 10114 - ACQ IntentOp:c.g.a.g/.c.GmsIntentOperationService (partial)
+  12-17 02:26:30.572 - 10114 - ACQ IntentOp:c.g.a.g/.c.PersistentIntentOperationService (partial)
+  12-17 02:26:30.578 - 99910114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:26:30.583 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:26:30.592 - 99910114 - ACQ IntentOp:c.g.a.g/.c.GmsIntentOperationService (partial)
+  12-17 02:26:30.593 - 1000 - REL gxzw
+  12-17 02:26:30.600 - 10114 - ACQ IntentOp:.e.m.MultiDeviceSwitchIntentOperation (partial)
+  12-17 02:26:30.603 - 99910114 - ACQ IntentOp:c.g.a.g/.c.PersistentIntentOperationService (partial)
+  12-17 02:26:30.609 - 10114 - ACQ IntentOp:.p.p.UserPresentIntentOperation (partial)
+  12-17 02:26:30.613 - 10114 - REL IntentOp:c.g.a.g/.c.PersistentIntentOperationService
+  12-17 02:26:30.617 - 10114 - REL IntentOp:.e.m.MultiDeviceSwitchIntentOperation
+  12-17 02:26:30.623 - 99910114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:26:30.628 - 10114 - REL IntentOp:c.g.a.g/.c.GmsIntentOperationService
+  12-17 02:26:30.649 - 99910114 - ACQ IntentOp:.p.p.UserPresentIntentOperation (partial)
+  12-17 02:26:30.651 - 99910114 - ACQ IntentOp:.e.m.MultiDeviceSwitchIntentOperation (partial)
+  12-17 02:26:30.659 - 99910114 - REL IntentOp:c.g.a.g/.c.PersistentIntentOperationService
+  12-17 02:26:30.659 - 99910114 - REL IntentOp:.p.p.UserPresentIntentOperation
+  12-17 02:26:30.660 - 99910114 - REL IntentOp:c.g.a.g/.c.GmsIntentOperationService
+  12-17 02:26:30.663 - 99910114 - REL IntentOp:.e.m.MultiDeviceSwitchIntentOperation
+  12-17 02:26:30.668 - 10114 - REL IntentOp:.p.p.UserPresentIntentOperation
+  12-17 02:26:30.710 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:26:30.710 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:26:30.929 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:26:30.931 - 99910114 - REL CallbackRunner
+  12-17 02:26:30.942 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:26:30.943 - 10114 - REL CallbackRunner
+  12-17 02:26:31.012 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:26:31.031 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:26:32.121 - 1000 - ACQ *vibrator* (partial)
+  12-17 02:26:32.201 - 1000 - REL *vibrator*
+  12-17 02:26:32.415 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:26:32.424 - 1000 - REL NetworkStats
+  12-17 02:26:32.886 - 1000 - ACQ *launch* (partial)
+  12-17 02:26:32.903 - 1000 - REL *launch*
+  12-17 02:26:33.153 - 1000 - ACQ *launch* (partial)
+  12-17 02:26:33.195 - 1000 - REL *launch*
+  12-17 02:26:34.526 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:26:34.531 - 1000 - REL NetworkStats
+  12-17 02:26:35.723 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:26:35.775 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:26:35.803 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:26:35.817 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:26:35.819 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:26:35.832 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:26:35.836 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:26:35.838 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:26:35.859 - 10114 - ACQ Icing (partial)
+  12-17 02:26:35.870 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:26:35.884 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:26:36.059 - 10114 - REL Icing
+  12-17 02:26:36.245 - 10114 - ACQ Icing (partial)
+  12-17 02:26:36.253 - 10114 - REL Icing
+  12-17 02:26:36.263 - 10114 - ACQ Icing (partial)
+  12-17 02:26:36.338 - 10114 - REL Icing
+  12-17 02:26:39.794 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:26:39.801 - 1000 - REL NetworkStats
+  12-17 02:26:40.816 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:26:40.824 - 1000 - REL NetworkStats
+  12-17 02:26:41.828 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:26:41.848 - 1000 - REL NetworkStats
+  12-17 02:26:42.853 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:26:42.860 - 1000 - REL NetworkStats
+  12-17 02:26:44.863 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:26:44.869 - 1000 - REL NetworkStats
+  12-17 02:26:45.874 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:26:45.881 - 1000 - REL NetworkStats
+  12-17 02:26:45.970 - 1000 - ACQ *alarm* (partial)
+  12-17 02:26:45.971 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:26:45.983 - 1000 - REL NetworkStats
+  12-17 02:26:45.993 - 1000 - REL *alarm*
+  12-17 02:26:45.998 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:26:46.014 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy (partial)
+  12-17 02:26:46.035 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy (partial)
+  12-17 02:26:46.053 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:26:46.071 - 10114 - REL *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy
+  12-17 02:26:46.071 - 10114 - REL *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy
+  12-17 02:26:46.072 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:26:46.075 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:26:46.076 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:26:46.081 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:26:46.081 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:26:46.084 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:26:48.644 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:26:48.652 - 1000 - REL NetworkStats
+  12-17 02:26:51.022 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:26:51.023 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:26:52.195 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:26:52.202 - 1000 - REL NetworkStats
+  12-17 02:26:55.582 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:26:55.589 - 1000 - REL NetworkStats
+  12-17 02:26:56.319 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:26:56.383 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:26:56.421 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:26:56.438 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:26:56.484 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:26:56.518 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:26:56.522 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:26:56.534 - 10114 - ACQ Icing (partial)
+  12-17 02:26:56.535 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:26:56.547 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:26:56.558 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:26:56.591 - 10114 - REL Icing
+  12-17 02:26:56.626 - 10114 - ACQ Icing (partial)
+  12-17 02:26:56.665 - 10114 - REL Icing
+  12-17 02:26:56.738 - 10114 - ACQ Icing (partial)
+  12-17 02:26:56.844 - 10114 - REL Icing
+  12-17 02:26:59.068 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:26:59.073 - 1000 - REL NetworkStats
+  12-17 02:27:00.001 - 1000 - ACQ *alarm* (partial)
+  12-17 02:27:00.002 - 1000 - REL *alarm*
+  12-17 02:27:01.523 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:27:01.530 - 1000 - REL NetworkStats
+  12-17 02:27:02.535 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:27:02.541 - 1000 - REL NetworkStats
+  12-17 02:27:06.630 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:27:06.638 - 1000 - REL NetworkStats
+  12-17 02:27:06.658 - 1000 - ACQ *alarm* (partial)
+  12-17 02:27:06.666 - 1000 - REL *alarm*
+  12-17 02:27:06.672 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:27:06.686 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy (partial)
+  12-17 02:27:06.698 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:27:06.715 - 10114 - REL *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy
+  12-17 02:27:06.716 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:27:06.720 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:27:06.720 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:27:06.733 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy (partial)
+  12-17 02:27:06.744 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:27:06.763 - 10114 - REL *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy
+  12-17 02:27:06.763 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:27:06.766 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:27:06.767 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:27:06.770 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:27:10.116 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:27:10.123 - 1000 - REL NetworkStats
+  12-17 02:27:11.048 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:27:11.049 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:27:11.128 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:27:11.134 - 1000 - REL NetworkStats
+  12-17 02:27:13.710 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:27:13.717 - 1000 - REL NetworkStats
+  12-17 02:27:16.966 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:27:16.971 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:27:16.979 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation (partial)
+  12-17 02:27:16.980 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:27:16.982 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:27:16.986 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:27:17.005 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$GmsReceiverIntentOperation
+  12-17 02:27:17.009 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:27:17.012 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:27:17.053 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:27:17.063 - 10114 - ACQ Icing (partial)
+  12-17 02:27:17.082 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:27:17.139 - 1000 - REL NetworkStats
+  12-17 02:27:17.660 - 10114 - REL Icing
+  12-17 02:27:17.839 - 1000 - REL *job*/c.a.v/c.g.a.f.s.p.m.PhoneskyJobServiceMain
+  12-17 02:27:18.983 - 1000 - REL *job*/c.a.v/c.g.a.f.s.p.m.PhoneskyJobServiceMain
+  12-17 02:27:22.355 - 1000 - ACQ *alarm* (partial)
+  12-17 02:27:22.361 - 1000 - REL *alarm*
+  12-17 02:27:22.363 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:27:22.376 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.p.s.s.PhenotypeConfigurator (partial)
+  12-17 02:27:22.389 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:27:25.587 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:27:25.595 - 1000 - REL NetworkStats
+  12-17 02:27:26.420 - 10114 - REL *gms_scheduler*/c.g.a.g/.p.s.s.PhenotypeConfigurator
+  12-17 02:27:26.422 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:27:26.424 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:27:26.425 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:27:26.439 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy (partial)
+  12-17 02:27:26.459 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy (partial)
+  12-17 02:27:26.472 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:27:26.472 - 10114 - REL *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy
+  12-17 02:27:26.473 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:27:26.476 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:27:26.477 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:27:26.480 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:27:26.485 - 10114 - REL *gms_scheduler*/c.g.a.g/.g.c.GamesSyncServiceMainProxy
+  12-17 02:27:26.485 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:27:26.488 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:27:26.489 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:27:26.492 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:27:31.072 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:27:31.074 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:27:33.153 - 1000 - ACQ gxzw (draw)
+  12-17 02:27:33.279 - 1000 - ACQ ActivityManager-Sleep (partial)
+  12-17 02:27:33.329 - 1000 - REL ActivityManager-Sleep
+  12-17 02:27:33.454 - 1000 - REL gxzw
+  12-17 02:27:33.480 - 1000 - ACQ startDream (partial)
+  12-17 02:27:33.480 - 1000 - ACQ show keyguard (partial)
+  12-17 02:27:33.488 - 1000 - ACQ SysUI:BroadcastSender (partial)
+  12-17 02:27:33.492 - 1000 - REL SysUI:BroadcastSender
+  12-17 02:27:33.524 - 1000 - ACQ Doze (partial)
+  12-17 02:27:33.529 - 1000 - REL show keyguard
+  12-17 02:27:33.536 - 1000 - ACQ DozeHost (partial)
+  12-17 02:27:33.538 - 1000 - ACQ Scrims (partial)
+  12-17 02:27:33.610 - 1000 - ACQ MamlViewContainer (draw)
+  12-17 02:27:33.623 - 1000 - ACQ aod:dozeHostDrawWakeLock (draw)
+  12-17 02:27:33.627 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:27:33.628 - 1000 - ACQ DozeService (partial)
+  12-17 02:27:33.629 - 1000 - REL DozeHost
+  12-17 02:27:33.629 - 1000 - REL startDream
+  12-17 02:27:33.639 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:27:33.639 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:27:33.688 - 1000 - REL Scrims
+  12-17 02:27:33.695 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:27:33.696 - 1001 - REL *telephony-radio*
+  12-17 02:27:33.696 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:27:33.715 - 1000 - ACQ *job*/c.x.x/a.w.i.b.s.SystemJobService (partial)
+  12-17 02:27:33.715 - 1000 - ACQ *job*/c.x.x/a.w.i.b.s.SystemJobService (partial)
+  12-17 02:27:33.720 - 1000 - REL *job*/c.x.x/a.w.i.b.s.SystemJobService
+  12-17 02:27:33.730 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:27:33.732 - 1000 - ACQ DreamManagerService (doze)
+  12-17 02:27:33.744 - 1000 - REL Doze
+  12-17 02:27:33.747 - 1001 - REL *telephony-radio*
+  12-17 02:27:33.747 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:27:33.748 - 1001 - REL *telephony-radio*
+  12-17 02:27:33.838 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:27:33.840 - 99910114 - REL CallbackRunner
+  12-17 02:27:33.850 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:27:33.852 - 10114 - REL CallbackRunner
+  12-17 02:27:33.861 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:27:33.863 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:27:33.874 - 1000 - ACQ WifiSuspend (partial)
+  12-17 02:27:33.877 - 1000 - REL WifiSuspend
+  12-17 02:27:33.888 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:27:33.890 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:27:33.950 - 1000 - REL *job*/c.x.x/a.w.i.b.s.SystemJobService
+  12-17 02:27:34.733 - 1000 - REL DozeService
+  12-17 02:27:36.624 - 1000 - REL aod:dozeHostDrawWakeLock
+  12-17 02:27:38.119 - 1000 - ACQ *alarm* (partial)
+  12-17 02:27:38.119 - 1000 - ACQ gxzw (draw)
+  12-17 02:27:38.121 - 1000 - ACQ DozeHost (partial)
+  12-17 02:27:38.122 - 1000 - REL *alarm*
+  12-17 02:27:38.122 - 1000 - ACQ Doze (partial)
+  12-17 02:27:38.137 - 1000 - REL DozeHost
+  12-17 02:27:38.238 - 1000 - REL Doze
+  12-17 02:27:38.422 - 1000 - REL gxzw
+  12-17 02:27:38.611 - 1000 - REL MamlViewContainer
+  12-17 02:28:02.042 - 1000 - ACQ *job*/c.t.m/.m.s.MSFAliveJobService (partial)
+  12-17 02:28:02.042 - 1000 - ACQ *job*/c.t.m/.m.s.MSFAliveJobService (partial)
+  12-17 02:28:02.052 - 1000 - REL *job*/c.t.m/.m.s.MSFAliveJobService
+  12-17 02:28:02.104 - 1000 - REL *job*/c.t.m/.m.s.MSFAliveJobService
+  12-17 02:28:02.733 - 1000 - ACQ MamlViewContainer (draw)
+  12-17 02:28:03.735 - 1000 - REL MamlViewContainer
+  12-17 02:28:08.491 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:28:08.492 - 1001 - REL *telephony-radio*
+  12-17 02:28:08.492 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:28:08.539 - 1001 - REL *telephony-radio*
+  12-17 02:28:08.539 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:28:08.539 - 1001 - REL *telephony-radio*
+  12-17 02:28:26.326 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:28:26.338 - 1000 - REL NetworkStats
+  12-17 02:28:59.257 - 1000 - ACQ *alarm* (partial)
+  12-17 02:28:59.291 - 1000 - REL *alarm*
+  12-17 02:29:11.317 - 1000 - ACQ gxzw (draw)
+  12-17 02:29:11.319 - 1000 - ACQ DozeHost (partial)
+  12-17 02:29:11.321 - 1000 - ACQ Doze (partial)
+  12-17 02:29:11.323 - 1000 - ACQ MamlViewContainer (draw)
+  12-17 02:29:11.324 - 1000 - ACQ DozeUi (draw)
+  12-17 02:29:11.329 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:29:11.332 - 1000 - ACQ aod:dozeHostDrawWakeLock (draw)
+  12-17 02:29:11.341 - 1000 - REL DozeHost
+  12-17 02:29:11.345 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:29:11.409 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:29:11.410 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:29:11.430 - 1000 - REL Doze
+  12-17 02:29:11.618 - 1000 - REL gxzw
+  12-17 02:29:11.924 - 1000 - REL DozeUi
+  12-17 02:29:12.171 - 1000 - ACQ gxzw (draw)
+  12-17 02:29:12.324 - 1000 - REL MamlViewContainer
+  12-17 02:29:13.841 - 1000 - ACQ *vibrator* (partial)
+  12-17 02:29:13.964 - 1000 - REL gxzw
+  12-17 02:29:14.009 - 1000 - REL *vibrator*
+  12-17 02:29:14.173 - 1000 - ACQ gxzw (draw)
+  12-17 02:29:14.242 - 1000 - ACQ *alarm* (partial)
+  12-17 02:29:14.250 - 1000 - ACQ *job*/c.a.v/c.g.a.f.s.p.m.PhoneskyJobServiceMain (partial)
+  12-17 02:29:14.251 - 1000 - ACQ *job*/c.a.v/c.g.a.f.s.p.m.PhoneskyJobServiceMain (partial)
+  12-17 02:29:14.253 - 1000 - REL *job*/c.a.v/c.g.a.f.s.p.m.PhoneskyJobServiceMain
+  12-17 02:29:14.271 - 10109 - ACQ FlushLogs (partial)
+  12-17 02:29:14.341 - 1000 - REL aod:dozeHostDrawWakeLock
+  12-17 02:29:14.402 - 1000 - REL *alarm*
+  12-17 02:29:14.569 - 1000 - ACQ wake-and-unlock:wakelock (partial)
+  12-17 02:29:14.583 - 1000 - REL wake-and-unlock:wakelock
+  12-17 02:29:14.585 - 1000 - ACQ LockoutResetMonitor:SendLockoutReset (partial)
+  12-17 02:29:14.589 - 1000 - ACQ lockoutResetCallback (partial)
+  12-17 02:29:14.591 - 1000 - REL LockoutResetMonitor:SendLockoutReset
+  12-17 02:29:14.635 - 1000 - REL DreamManagerService
+  12-17 02:29:14.650 - 1000 - ACQ Doze (partial)
+  12-17 02:29:14.658 - 1000 - REL lockoutResetCallback
+  12-17 02:29:14.666 - 1000 - ACQ NotificationAnimationView (draw)
+  12-17 02:29:14.667 - 1000 - REL NotificationAnimationView
+  12-17 02:29:14.679 - 1000 - ACQ SysUI:BroadcastSender (partial)
+  12-17 02:29:14.680 - 1000 - ACQ NotificationAnimationView (draw)
+  12-17 02:29:14.680 - 1000 - REL NotificationAnimationView
+  12-17 02:29:14.681 - 1000 - REL SysUI:BroadcastSender
+  12-17 02:29:14.688 - 1000 - REL *job*/c.a.v/c.g.a.f.s.p.m.PhoneskyJobServiceMain
+  12-17 02:29:14.730 - 1000 - ACQ *vibrator* (partial)
+  12-17 02:29:14.765 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:29:14.766 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:29:14.767 - 10114 - REL CallbackRunner
+  12-17 02:29:14.768 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:29:14.770 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:29:14.772 - 99910114 - REL CallbackRunner
+  12-17 02:29:14.778 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:29:14.780 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:29:14.789 - 99910114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:29:14.790 - 1000 - REL Doze
+  12-17 02:29:14.792 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:29:14.795 - 1000 - REL *vibrator*
+  12-17 02:29:14.798 - 99910114 - ACQ IntentOp:c.g.a.g/.c.GmsIntentOperationService (partial)
+  12-17 02:29:14.805 - 10114 - ACQ IntentOp:c.g.a.g/.c.GmsIntentOperationService (partial)
+  12-17 02:29:14.808 - 99910114 - ACQ IntentOp:c.g.a.g/.c.PersistentIntentOperationService (partial)
+  12-17 02:29:14.810 - 10114 - ACQ IntentOp:c.g.a.g/.c.PersistentIntentOperationService (partial)
+  12-17 02:29:14.815 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:29:14.818 - 99910114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:29:14.827 - 99910114 - ACQ IntentOp:.e.m.MultiDeviceSwitchIntentOperation (partial)
+  12-17 02:29:14.829 - 99910114 - ACQ IntentOp:.p.p.UserPresentIntentOperation (partial)
+  12-17 02:29:14.830 - 99910114 - REL IntentOp:.e.m.MultiDeviceSwitchIntentOperation
+  12-17 02:29:14.831 - 10114 - ACQ IntentOp:.e.m.MultiDeviceSwitchIntentOperation (partial)
+  12-17 02:29:14.833 - 10114 - REL IntentOp:.e.m.MultiDeviceSwitchIntentOperation
+  12-17 02:29:14.834 - 10114 - REL IntentOp:c.g.a.g/.c.PersistentIntentOperationService
+  12-17 02:29:14.838 - 99910114 - REL IntentOp:c.g.a.g/.c.GmsIntentOperationService
+  12-17 02:29:14.842 - 99910114 - REL IntentOp:c.g.a.g/.c.PersistentIntentOperationService
+  12-17 02:29:14.843 - 10114 - ACQ IntentOp:.p.p.UserPresentIntentOperation (partial)
+  12-17 02:29:14.844 - 99910114 - REL IntentOp:.p.p.UserPresentIntentOperation
+  12-17 02:29:14.852 - 10114 - REL IntentOp:c.g.a.g/.c.GmsIntentOperationService
+  12-17 02:29:14.859 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:29:14.859 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:29:14.874 - 10114 - REL IntentOp:.p.p.UserPresentIntentOperation
+  12-17 02:29:14.948 - 1000 - REL gxzw
+  12-17 02:29:14.998 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:29:14.999 - 99910114 - REL CallbackRunner
+  12-17 02:29:15.005 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:29:15.005 - 10114 - REL CallbackRunner
+  12-17 02:29:15.050 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:29:15.052 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:29:15.123 - 10109 - REL FlushLogs
+  12-17 02:29:16.118 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:29:16.125 - 1000 - REL NetworkStats
+  12-17 02:29:16.347 - 1000 - ACQ *launch* (partial)
+  12-17 02:29:16.385 - 1000 - REL *launch*
+  12-17 02:29:16.787 - 1000 - ACQ SysUI:BroadcastSender (partial)
+  12-17 02:29:16.788 - 1000 - REL SysUI:BroadcastSender
+  12-17 02:29:18.557 - 1000 - ACQ *vibrator* (partial)
+  12-17 02:29:19.023 - 1000 - REL *vibrator*
+  12-17 02:29:19.791 - 1000 - ACQ SysUI:BroadcastSender (partial)
+  12-17 02:29:19.791 - 1000 - REL SysUI:BroadcastSender
+  12-17 02:29:23.123 - 1000 - ACQ *launch* (partial)
+  12-17 02:29:23.728 - 1000 - REL *launch*
+  12-17 02:29:28.757 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:29:28.758 - 1001 - REL *telephony-radio*
+  12-17 02:29:28.758 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:29:28.794 - 1001 - REL *telephony-radio*
+  12-17 02:29:28.794 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:29:28.794 - 1001 - REL *telephony-radio*
+  12-17 02:29:35.070 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:29:35.071 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:29:40.501 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:29:40.507 - 1000 - REL NetworkStats
+  12-17 02:29:41.081 - 1000 - ACQ *alarm* (partial)
+  12-17 02:29:41.083 - 1000 - REL *alarm*
+  12-17 02:29:41.715 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:29:41.721 - 1000 - REL NetworkStats
+  12-17 02:29:49.277 - 10114 - ACQ GCM_READ (partial)
+  12-17 02:29:49.286 - 10114 - ACQ GCM_WORK (partial)
+  12-17 02:29:49.286 - 10114 - REL GCM_READ
+  12-17 02:29:49.291 - 10114 - REL GCM_WORK
+  12-17 02:29:55.081 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:29:55.083 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:30:00.001 - 1000 - ACQ *alarm* (partial)
+  12-17 02:30:00.004 - 1000 - REL *alarm*
+  12-17 02:30:05.884 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-17 02:30:05.900 - 1000 - ACQ *job*/m.a/c.x/2558279130:android (partial)
+  12-17 02:30:05.900 - 1000 - ACQ *job*/m.a/c.x/2558279130:android (partial)
+  12-17 02:30:05.903 - 1000 - REL *job*/m.a/c.x/2558279130:android
+  12-17 02:30:05.904 - 1000 - REL SyncLoopWakeLock
+  12-17 02:30:05.904 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-17 02:30:05.905 - 1000 - ACQ *sync*/miui.autofill/com.xiaomi/2558279130 (partial)
+  12-17 02:30:05.910 - 1000 - REL SyncLoopWakeLock
+  12-17 02:30:05.911 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-17 02:30:05.911 - 1000 - REL SyncLoopWakeLock
+  12-17 02:30:06.015 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-17 02:30:06.015 - 1000 - REL *job*/m.a/c.x/2558279130:android
+  12-17 02:30:06.016 - 1000 - REL *sync*/miui.autofill/com.xiaomi/2558279130
+  12-17 02:30:06.019 - 1000 - REL SyncLoopWakeLock
+  12-17 02:30:09.174 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:30:09.179 - 1000 - REL NetworkStats
+  12-17 02:30:15.106 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:30:15.108 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:30:26.373 - 1000 - ACQ *alarm* (partial)
+  12-17 02:30:26.374 - 1000 - REL *alarm*
+  12-17 02:30:26.374 - 1000 - ACQ *job*/c.a.v/c.g.a.f.s.p.m.PhoneskyJobServiceMain (partial)
+  12-17 02:30:26.375 - 1000 - ACQ *job*/c.a.v/c.g.a.f.s.p.m.PhoneskyJobServiceMain (partial)
+  12-17 02:30:26.381 - 1000 - REL *job*/c.a.v/c.g.a.f.s.p.m.PhoneskyJobServiceMain
+  12-17 02:30:26.391 - 10109 - ACQ FlushLogs (partial)
+  12-17 02:30:27.801 - 10109 - REL FlushLogs
+  12-17 02:30:27.813 - 1000 - REL *job*/c.a.v/c.g.a.f.s.p.m.PhoneskyJobServiceMain
+  12-17 02:30:28.534 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:30:28.540 - 1000 - REL NetworkStats
+  12-17 02:30:35.129 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:30:35.130 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:30:55.137 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:30:55.138 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:31:00.001 - 1000 - ACQ *alarm* (partial)
+  12-17 02:31:00.002 - 1000 - REL *alarm*
+  12-17 02:31:15.164 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:31:15.165 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:31:19.816 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:31:19.821 - 1000 - REL NetworkStats
+  12-17 02:31:31.812 - 1000 - REL *job*/c.a.c/c.m.c.j.RemoteJobService
+  12-17 02:31:35.188 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:31:35.189 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:31:42.496 - 10167 - ACQ VoiceTrigger:WakeupEvent (partial)
+  12-17 02:31:42.549 - 1041 - ACQ AudioIn (partial)
+  12-17 02:31:42.551 - 1041 - REL AudioIn
+  12-17 02:31:42.555 - 1041 - ACQ AudioIn (partial)
+  12-17 02:31:42.555 - 1041 - REL AudioIn
+  12-17 02:31:42.561 - 1041 - ACQ AudioIn (partial)
+  12-17 02:31:42.561 - 1041 - REL AudioIn
+  12-17 02:31:42.561 - 1041 - ACQ AudioIn (partial)
+  12-17 02:31:43.014 - 1041 - REL AudioIn
+  12-17 02:31:43.014 - 1041 - ACQ AudioIn (partial)
+  12-17 02:31:43.135 - 1041 - REL AudioIn
+  12-17 02:31:43.138 - 1041 - ACQ AudioIn (partial)
+  12-17 02:31:43.139 - 1041 - REL AudioIn
+  12-17 02:31:43.143 - 1041 - ACQ AudioIn (partial)
+  12-17 02:31:43.143 - 1041 - REL AudioIn
+  12-17 02:31:43.296 - 10167 - REL VoiceTrigger:WakeupEvent
+  12-17 02:31:55.200 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:31:55.202 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:32:00.002 - 1000 - ACQ *alarm* (partial)
+  12-17 02:32:00.002 - 1000 - REL *alarm*
+  12-17 02:32:01.802 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:32:01.812 - 1000 - REL NetworkStats
+  12-17 02:32:15.226 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:32:15.228 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:32:16.130 - 1000 - ACQ *alarm* (partial)
+  12-17 02:32:16.138 - 1000 - REL *alarm*
+  12-17 02:32:22.524 - 1000 - ACQ *alarm* (partial)
+  12-17 02:32:22.528 - 1000 - ACQ *job*/c.m.d/.p.s.s.MeminfoService (partial)
+  12-17 02:32:22.529 - 1000 - ACQ *job*/c.m.d/.p.s.s.MeminfoService (partial)
+  12-17 02:32:22.532 - 1000 - REL *job*/c.m.d/.p.s.s.MeminfoService
+  12-17 02:32:22.533 - 1000 - ACQ *job*/c.m.d/.p.s.s.IonService (partial)
+  12-17 02:32:22.533 - 1000 - ACQ *job*/c.m.d/.p.s.s.IonService (partial)
+  12-17 02:32:22.535 - 1000 - REL *job*/c.m.d/.p.s.s.IonService
+  12-17 02:32:22.536 - 1000 - REL *alarm*
+  12-17 02:32:22.537 - 1000 - REL *job*/c.m.d/.p.s.s.IonService
+  12-17 02:32:22.539 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:32:22.539 - 1000 - REL *job*/c.m.d/.p.s.s.MeminfoService
+  12-17 02:32:22.554 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.i.i.OneoffRebuildIndexService (partial)
+  12-17 02:32:22.570 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:32:22.578 - 10114 - REL *gms_scheduler*/c.g.a.g/.i.i.OneoffRebuildIndexService
+  12-17 02:32:22.579 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:32:22.591 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:32:22.592 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:32:22.609 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.a.s.GcmSchedulerWakeupService (partial)
+  12-17 02:32:22.637 - 10114 - ACQ *gms_scheduler*/c.g.a.g/.a.s.GcmSchedulerWakeupService (partial)
+  12-17 02:32:22.642 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:32:23.422 - 10114 - REL *gms_scheduler*/c.g.a.g/.a.s.GcmSchedulerWakeupService
+  12-17 02:32:23.423 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:32:23.427 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:32:23.428 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:32:23.431 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:32:27.404 - 10114 - REL *gms_scheduler*/c.g.a.g/.a.s.GcmSchedulerWakeupService
+  12-17 02:32:27.406 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:32:27.410 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:32:27.411 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:32:27.414 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:32:29.846 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:32:29.852 - 1000 - REL NetworkStats
+  12-17 02:32:35.252 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:32:35.253 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:32:54.257 - 1000 - ACQ *alarm* (partial)
+  12-17 02:32:54.277 - 1000 - REL *alarm*
+  12-17 02:32:55.268 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:32:55.270 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:33:00.001 - 1000 - ACQ *alarm* (partial)
+  12-17 02:33:00.002 - 1000 - REL *alarm*
+  12-17 02:33:15.024 - 1000 - ACQ *alarm* (partial)
+  12-17 02:33:15.031 - 1000 - REL *alarm*
+  12-17 02:33:15.032 - 1000 - ACQ *job*/c.m.d/.m.j.HeartBeatUploadService (partial)
+  12-17 02:33:15.032 - 1000 - ACQ *job*/c.m.d/.m.j.HeartBeatUploadService (partial)
+  12-17 02:33:15.036 - 1000 - REL *job*/c.m.d/.m.j.HeartBeatUploadService
+  12-17 02:33:15.045 - 1000 - REL *job*/c.m.d/.m.j.HeartBeatUploadService
+  12-17 02:33:15.282 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:33:15.283 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:33:35.307 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:33:35.308 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:33:43.424 - 1000 - ACQ gxzw (draw)
+  12-17 02:33:43.528 - 1000 - ACQ ActivityManager-Sleep (partial)
+  12-17 02:33:43.583 - 1000 - REL ActivityManager-Sleep
+  12-17 02:33:43.718 - 1000 - ACQ startDream (partial)
+  12-17 02:33:43.721 - 1000 - ACQ show keyguard (partial)
+  12-17 02:33:43.729 - 1000 - ACQ SysUI:BroadcastSender (partial)
+  12-17 02:33:43.730 - 1000 - REL SysUI:BroadcastSender
+  12-17 02:33:43.746 - 1000 - ACQ Doze (partial)
+  12-17 02:33:43.769 - 1000 - REL show keyguard
+  12-17 02:33:43.771 - 1000 - ACQ Scrims (partial)
+  12-17 02:33:43.775 - 1000 - REL gxzw
+  12-17 02:33:43.778 - 1000 - ACQ DozeHost (partial)
+  12-17 02:33:43.818 - 1000 - ACQ MamlViewContainer (draw)
+  12-17 02:33:43.824 - 1000 - ACQ aod:dozeHostDrawWakeLock (draw)
+  12-17 02:33:43.825 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:33:43.825 - 1000 - ACQ DozeService (partial)
+  12-17 02:33:43.826 - 1000 - REL DozeHost
+  12-17 02:33:43.826 - 1000 - REL startDream
+  12-17 02:33:43.890 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:33:43.892 - 1000 - ACQ DreamManagerService (doze)
+  12-17 02:33:43.930 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:33:43.932 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:33:43.938 - 1000 - REL Doze
+  12-17 02:33:43.943 - 1000 - REL Scrims
+  12-17 02:33:43.963 - 1000 - ACQ *job*/c.x.x/a.w.i.b.s.SystemJobService (partial)
+  12-17 02:33:43.963 - 1000 - ACQ *job*/c.x.x/a.w.i.b.s.SystemJobService (partial)
+  12-17 02:33:43.967 - 1000 - REL *job*/c.x.x/a.w.i.b.s.SystemJobService
+  12-17 02:33:43.974 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:33:43.974 - 1001 - REL *telephony-radio*
+  12-17 02:33:43.974 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:33:44.020 - 1001 - REL *telephony-radio*
+  12-17 02:33:44.020 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:33:44.020 - 1001 - REL *telephony-radio*
+  12-17 02:33:44.049 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:33:44.053 - 99910114 - REL CallbackRunner
+  12-17 02:33:44.062 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:33:44.063 - 10114 - REL CallbackRunner
+  12-17 02:33:44.095 - 1000 - ACQ WifiSuspend (partial)
+  12-17 02:33:44.099 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:33:44.103 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:33:44.105 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:33:44.107 - 1000 - REL WifiSuspend
+  12-17 02:33:44.108 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:33:44.153 - 1000 - REL *job*/c.x.x/a.w.i.b.s.SystemJobService
+  12-17 02:33:44.894 - 1000 - REL DozeService
+  12-17 02:33:46.825 - 1000 - REL aod:dozeHostDrawWakeLock
+  12-17 02:33:48.399 - 1000 - ACQ *alarm* (partial)
+  12-17 02:33:48.400 - 1000 - ACQ gxzw (draw)
+  12-17 02:33:48.404 - 1000 - ACQ DozeHost (partial)
+  12-17 02:33:48.404 - 1000 - REL *alarm*
+  12-17 02:33:48.406 - 1000 - ACQ Doze (partial)
+  12-17 02:33:48.407 - 1000 - REL DozeHost
+  12-17 02:33:48.508 - 1000 - REL Doze
+  12-17 02:33:48.705 - 1000 - REL gxzw
+  12-17 02:33:48.818 - 1000 - REL MamlViewContainer
+  12-17 02:33:51.876 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:33:51.887 - 1000 - REL NetworkStats
+  12-17 02:34:39.897 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:34:39.898 - 1001 - REL *telephony-radio*
+  12-17 02:34:39.898 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:34:39.998 - 1001 - REL *telephony-radio*
+  12-17 02:34:39.998 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:34:39.998 - 1001 - REL *telephony-radio*
+  12-17 02:35:20.020 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:35:20.031 - 1000 - REL NetworkStats
+  12-17 02:35:44.916 - 10114 - ACQ GCM_WORK (partial)
+  12-17 02:35:44.937 - 10114 - REL GCM_WORK
+  12-17 02:35:52.934 - 1000 - ACQ *alarm* (partial)
+  12-17 02:35:52.938 - 1000 - REL *alarm*
+  12-17 02:35:52.943 - 10114 - ACQ GCM_WORK (partial)
+  12-17 02:35:52.945 - 10114 - ACQ GCM_CONN_ALARM (partial)
+  12-17 02:35:52.947 - 10114 - REL GCM_WORK
+  12-17 02:35:54.145 - 10114 - ACQ GCM_WORK (partial)
+  12-17 02:35:54.158 - 10114 - REL GCM_WORK
+  12-17 02:35:54.159 - 10114 - ACQ GCM_WORK (partial)
+  12-17 02:35:54.163 - 10114 - REL GCM_WORK
+  12-17 02:35:54.175 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:35:54.184 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:35:54.427 - 10114 - ACQ GCM_READ (partial)
+  12-17 02:35:54.430 - 10114 - ACQ GCM_WORK (partial)
+  12-17 02:35:54.431 - 10114 - REL GCM_READ
+  12-17 02:35:54.434 - 10114 - ACQ GCM_READ (partial)
+  12-17 02:35:54.435 - 10114 - REL GCM_READ
+  12-17 02:35:54.455 - 10114 - REL GCM_CONN_ALARM
+  12-17 02:35:54.464 - 10114 - REL GCM_WORK
+  12-17 02:35:54.467 - 10114 - ACQ *gms_scheduler*:internal (partial)
+  12-17 02:35:54.475 - 10114 - REL *gms_scheduler*:internal
+  12-17 02:36:20.092 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:36:20.104 - 1000 - REL NetworkStats
+  12-17 02:36:34.739 - 1000 - ACQ MamlViewContainer (draw)
+  12-17 02:36:35.741 - 1000 - REL MamlViewContainer
+  12-17 02:36:49.259 - 1000 - ACQ *alarm* (partial)
+  12-17 02:36:49.310 - 1000 - REL *alarm*
+  12-17 02:36:53.535 - 1000 - ACQ *alarm* (partial)
+  12-17 02:36:53.543 - 1000 - REL *alarm*
+  12-17 02:36:53.570 - 1000 - ACQ DozeHost (partial)
+  12-17 02:36:53.585 - 1000 - ACQ NotificationAnimationView (draw)
+  12-17 02:36:53.586 - 1000 - REL NotificationAnimationView
+  12-17 02:36:53.586 - 1000 - ACQ NotificationAnimationView (draw)
+  12-17 02:36:53.586 - 1000 - REL NotificationAnimationView
+  12-17 02:36:53.594 - 1000 - REL DozeHost
+  12-17 02:36:53.709 - 1000 - REL DreamManagerService
+  12-17 02:36:53.713 - 1000 - ACQ Doze (partial)
+  12-17 02:36:53.803 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:36:53.810 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:36:53.816 - 1000 - REL Doze
+  12-17 02:36:53.935 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:36:53.938 - 99910114 - REL CallbackRunner
+  12-17 02:36:53.943 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:36:53.944 - 10114 - REL CallbackRunner
+  12-17 02:36:53.997 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:36:53.999 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:36:54.724 - 1000 - ACQ SysUI:BroadcastSender (partial)
+  12-17 02:36:54.725 - 1000 - REL SysUI:BroadcastSender
+  12-17 02:36:55.241 - 1000 - ACQ *vibrator* (partial)
+  12-17 02:36:55.559 - 1000 - REL *vibrator*
+  12-17 02:36:57.062 - 1000 - ACQ LockoutResetMonitor:SendLockoutReset (partial)
+  12-17 02:36:57.063 - 1000 - ACQ lockoutResetCallback (partial)
+  12-17 02:36:57.063 - 1000 - REL LockoutResetMonitor:SendLockoutReset
+  12-17 02:36:57.069 - 1000 - ACQ *vibrator* (partial)
+  12-17 02:36:57.070 - 1000 - REL lockoutResetCallback
+  12-17 02:36:57.134 - 1000 - REL *vibrator*
+  12-17 02:36:57.317 - 1000 - ACQ SysUI:BroadcastSender (partial)
+  12-17 02:36:57.320 - 1000 - REL SysUI:BroadcastSender
+  12-17 02:36:57.355 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:36:57.355 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:36:57.359 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:36:57.360 - 10114 - REL CallbackRunner
+  12-17 02:36:57.362 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:36:57.364 - 99910114 - REL CallbackRunner
+  12-17 02:36:57.382 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:36:57.388 - 99910114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:36:57.398 - 99910114 - ACQ IntentOp:c.g.a.g/.c.GmsIntentOperationService (partial)
+  12-17 02:36:57.399 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:36:57.400 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:36:57.403 - 99910114 - ACQ IntentOp:c.g.a.g/.c.PersistentIntentOperationService (partial)
+  12-17 02:36:57.416 - 10114 - ACQ IntentOp:c.g.a.g/.c.GmsIntentOperationService (partial)
+  12-17 02:36:57.418 - 99910114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:36:57.421 - 10114 - ACQ IntentOp:c.g.a.g/.c.PersistentIntentOperationService (partial)
+  12-17 02:36:57.426 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:36:57.429 - 99910114 - ACQ IntentOp:.e.m.MultiDeviceSwitchIntentOperation (partial)
+  12-17 02:36:57.434 - 99910114 - REL IntentOp:.e.m.MultiDeviceSwitchIntentOperation
+  12-17 02:36:57.438 - 99910114 - REL IntentOp:c.g.a.g/.c.PersistentIntentOperationService
+  12-17 02:36:57.442 - 10114 - ACQ IntentOp:.e.m.MultiDeviceSwitchIntentOperation (partial)
+  12-17 02:36:57.446 - 10114 - REL IntentOp:c.g.a.g/.c.PersistentIntentOperationService
+  12-17 02:36:57.447 - 10114 - REL IntentOp:.e.m.MultiDeviceSwitchIntentOperation
+  12-17 02:36:57.449 - 10114 - ACQ IntentOp:.p.p.UserPresentIntentOperation (partial)
+  12-17 02:36:57.453 - 99910114 - ACQ IntentOp:.p.p.UserPresentIntentOperation (partial)
+  12-17 02:36:57.466 - 99910114 - REL IntentOp:c.g.a.g/.c.GmsIntentOperationService
+  12-17 02:36:57.469 - 99910114 - REL IntentOp:.p.p.UserPresentIntentOperation
+  12-17 02:36:57.470 - 10114 - REL IntentOp:c.g.a.g/.c.GmsIntentOperationService
+  12-17 02:36:57.472 - 10114 - REL IntentOp:.p.p.UserPresentIntentOperation
+  12-17 02:37:00.002 - 1000 - ACQ *alarm* (partial)
+  12-17 02:37:00.004 - 1000 - REL *alarm*
+  12-17 02:37:09.076 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:37:09.081 - 1000 - REL NetworkStats
+  12-17 02:37:14.017 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:37:14.019 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:37:23.697 - 1000 - ACQ *alarm* (partial)
+  12-17 02:37:23.702 - 1000 - REL *alarm*
+  12-17 02:37:34.044 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:37:34.045 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:37:54.063 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:37:54.065 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:37:56.099 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:37:56.108 - 1000 - REL NetworkStats
+  12-17 02:38:00.002 - 1000 - ACQ *alarm* (partial)
+  12-17 02:38:00.003 - 1000 - REL *alarm*
+  12-17 02:38:00.999 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-17 02:38:01.008 - 1000 - ACQ *job*/m.a/c.x/2558279130:android (partial)
+  12-17 02:38:01.009 - 1000 - ACQ *job*/m.a/c.x/2558279130:android (partial)
+  12-17 02:38:01.014 - 1000 - REL *job*/m.a/c.x/2558279130:android
+  12-17 02:38:01.014 - 1000 - REL SyncLoopWakeLock
+  12-17 02:38:01.018 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-17 02:38:01.018 - 1000 - ACQ *sync*/miui.autofill/com.xiaomi/2558279130 (partial)
+  12-17 02:38:01.033 - 1000 - REL SyncLoopWakeLock
+  12-17 02:38:01.033 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-17 02:38:01.033 - 1000 - REL SyncLoopWakeLock
+  12-17 02:38:01.063 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-17 02:38:01.063 - 1000 - REL *job*/m.a/c.x/2558279130:android
+  12-17 02:38:01.066 - 1000 - REL *sync*/miui.autofill/com.xiaomi/2558279130
+  12-17 02:38:01.067 - 1000 - REL SyncLoopWakeLock
+  12-17 02:38:08.543 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:38:08.543 - 1001 - REL *telephony-radio*
+  12-17 02:38:08.543 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:38:08.580 - 1001 - REL *telephony-radio*
+  12-17 02:38:08.580 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:38:08.581 - 1001 - REL *telephony-radio*
+  12-17 02:38:14.084 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:38:14.086 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:38:34.103 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:38:34.104 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:38:39.901 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:38:39.906 - 1000 - REL NetworkStats
+  12-17 02:38:54.128 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:38:54.129 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:39:00.002 - 1000 - ACQ *alarm* (partial)
+  12-17 02:39:00.004 - 1000 - REL *alarm*
+  12-17 02:39:14.147 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:39:14.149 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:39:31.579 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:39:31.584 - 1000 - REL NetworkStats
+  12-17 02:39:34.168 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:39:34.169 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:39:36.822 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:39:36.830 - 1000 - REL NetworkStats
+  12-17 02:39:38.499 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:39:38.505 - 1000 - REL NetworkStats
+  12-17 02:39:39.695 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:39:39.714 - 1000 - REL NetworkStats
+  12-17 02:39:40.856 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:39:40.863 - 1000 - REL NetworkStats
+  12-17 02:39:41.904 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:39:41.911 - 1000 - REL NetworkStats
+  12-17 02:39:43.937 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:39:43.941 - 1000 - REL NetworkStats
+  12-17 02:39:54.190 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:39:54.191 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:40:00.001 - 1000 - ACQ *alarm* (partial)
+  12-17 02:40:00.001 - 1000 - REL *alarm*
+  12-17 02:40:14.203 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:40:14.205 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:40:30.292 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:40:30.296 - 1000 - REL NetworkStats
+  12-17 02:40:34.222 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:40:34.223 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:40:42.746 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:40:42.750 - 1000 - REL NetworkStats
+  12-17 02:40:44.256 - 1000 - ACQ *alarm* (partial)
+  12-17 02:40:44.269 - 1000 - REL *alarm*
+  12-17 02:40:54.241 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:40:54.243 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:41:00.001 - 1000 - ACQ *alarm* (partial)
+  12-17 02:41:00.003 - 1000 - REL *alarm*
+  12-17 02:41:14.260 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:41:14.261 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:41:16.328 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:41:16.332 - 1000 - REL NetworkStats
+  12-17 02:41:34.275 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:41:34.276 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:41:34.584 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:41:34.593 - 1000 - REL NetworkStats
+  12-17 02:41:34.733 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:41:34.733 - 1001 - REL *telephony-radio*
+  12-17 02:41:34.733 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:41:34.771 - 1001 - REL *telephony-radio*
+  12-17 02:41:34.771 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:41:34.771 - 1001 - REL *telephony-radio*
+  12-17 02:41:54.296 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:41:54.297 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:41:54.555 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:41:54.559 - 1000 - REL NetworkStats
+  12-17 02:42:00.001 - 1000 - ACQ *alarm* (partial)
+  12-17 02:42:00.002 - 1000 - REL *alarm*
+  12-17 02:42:00.599 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:42:00.603 - 1000 - REL NetworkStats
+  12-17 02:42:14.312 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:42:14.313 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:42:34.329 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:42:34.330 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:42:54.354 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:42:54.356 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:42:58.356 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:42:58.361 - 1000 - REL NetworkStats
+  12-17 02:43:00.002 - 1000 - ACQ *alarm* (partial)
+  12-17 02:43:00.003 - 1000 - REL *alarm*
+  12-17 02:43:02.463 - 1000 - ACQ gxzw (draw)
+  12-17 02:43:02.568 - 1000 - ACQ ActivityManager-Sleep (partial)
+  12-17 02:43:02.631 - 1000 - REL ActivityManager-Sleep
+  12-17 02:43:02.755 - 1000 - ACQ startDream (partial)
+  12-17 02:43:02.757 - 1000 - ACQ show keyguard (partial)
+  12-17 02:43:02.760 - 1000 - ACQ SysUI:BroadcastSender (partial)
+  12-17 02:43:02.771 - 1000 - REL SysUI:BroadcastSender
+  12-17 02:43:02.795 - 1000 - ACQ Doze (partial)
+  12-17 02:43:02.797 - 1000 - REL show keyguard
+  12-17 02:43:02.799 - 1000 - ACQ Scrims (partial)
+  12-17 02:43:02.806 - 1000 - ACQ DozeHost (partial)
+  12-17 02:43:02.848 - 1000 - REL gxzw
+  12-17 02:43:02.849 - 1000 - ACQ MamlViewContainer (draw)
+  12-17 02:43:02.870 - 1000 - ACQ aod:dozeHostDrawWakeLock (draw)
+  12-17 02:43:02.873 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:43:02.879 - 1000 - ACQ DozeService (partial)
+  12-17 02:43:02.879 - 1000 - REL startDream
+  12-17 02:43:02.879 - 1000 - REL DozeHost
+  12-17 02:43:02.921 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:43:02.923 - 1000 - ACQ DreamManagerService (doze)
+  12-17 02:43:02.949 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:43:02.950 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:43:02.966 - 1000 - REL Scrims
+  12-17 02:43:02.974 - 1000 - REL Doze
+  12-17 02:43:02.992 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:43:02.992 - 1001 - REL *telephony-radio*
+  12-17 02:43:02.992 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:43:02.994 - 1000 - ACQ *job*/c.x.x/a.w.i.b.s.SystemJobService (partial)
+  12-17 02:43:02.994 - 1000 - ACQ *job*/c.x.x/a.w.i.b.s.SystemJobService (partial)
+  12-17 02:43:02.998 - 1000 - REL *job*/c.x.x/a.w.i.b.s.SystemJobService
+  12-17 02:43:03.046 - 1001 - REL *telephony-radio*
+  12-17 02:43:03.046 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:43:03.046 - 1001 - REL *telephony-radio*
+  12-17 02:43:03.073 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:43:03.074 - 99910114 - REL CallbackRunner
+  12-17 02:43:03.080 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:43:03.080 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:43:03.083 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:43:03.084 - 10114 - REL CallbackRunner
+  12-17 02:43:03.107 - 1000 - ACQ WifiSuspend (partial)
+  12-17 02:43:03.120 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:43:03.122 - 1000 - REL WifiSuspend
+  12-17 02:43:03.125 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:43:03.196 - 1000 - REL *job*/c.x.x/a.w.i.b.s.SystemJobService
+  12-17 02:43:03.924 - 1000 - REL DozeService
+  12-17 02:43:05.870 - 1000 - REL aod:dozeHostDrawWakeLock
+  12-17 02:43:07.439 - 1000 - ACQ gxzw (draw)
+  12-17 02:43:07.439 - 1000 - ACQ *alarm* (partial)
+  12-17 02:43:07.440 - 1000 - ACQ DozeHost (partial)
+  12-17 02:43:07.440 - 1000 - REL *alarm*
+  12-17 02:43:07.443 - 1000 - ACQ Doze (partial)
+  12-17 02:43:07.445 - 1000 - REL DozeHost
+  12-17 02:43:07.546 - 1000 - REL Doze
+  12-17 02:43:07.741 - 1000 - REL gxzw
+  12-17 02:43:07.851 - 1000 - REL MamlViewContainer
+  12-17 02:43:12.720 - 1000 - ACQ gxzw (draw)
+  12-17 02:43:12.722 - 1000 - ACQ DozeHost (partial)
+  12-17 02:43:12.724 - 1000 - ACQ Doze (partial)
+  12-17 02:43:12.725 - 1000 - ACQ MamlViewContainer (draw)
+  12-17 02:43:12.727 - 1000 - ACQ DozeUi (draw)
+  12-17 02:43:12.730 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:43:12.731 - 1000 - ACQ aod:dozeHostDrawWakeLock (draw)
+  12-17 02:43:12.732 - 1000 - REL DozeHost
+  12-17 02:43:12.733 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:43:12.831 - 1000 - REL Doze
+  12-17 02:43:12.849 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:43:12.850 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:43:13.021 - 1000 - REL gxzw
+  12-17 02:43:13.157 - 1000 - ACQ gxzw (draw)
+  12-17 02:43:13.327 - 1000 - REL DozeUi
+  12-17 02:43:13.432 - 1000 - ACQ wake-and-unlock:wakelock (partial)
+  12-17 02:43:13.436 - 1000 - ACQ LockoutResetMonitor:SendLockoutReset (partial)
+  12-17 02:43:13.438 - 1000 - ACQ lockoutResetCallback (partial)
+  12-17 02:43:13.438 - 1000 - REL LockoutResetMonitor:SendLockoutReset
+  12-17 02:43:13.459 - 1000 - ACQ *job*/c.a.c/c.w/WhatsApp:android (partial)
+  12-17 02:43:13.459 - 1000 - ACQ *job*/c.a.c/c.w/WhatsApp:android (partial)
+  12-17 02:43:13.462 - 1000 - REL wake-and-unlock:wakelock
+  12-17 02:43:13.473 - 1000 - REL *job*/c.a.c/c.w/WhatsApp:android
+  12-17 02:43:13.491 - 1000 - REL DreamManagerService
+  12-17 02:43:13.496 - 1000 - REL aod:dozeHostDrawWakeLock
+  12-17 02:43:13.496 - 1000 - ACQ Doze (partial)
+  12-17 02:43:13.499 - 1000 - REL MamlViewContainer
+  12-17 02:43:13.502 - 1000 - ACQ NotificationAnimationView (draw)
+  12-17 02:43:13.502 - 1000 - REL NotificationAnimationView
+  12-17 02:43:13.503 - 1000 - ACQ NotificationAnimationView (draw)
+  12-17 02:43:13.503 - 1000 - REL NotificationAnimationView
+  12-17 02:43:13.513 - 1000 - REL lockoutResetCallback
+  12-17 02:43:13.518 - 1000 - ACQ SyncLoopWakeLock (partial)
+  12-17 02:43:13.537 - 1000 - ACQ *sync*/com.android.contacts/com.whatsapp/WhatsApp (partial)
+  12-17 02:43:13.540 - 1000 - REL *sync*/com.android.contacts/com.whatsapp/WhatsApp
+  12-17 02:43:13.541 - 1000 - REL SyncLoopWakeLock
+  12-17 02:43:13.542 - 1000 - REL *job*/c.a.c/c.w/WhatsApp:android
+  12-17 02:43:13.545 - 1000 - ACQ SysUI:BroadcastSender (partial)
+  12-17 02:43:13.546 - 1000 - ACQ *job*/c.t.m/.m.s.MSFAliveJobService (partial)
+  12-17 02:43:13.546 - 1000 - ACQ *job*/c.t.m/.m.s.MSFAliveJobService (partial)
+  12-17 02:43:13.548 - 1000 - REL SysUI:BroadcastSender
+  12-17 02:43:13.561 - 1000 - REL *job*/c.t.m/.m.s.MSFAliveJobService
+  12-17 02:43:13.584 - 1000 - REL *job*/c.t.m/.m.s.MSFAliveJobService
+  12-17 02:43:13.620 - 1000 - REL Doze
+  12-17 02:43:13.659 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:43:13.659 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:43:13.660 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:43:13.661 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:43:13.664 - 99910114 - REL CallbackRunner
+  12-17 02:43:13.669 - 10114 - REL CallbackRunner
+  12-17 02:43:13.677 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:43:13.678 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:43:13.684 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:43:13.684 - 1000 - ACQ *vibrator* (partial)
+  12-17 02:43:13.688 - 99910114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:43:13.697 - 10114 - ACQ IntentOp:c.g.a.g/.c.GmsIntentOperationService (partial)
+  12-17 02:43:13.702 - 99910114 - ACQ IntentOp:c.g.a.g/.c.GmsIntentOperationService (partial)
+  12-17 02:43:13.709 - 10114 - ACQ IntentOp:c.g.a.g/.c.PersistentIntentOperationService (partial)
+  12-17 02:43:13.712 - 99910114 - ACQ IntentOp:c.g.a.g/.c.PersistentIntentOperationService (partial)
+  12-17 02:43:13.721 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:43:13.722 - 99910114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:43:13.737 - 99910114 - ACQ IntentOp:.p.p.UserPresentIntentOperation (partial)
+  12-17 02:43:13.739 - 99910114 - ACQ IntentOp:.e.m.MultiDeviceSwitchIntentOperation (partial)
+  12-17 02:43:13.742 - 99910114 - REL IntentOp:.e.m.MultiDeviceSwitchIntentOperation
+  12-17 02:43:13.745 - 99910114 - REL IntentOp:.p.p.UserPresentIntentOperation
+  12-17 02:43:13.747 - 10114 - ACQ IntentOp:.p.p.UserPresentIntentOperation (partial)
+  12-17 02:43:13.750 - 99910114 - REL IntentOp:c.g.a.g/.c.PersistentIntentOperationService
+  12-17 02:43:13.753 - 1000 - REL *vibrator*
+  12-17 02:43:13.754 - 99910114 - REL IntentOp:c.g.a.g/.c.GmsIntentOperationService
+  12-17 02:43:13.763 - 10114 - REL IntentOp:c.g.a.g/.c.GmsIntentOperationService
+  12-17 02:43:13.764 - 10114 - ACQ IntentOp:.e.m.MultiDeviceSwitchIntentOperation (partial)
+  12-17 02:43:13.766 - 10114 - REL IntentOp:.e.m.MultiDeviceSwitchIntentOperation
+  12-17 02:43:13.768 - 10114 - REL IntentOp:c.g.a.g/.c.PersistentIntentOperationService
+  12-17 02:43:13.782 - 10114 - REL IntentOp:.p.p.UserPresentIntentOperation
+  12-17 02:43:13.792 - 1000 - REL gxzw
+  12-17 02:43:13.819 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:43:13.823 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:43:13.946 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:43:13.948 - 99910114 - REL CallbackRunner
+  12-17 02:43:13.953 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:43:13.954 - 10114 - REL CallbackRunner
+  12-17 02:43:13.985 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:43:13.987 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:43:34.002 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:43:34.003 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:43:39.999 - 1000 - ACQ *alarm* (partial)
+  12-17 02:43:40.002 - 1000 - REL *alarm*
+  12-17 02:43:44.570 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:43:44.579 - 1000 - REL NetworkStats
+  12-17 02:43:50.578 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:43:50.584 - 1000 - REL NetworkStats
+  12-17 02:43:52.421 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:43:52.426 - 1000 - REL NetworkStats
+  12-17 02:43:53.736 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:43:53.744 - 1000 - REL NetworkStats
+  12-17 02:43:54.025 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:43:54.027 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:43:55.262 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:43:55.269 - 1000 - REL NetworkStats
+  12-17 02:43:57.462 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:43:57.469 - 1000 - REL NetworkStats
+  12-17 02:44:00.001 - 1000 - ACQ *alarm* (partial)
+  12-17 02:44:00.003 - 1000 - REL *alarm*
+  12-17 02:44:13.884 - 1000 - ACQ gxzw (draw)
+  12-17 02:44:13.987 - 1000 - ACQ ActivityManager-Sleep (partial)
+  12-17 02:44:14.032 - 1000 - REL ActivityManager-Sleep
+  12-17 02:44:14.048 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:44:14.049 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:44:14.168 - 1000 - ACQ startDream (partial)
+  12-17 02:44:14.172 - 1000 - ACQ show keyguard (partial)
+  12-17 02:44:14.177 - 1000 - ACQ SysUI:BroadcastSender (partial)
+  12-17 02:44:14.188 - 1000 - REL SysUI:BroadcastSender
+  12-17 02:44:14.208 - 1000 - ACQ Doze (partial)
+  12-17 02:44:14.220 - 1000 - REL show keyguard
+  12-17 02:44:14.221 - 1000 - ACQ Scrims (partial)
+  12-17 02:44:14.226 - 1000 - ACQ DozeHost (partial)
+  12-17 02:44:14.237 - 1000 - ACQ MamlViewContainer (draw)
+  12-17 02:44:14.246 - 1000 - ACQ aod:dozeHostDrawWakeLock (draw)
+  12-17 02:44:14.248 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:44:14.248 - 1000 - ACQ DozeService (partial)
+  12-17 02:44:14.249 - 1000 - REL startDream
+  12-17 02:44:14.249 - 1000 - REL gxzw
+  12-17 02:44:14.250 - 1000 - REL DozeHost
+  12-17 02:44:14.292 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:44:14.294 - 1000 - ACQ DreamManagerService (doze)
+  12-17 02:44:14.349 - 1000 - REL Doze
+  12-17 02:44:14.366 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:44:14.366 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:44:14.372 - 1000 - REL Scrims
+  12-17 02:44:14.390 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:44:14.391 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:44:14.394 - 1000 - ACQ *job*/c.x.x/a.w.i.b.s.SystemJobService (partial)
+  12-17 02:44:14.394 - 1000 - ACQ *job*/c.x.x/a.w.i.b.s.SystemJobService (partial)
+  12-17 02:44:14.395 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:44:14.396 - 1001 - REL *telephony-radio*
+  12-17 02:44:14.396 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:44:14.398 - 1000 - REL *job*/c.x.x/a.w.i.b.s.SystemJobService
+  12-17 02:44:14.439 - 1001 - REL *telephony-radio*
+  12-17 02:44:14.439 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:44:14.440 - 1001 - REL *telephony-radio*
+  12-17 02:44:14.455 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:44:14.456 - 99910114 - REL CallbackRunner
+  12-17 02:44:14.464 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:44:14.465 - 10114 - REL CallbackRunner
+  12-17 02:44:14.494 - 1000 - ACQ WifiSuspend (partial)
+  12-17 02:44:14.504 - 1000 - REL WifiSuspend
+  12-17 02:44:14.506 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:44:14.507 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:44:14.539 - 1000 - REL *job*/c.x.x/a.w.i.b.s.SystemJobService
+  12-17 02:44:14.603 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:44:14.608 - 1000 - REL NetworkStats
+  12-17 02:44:15.295 - 1000 - REL DozeService
+  12-17 02:44:16.448 - 1000 - ACQ gxzw (draw)
+  12-17 02:44:16.748 - 1000 - ACQ wake-and-unlock:wakelock (partial)
+  12-17 02:44:16.754 - 1000 - ACQ LockoutResetMonitor:SendLockoutReset (partial)
+  12-17 02:44:16.755 - 1000 - ACQ lockoutResetCallback (partial)
+  12-17 02:44:16.767 - 1000 - REL LockoutResetMonitor:SendLockoutReset
+  12-17 02:44:16.772 - 1000 - REL DreamManagerService
+  12-17 02:44:16.775 - 1000 - REL wake-and-unlock:wakelock
+  12-17 02:44:16.788 - 1000 - REL aod:dozeHostDrawWakeLock
+  12-17 02:44:16.789 - 1000 - ACQ Doze (partial)
+  12-17 02:44:16.797 - 1000 - REL MamlViewContainer
+  12-17 02:44:16.810 - 1000 - ACQ NotificationAnimationView (draw)
+  12-17 02:44:16.811 - 1000 - REL NotificationAnimationView
+  12-17 02:44:16.811 - 1000 - ACQ NotificationAnimationView (draw)
+  12-17 02:44:16.811 - 1000 - REL NotificationAnimationView
+  12-17 02:44:16.847 - 1000 - REL lockoutResetCallback
+  12-17 02:44:16.855 - 1000 - ACQ SysUI:BroadcastSender (partial)
+  12-17 02:44:16.856 - 1000 - REL SysUI:BroadcastSender
+  12-17 02:44:16.922 - 1000 - ACQ *vibrator* (partial)
+  12-17 02:44:16.936 - 1000 - REL Doze
+  12-17 02:44:16.947 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:44:16.947 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:44:16.947 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:44:16.948 - 10114 - REL CallbackRunner
+  12-17 02:44:16.952 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:44:16.955 - 99910114 - REL CallbackRunner
+  12-17 02:44:16.956 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:44:16.957 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:44:16.966 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:44:16.970 - 10114 - ACQ IntentOp:c.g.a.g/.c.GmsIntentOperationService (partial)
+  12-17 02:44:16.971 - 99910114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:44:16.974 - 10114 - ACQ IntentOp:c.g.a.g/.c.PersistentIntentOperationService (partial)
+  12-17 02:44:16.977 - 99910114 - ACQ IntentOp:c.g.a.g/.c.GmsIntentOperationService (partial)
+  12-17 02:44:16.980 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:44:16.981 - 99910114 - ACQ IntentOp:c.g.a.g/.c.PersistentIntentOperationService (partial)
+  12-17 02:44:16.984 - 99910114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:44:16.988 - 1000 - REL *vibrator*
+  12-17 02:44:16.989 - 10114 - ACQ IntentOp:.p.p.UserPresentIntentOperation (partial)
+  12-17 02:44:16.990 - 10114 - ACQ IntentOp:.e.m.MultiDeviceSwitchIntentOperation (partial)
+  12-17 02:44:16.991 - 10114 - REL IntentOp:.e.m.MultiDeviceSwitchIntentOperation
+  12-17 02:44:16.992 - 10114 - REL IntentOp:c.g.a.g/.c.PersistentIntentOperationService
+  12-17 02:44:16.996 - 10114 - REL IntentOp:c.g.a.g/.c.GmsIntentOperationService
+  12-17 02:44:17.005 - 99910114 - ACQ IntentOp:.p.p.UserPresentIntentOperation (partial)
+  12-17 02:44:17.008 - 10114 - REL IntentOp:.p.p.UserPresentIntentOperation
+  12-17 02:44:17.009 - 99910114 - ACQ IntentOp:.e.m.MultiDeviceSwitchIntentOperation (partial)
+  12-17 02:44:17.011 - 99910114 - REL IntentOp:.e.m.MultiDeviceSwitchIntentOperation
+  12-17 02:44:17.015 - 99910114 - REL IntentOp:c.g.a.g/.c.PersistentIntentOperationService
+  12-17 02:44:17.018 - 99910114 - REL IntentOp:.p.p.UserPresentIntentOperation
+  12-17 02:44:17.020 - 99910114 - REL IntentOp:c.g.a.g/.c.GmsIntentOperationService
+  12-17 02:44:17.080 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:44:17.080 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:44:17.114 - 1000 - REL gxzw
+  12-17 02:44:17.184 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:44:17.185 - 99910114 - REL CallbackRunner
+  12-17 02:44:17.191 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:44:17.191 - 10114 - REL CallbackRunner
+  12-17 02:44:17.227 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:44:17.229 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:44:37.245 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:44:37.247 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:44:39.257 - 1000 - ACQ *alarm* (partial)
+  12-17 02:44:39.283 - 1000 - ACQ *job*/c.a.v/c.g.a.f.i.m.LogFlushJob (partial)
+  12-17 02:44:39.283 - 1000 - ACQ *job*/c.a.v/c.g.a.f.i.m.LogFlushJob (partial)
+  12-17 02:44:39.292 - 1000 - REL *job*/c.a.v/c.g.a.f.i.m.LogFlushJob
+  12-17 02:44:39.292 - 1000 - REL *alarm*
+  12-17 02:44:39.299 - 1000 - REL *job*/c.a.v/c.g.a.f.i.m.LogFlushJob
+  12-17 02:44:40.003 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:44:40.004 - 1001 - REL *telephony-radio*
+  12-17 02:44:40.004 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:44:40.047 - 1001 - REL *telephony-radio*
+  12-17 02:44:40.047 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:44:40.047 - 1001 - REL *telephony-radio*
+  12-17 02:44:44.771 - 10114 - ACQ GCM_READ (partial)
+  12-17 02:44:44.773 - 10114 - ACQ GCM_WORK (partial)
+  12-17 02:44:44.774 - 10114 - REL GCM_READ
+  12-17 02:44:44.778 - 10114 - REL GCM_WORK
+  12-17 02:44:57.254 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:44:57.255 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:45:00.002 - 1000 - ACQ *alarm* (partial)
+  12-17 02:45:00.003 - 1000 - REL *alarm*
+  12-17 02:45:00.447 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:45:00.453 - 1000 - REL NetworkStats
+  12-17 02:45:17.095 - 1000 - ACQ gxzw (draw)
+  12-17 02:45:17.197 - 1000 - ACQ ActivityManager-Sleep (partial)
+  12-17 02:45:17.251 - 1000 - REL ActivityManager-Sleep
+  12-17 02:45:17.276 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:45:17.277 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:45:17.387 - 1000 - ACQ startDream (partial)
+  12-17 02:45:17.393 - 1000 - ACQ show keyguard (partial)
+  12-17 02:45:17.404 - 1000 - ACQ SysUI:BroadcastSender (partial)
+  12-17 02:45:17.405 - 1000 - REL SysUI:BroadcastSender
+  12-17 02:45:17.424 - 1000 - ACQ Doze (partial)
+  12-17 02:45:17.429 - 1000 - REL show keyguard
+  12-17 02:45:17.430 - 1000 - ACQ Scrims (partial)
+  12-17 02:45:17.436 - 1000 - ACQ DozeHost (partial)
+  12-17 02:45:17.437 - 1000 - REL gxzw
+  12-17 02:45:17.465 - 1000 - ACQ MamlViewContainer (draw)
+  12-17 02:45:17.480 - 1000 - ACQ aod:dozeHostDrawWakeLock (draw)
+  12-17 02:45:17.482 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:45:17.483 - 1000 - ACQ DozeService (partial)
+  12-17 02:45:17.484 - 1000 - REL startDream
+  12-17 02:45:17.484 - 1000 - REL DozeHost
+  12-17 02:45:17.533 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:45:17.536 - 1000 - ACQ DreamManagerService (doze)
+  12-17 02:45:17.569 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:45:17.570 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:45:17.577 - 1000 - REL Scrims
+  12-17 02:45:17.583 - 1000 - REL Doze
+  12-17 02:45:17.607 - 1000 - ACQ *job*/c.x.x/a.w.i.b.s.SystemJobService (partial)
+  12-17 02:45:17.607 - 1000 - ACQ *job*/c.x.x/a.w.i.b.s.SystemJobService (partial)
+  12-17 02:45:17.609 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:45:17.609 - 1001 - REL *telephony-radio*
+  12-17 02:45:17.609 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:45:17.611 - 1000 - REL *job*/c.x.x/a.w.i.b.s.SystemJobService
+  12-17 02:45:17.628 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:45:17.629 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:45:17.654 - 1001 - REL *telephony-radio*
+  12-17 02:45:17.654 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:45:17.654 - 1001 - REL *telephony-radio*
+  12-17 02:45:17.669 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:45:17.670 - 99910114 - REL CallbackRunner
+  12-17 02:45:17.679 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:45:17.680 - 10114 - REL CallbackRunner
+  12-17 02:45:17.701 - 1000 - ACQ WifiSuspend (partial)
+  12-17 02:45:17.704 - 1000 - REL WifiSuspend
+  12-17 02:45:17.710 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:45:17.711 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:45:17.746 - 1000 - REL *job*/c.x.x/a.w.i.b.s.SystemJobService
+  12-17 02:45:18.536 - 1000 - REL DozeService
+  12-17 02:45:20.482 - 1000 - REL aod:dozeHostDrawWakeLock
+  12-17 02:45:22.076 - 1000 - ACQ *alarm* (partial)
+  12-17 02:45:22.077 - 1000 - ACQ gxzw (draw)
+  12-17 02:45:22.079 - 1000 - ACQ DozeHost (partial)
+  12-17 02:45:22.079 - 1000 - REL *alarm*
+  12-17 02:45:22.080 - 1000 - ACQ Doze (partial)
+  12-17 02:45:22.091 - 1000 - REL DozeHost
+  12-17 02:45:22.191 - 1000 - REL Doze
+  12-17 02:45:22.378 - 1000 - REL gxzw
+  12-17 02:45:22.467 - 1000 - REL MamlViewContainer
+  12-17 02:45:26.023 - 1000 - ACQ DozeHost (partial)
+  12-17 02:45:26.025 - 1000 - ACQ NotificationAnimationView (draw)
+  12-17 02:45:26.025 - 1000 - REL NotificationAnimationView
+  12-17 02:45:26.026 - 1000 - ACQ NotificationAnimationView (draw)
+  12-17 02:45:26.027 - 1000 - REL NotificationAnimationView
+  12-17 02:45:26.038 - 1000 - REL DozeHost
+  12-17 02:45:26.191 - 1000 - REL DreamManagerService
+  12-17 02:45:26.196 - 1000 - ACQ Doze (partial)
+  12-17 02:45:26.280 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:45:26.281 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:45:26.298 - 1000 - REL Doze
+  12-17 02:45:26.392 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:45:26.394 - 99910114 - REL CallbackRunner
+  12-17 02:45:26.399 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:45:26.400 - 10114 - REL CallbackRunner
+  12-17 02:45:26.444 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:45:26.446 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:45:30.492 - 1000 - ACQ LockoutResetMonitor:SendLockoutReset (partial)
+  12-17 02:45:30.495 - 1000 - ACQ lockoutResetCallback (partial)
+  12-17 02:45:30.497 - 1000 - REL LockoutResetMonitor:SendLockoutReset
+  12-17 02:45:30.544 - 1000 - REL lockoutResetCallback
+  12-17 02:45:30.560 - 1000 - ACQ SysUI:BroadcastSender (partial)
+  12-17 02:45:30.561 - 1000 - REL SysUI:BroadcastSender
+  12-17 02:45:30.605 - 1000 - ACQ *vibrator* (partial)
+  12-17 02:45:30.622 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:45:30.624 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:45:30.626 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:45:30.628 - 10114 - REL CallbackRunner
+  12-17 02:45:30.631 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:45:30.639 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:45:30.639 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:45:30.645 - 99910114 - REL CallbackRunner
+  12-17 02:45:30.658 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:45:30.666 - 10114 - ACQ IntentOp:c.g.a.g/.c.GmsIntentOperationService (partial)
+  12-17 02:45:30.673 - 1000 - REL *vibrator*
+  12-17 02:45:30.674 - 99910114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:45:30.676 - 10114 - ACQ IntentOp:c.g.a.g/.c.PersistentIntentOperationService (partial)
+  12-17 02:45:30.683 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:45:30.684 - 99910114 - ACQ IntentOp:c.g.a.g/.c.GmsIntentOperationService (partial)
+  12-17 02:45:30.691 - 99910114 - ACQ IntentOp:c.g.a.g/.c.PersistentIntentOperationService (partial)
+  12-17 02:45:30.694 - 10114 - ACQ IntentOp:.e.m.MultiDeviceSwitchIntentOperation (partial)
+  12-17 02:45:30.695 - 10114 - ACQ IntentOp:.p.p.UserPresentIntentOperation (partial)
+  12-17 02:45:30.699 - 10114 - REL IntentOp:.e.m.MultiDeviceSwitchIntentOperation
+  12-17 02:45:30.700 - 99910114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:45:30.703 - 10114 - REL IntentOp:c.g.a.g/.c.PersistentIntentOperationService
+  12-17 02:45:30.710 - 10114 - REL IntentOp:c.g.a.g/.c.GmsIntentOperationService
+  12-17 02:45:30.718 - 10114 - REL IntentOp:.p.p.UserPresentIntentOperation
+  12-17 02:45:30.726 - 99910114 - ACQ IntentOp:.e.m.MultiDeviceSwitchIntentOperation (partial)
+  12-17 02:45:30.730 - 99910114 - REL IntentOp:.e.m.MultiDeviceSwitchIntentOperation
+  12-17 02:45:30.740 - 99910114 - REL IntentOp:c.g.a.g/.c.PersistentIntentOperationService
+  12-17 02:45:30.752 - 99910114 - ACQ IntentOp:.p.p.UserPresentIntentOperation (partial)
+  12-17 02:45:30.760 - 99910114 - REL IntentOp:c.g.a.g/.c.GmsIntentOperationService
+  12-17 02:45:30.774 - 99910114 - REL IntentOp:.p.p.UserPresentIntentOperation
+  12-17 02:45:35.935 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:45:35.942 - 1000 - REL NetworkStats
+  12-17 02:45:46.460 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:45:46.461 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:45:56.943 - 1000 - ACQ *alarm* (partial)
+  12-17 02:45:56.947 - 1000 - REL *alarm*
+  12-17 02:46:00.001 - 1000 - ACQ *alarm* (partial)
+  12-17 02:46:00.003 - 1000 - REL *alarm*
+  12-17 02:46:06.482 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:46:06.484 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:46:24.499 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:46:24.506 - 1000 - REL NetworkStats
+  12-17 02:46:26.499 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:46:26.500 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:46:38.107 - 1000 - ACQ gxzw (draw)
+  12-17 02:46:38.193 - 1000 - ACQ ActivityManager-Sleep (partial)
+  12-17 02:46:38.243 - 1000 - REL ActivityManager-Sleep
+  12-17 02:46:38.387 - 1000 - ACQ startDream (partial)
+  12-17 02:46:38.389 - 1000 - ACQ show keyguard (partial)
+  12-17 02:46:38.400 - 1000 - ACQ SysUI:BroadcastSender (partial)
+  12-17 02:46:38.407 - 1000 - REL SysUI:BroadcastSender
+  12-17 02:46:38.423 - 1000 - ACQ Doze (partial)
+  12-17 02:46:38.425 - 1000 - REL show keyguard
+  12-17 02:46:38.429 - 1000 - ACQ Scrims (partial)
+  12-17 02:46:38.432 - 1000 - ACQ DozeHost (partial)
+  12-17 02:46:38.458 - 1000 - ACQ MamlViewContainer (draw)
+  12-17 02:46:38.461 - 1000 - REL gxzw
+  12-17 02:46:38.469 - 1000 - ACQ aod:dozeHostDrawWakeLock (draw)
+  12-17 02:46:38.479 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:46:38.480 - 1000 - ACQ DozeService (partial)
+  12-17 02:46:38.481 - 1000 - REL startDream
+  12-17 02:46:38.481 - 1000 - REL DozeHost
+  12-17 02:46:38.528 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:46:38.535 - 1000 - ACQ DreamManagerService (doze)
+  12-17 02:46:38.545 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:46:38.552 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:46:38.581 - 1000 - ACQ *job*/c.x.x/a.w.i.b.s.SystemJobService (partial)
+  12-17 02:46:38.581 - 1000 - ACQ *job*/c.x.x/a.w.i.b.s.SystemJobService (partial)
+  12-17 02:46:38.583 - 1000 - REL Scrims
+  12-17 02:46:38.585 - 1000 - REL Doze
+  12-17 02:46:38.587 - 1000 - REL *job*/c.x.x/a.w.i.b.s.SystemJobService
+  12-17 02:46:38.590 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:46:38.590 - 1001 - REL *telephony-radio*
+  12-17 02:46:38.590 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:46:38.608 - 1001 - REL *telephony-radio*
+  12-17 02:46:38.608 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:46:38.608 - 1001 - REL *telephony-radio*
+  12-17 02:46:38.639 - 1000 - ACQ MiuiDozeScreenBrightnessController (partial)
+  12-17 02:46:38.640 - 1000 - REL MiuiDozeScreenBrightnessController
+  12-17 02:46:38.660 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:46:38.661 - 99910114 - REL CallbackRunner
+  12-17 02:46:38.672 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:46:38.673 - 10114 - REL CallbackRunner
+  12-17 02:46:38.697 - 1000 - ACQ WifiSuspend (partial)
+  12-17 02:46:38.703 - 1000 - REL WifiSuspend
+  12-17 02:46:38.707 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:46:38.708 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:46:38.729 - 1000 - REL *job*/c.x.x/a.w.i.b.s.SystemJobService
+  12-17 02:46:39.543 - 1000 - REL DozeService
+  12-17 02:46:41.470 - 1000 - REL aod:dozeHostDrawWakeLock
+  12-17 02:46:43.082 - 1000 - ACQ *alarm* (partial)
+  12-17 02:46:43.082 - 1000 - ACQ gxzw (draw)
+  12-17 02:46:43.083 - 1000 - ACQ DozeHost (partial)
+  12-17 02:46:43.083 - 1000 - REL *alarm*
+  12-17 02:46:43.085 - 1000 - ACQ Doze (partial)
+  12-17 02:46:43.090 - 1000 - REL DozeHost
+  12-17 02:46:43.190 - 1000 - REL Doze
+  12-17 02:46:43.385 - 1000 - REL gxzw
+  12-17 02:46:43.460 - 1000 - REL MamlViewContainer
+  12-17 02:46:51.519 - 1000 - ACQ DozeHost (partial)
+  12-17 02:46:51.524 - 1000 - ACQ NotificationAnimationView (draw)
+  12-17 02:46:51.524 - 1000 - REL NotificationAnimationView
+  12-17 02:46:51.524 - 1000 - ACQ NotificationAnimationView (draw)
+  12-17 02:46:51.526 - 1000 - REL NotificationAnimationView
+  12-17 02:46:51.535 - 1000 - REL DozeHost
+  12-17 02:46:51.753 - 1000 - REL DreamManagerService
+  12-17 02:46:51.759 - 1000 - ACQ Doze (partial)
+  12-17 02:46:51.837 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:46:51.838 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:46:51.864 - 1000 - REL Doze
+  12-17 02:46:51.984 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:46:51.986 - 99910114 - REL CallbackRunner
+  12-17 02:46:51.993 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:46:51.995 - 10114 - REL CallbackRunner
+  12-17 02:46:52.048 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:46:52.051 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:46:52.712 - 1000 - ACQ SysUI:BroadcastSender (partial)
+  12-17 02:46:52.713 - 1000 - REL SysUI:BroadcastSender
+  12-17 02:46:54.837 - 1000 - ACQ LockoutResetMonitor:SendLockoutReset (partial)
+  12-17 02:46:54.838 - 1000 - ACQ lockoutResetCallback (partial)
+  12-17 02:46:54.839 - 1000 - ACQ *vibrator* (partial)
+  12-17 02:46:54.840 - 1000 - REL LockoutResetMonitor:SendLockoutReset
+  12-17 02:46:54.858 - 1000 - REL lockoutResetCallback
+  12-17 02:46:54.903 - 1000 - REL *vibrator*
+  12-17 02:46:55.098 - 1000 - ACQ SysUI:BroadcastSender (partial)
+  12-17 02:46:55.104 - 1000 - REL SysUI:BroadcastSender
+  12-17 02:46:55.148 - 10114 - ACQ CallbackRunner (partial)
+  12-17 02:46:55.149 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:46:55.149 - 99910114 - ACQ CallbackRunner (partial)
+  12-17 02:46:55.151 - 99910114 - REL CallbackRunner
+  12-17 02:46:55.153 - 10114 - REL CallbackRunner
+  12-17 02:46:55.164 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:46:55.174 - 10114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:46:55.176 - 1027 - ACQ NfcService:mRoutingWakeLock (partial)
+  12-17 02:46:55.176 - 1027 - REL NfcService:mRoutingWakeLock
+  12-17 02:46:55.178 - 99910114 - ACQ IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation (partial)
+  12-17 02:46:55.184 - 10114 - ACQ IntentOp:c.g.a.g/.c.GmsIntentOperationService (partial)
+  12-17 02:46:55.192 - 99910114 - ACQ IntentOp:c.g.a.g/.c.GmsIntentOperationService (partial)
+  12-17 02:46:55.195 - 10114 - ACQ IntentOp:c.g.a.g/.c.PersistentIntentOperationService (partial)
+  12-17 02:46:55.202 - 99910114 - ACQ IntentOp:c.g.a.g/.c.PersistentIntentOperationService (partial)
+  12-17 02:46:55.208 - 10114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:46:55.211 - 99910114 - REL IntentOp:.c.b.BackgroundBroadcastReceiverSupport$PersistentReceiverIntentOperation
+  12-17 02:46:55.228 - 10114 - ACQ IntentOp:.e.m.MultiDeviceSwitchIntentOperation (partial)
+  12-17 02:46:55.235 - 99910114 - ACQ IntentOp:.e.m.MultiDeviceSwitchIntentOperation (partial)
+  12-17 02:46:55.241 - 99910114 - REL IntentOp:.e.m.MultiDeviceSwitchIntentOperation
+  12-17 02:46:55.242 - 10114 - REL IntentOp:.e.m.MultiDeviceSwitchIntentOperation
+  12-17 02:46:55.244 - 10114 - REL IntentOp:c.g.a.g/.c.PersistentIntentOperationService
+  12-17 02:46:55.246 - 99910114 - REL IntentOp:c.g.a.g/.c.PersistentIntentOperationService
+  12-17 02:46:55.252 - 10114 - ACQ IntentOp:.p.p.UserPresentIntentOperation (partial)
+  12-17 02:46:55.257 - 10114 - REL IntentOp:c.g.a.g/.c.GmsIntentOperationService
+  12-17 02:46:55.259 - 99910114 - ACQ IntentOp:.p.p.UserPresentIntentOperation (partial)
+  12-17 02:46:55.269 - 99910114 - REL IntentOp:c.g.a.g/.c.GmsIntentOperationService
+  12-17 02:46:55.272 - 99910114 - REL IntentOp:.p.p.UserPresentIntentOperation
+  12-17 02:46:55.272 - 10114 - REL IntentOp:.p.p.UserPresentIntentOperation
+  12-17 02:47:00.002 - 1000 - ACQ *alarm* (partial)
+  12-17 02:47:00.003 - 1000 - REL *alarm*
+  12-17 02:47:10.536 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:47:10.542 - 1000 - REL NetworkStats
+  12-17 02:47:12.067 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:47:12.068 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:47:21.508 - 1000 - ACQ *alarm* (partial)
+  12-17 02:47:21.514 - 1000 - REL *alarm*
+  12-17 02:47:32.092 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:47:32.093 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:47:52.118 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:47:52.119 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:48:00.001 - 1000 - ACQ *alarm* (partial)
+  12-17 02:48:00.003 - 1000 - REL *alarm*
+  12-17 02:48:00.431 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:48:00.437 - 1000 - REL NetworkStats
+  12-17 02:48:08.584 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:48:08.585 - 1001 - REL *telephony-radio*
+  12-17 02:48:08.585 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:48:08.618 - 1001 - REL *telephony-radio*
+  12-17 02:48:08.618 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:48:08.618 - 1001 - REL *telephony-radio*
+  12-17 02:48:12.143 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:48:12.145 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:48:32.169 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:48:32.171 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:48:34.256 - 1000 - ACQ *alarm* (partial)
+  12-17 02:48:34.272 - 1000 - REL *alarm*
+  12-17 02:48:50.580 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:48:50.586 - 1000 - REL NetworkStats
+  12-17 02:48:52.187 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:48:52.189 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:49:00.002 - 1000 - ACQ *alarm* (partial)
+  12-17 02:49:00.002 - 1000 - REL *alarm*
+  12-17 02:49:12.208 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:49:12.210 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:49:32.227 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:49:32.228 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:49:46.594 - 1000 - ACQ *alarm* (partial)
+  12-17 02:49:46.602 - 1000 - ACQ *job*/c.m.d/.m.j.HeartBeatUploadService (partial)
+  12-17 02:49:46.602 - 1000 - ACQ *job*/c.m.d/.m.j.HeartBeatUploadService (partial)
+  12-17 02:49:46.609 - 1000 - REL *job*/c.m.d/.m.j.HeartBeatUploadService
+  12-17 02:49:46.611 - 1000 - REL *alarm*
+  12-17 02:49:46.615 - 1000 - REL *job*/c.m.d/.m.j.HeartBeatUploadService
+  12-17 02:49:52.250 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:49:52.251 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:49:56.200 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:49:56.209 - 1000 - REL NetworkStats
+  12-17 02:50:00.002 - 1000 - ACQ *alarm* (partial)
+  12-17 02:50:00.003 - 1000 - REL *alarm*
+  12-17 02:50:08.870 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:50:08.871 - 1001 - REL *telephony-radio*
+  12-17 02:50:08.871 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:50:08.915 - 1001 - REL *telephony-radio*
+  12-17 02:50:08.915 - 1001 - ACQ *telephony-radio* (partial)
+  12-17 02:50:08.918 - 1001 - REL *telephony-radio*
+  12-17 02:50:12.267 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:50:12.268 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:50:32.285 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:50:32.286 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:50:52.302 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:50:52.303 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:50:53.545 - 10114 - ACQ GCM_WORK (partial)
+  12-17 02:50:53.550 - 10114 - REL GCM_WORK
+  12-17 02:50:57.464 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:50:57.468 - 1000 - REL NetworkStats
+  12-17 02:51:00.001 - 1000 - ACQ *alarm* (partial)
+  12-17 02:51:00.002 - 1000 - REL *alarm*
+  12-17 02:51:01.549 - 1000 - ACQ *alarm* (partial)
+  12-17 02:51:01.549 - 1000 - REL *alarm*
+  12-17 02:51:01.552 - 10114 - ACQ GCM_WORK (partial)
+  12-17 02:51:01.553 - 10114 - ACQ GCM_CONN_ALARM (partial)
+  12-17 02:51:01.553 - 10114 - REL GCM_WORK
+  12-17 02:51:03.145 - 10114 - ACQ GCM_WORK (partial)
+  12-17 02:51:03.151 - 10114 - REL GCM_WORK
+  12-17 02:51:03.151 - 10114 - ACQ GCM_WORK (partial)
+  12-17 02:51:03.152 - 10114 - REL GCM_WORK
+  12-17 02:51:03.654 - 10114 - ACQ GCM_READ (partial)
+  12-17 02:51:03.655 - 10114 - ACQ GCM_WORK (partial)
+  12-17 02:51:03.655 - 10114 - REL GCM_READ
+  12-17 02:51:03.656 - 10114 - ACQ GCM_READ (partial)
+  12-17 02:51:03.656 - 10114 - REL GCM_READ
+  12-17 02:51:03.657 - 10114 - REL GCM_CONN_ALARM
+  12-17 02:51:03.660 - 10114 - REL GCM_WORK
+  12-17 02:51:12.323 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:51:12.324 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:51:32.337 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:51:32.338 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:51:52.354 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:51:52.355 - 10196 - REL QcrilOemhookMsgTunnel
+  12-17 02:51:54.223 - 1000 - ACQ NetworkStats (partial)
+  12-17 02:51:54.227 - 1000 - REL NetworkStats
+  12-17 02:52:00.001 - 1000 - ACQ *alarm* (partial)
+  12-17 02:52:00.001 - 1000 - REL *alarm*
+  12-17 02:52:12.377 - 10196 - ACQ QcrilOemhookMsgTunnel (partial)
+  12-17 02:52:12.378 - 10196 - REL QcrilOemhookMsgTunnel
+  -
+  Events: 2510, Time-Resets: 441
+  Buffer, Bytes used: 10239
+FaceDownDetector:
+  mFaceDown=false
+  mActive=false
+  mLastFlipTime=0
+  mSensorMaxLatencyMicros=2000000
+  mUserInteractionBackoffMillis=60000
+  mPreviousResultTime=0
+  mPreviousResultType=1
+  mMillisSaved=0
+  mZAccelerationThreshold=-9.5
+  mAccelerationThreshold=0.2
+  mTimeThreshold=PT1S
+AmbientDisplaySuppressionController:
+ ambientDisplaySuppressed=false
+ mSuppressionTokens={}
+
+Low Power Standby Controller:
+  mIsActive=false
+  mIsEnabled=false
+  mSupportedConfig=false
+  mEnabledByDefaultConfig=false
+  mStandbyTimeoutConfig=0
+  mAllowlistUids=[]

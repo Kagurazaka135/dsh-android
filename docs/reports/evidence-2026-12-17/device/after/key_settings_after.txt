@@ -1,0 +1,8 @@
+== accelerometer_rotation ==
+1
+== stay_on_while_plugged_in ==
+0
+== screen_brightness ==
+70
+== screen_off_timeout ==
+60000

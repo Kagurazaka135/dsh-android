@@ -1,0 +1,18 @@
+--------- beginning of main
+12-17 02:29:23.165  3659  3659 I DeepSeekHarness: console theme: 无配置（内置默认）
+12-17 02:29:23.175  3659  3659 I DeepSeekHarness: console-theme assets -> /storage/emulated/0/DeepSeekHarness/console ok=true
+12-17 02:29:23.486  3659  3659 I DeepSeekHarness: keep-alive service started
+12-17 02:29:23.487  3659  3659 I DeepSeekHarness: voice service started
+12-17 02:29:23.489  3659  3659 I DeepSeekHarness: overlay service starting
+12-17 02:29:23.491  3659 13373 I DeepSeekHarness: notify server listening on 3081
+12-17 02:29:30.343  3659 13371 I DeepSeekHarness: extracted 3 entries (external=false, mode=internal-patch)
+12-17 02:29:33.090  3659 13371 I DeepSeekHarness: engine plugins refreshed from payload.zip, files=37
+12-17 02:29:38.519  3659 13630 I DeepSeekHarness: node: dsh web: http://127.0.0.1:3080/?token=<REDACTED>
+12-17 02:29:38.519  3659 13630 I DeepSeekHarness: engine token url captured
+12-17 02:29:38.519  3659 13630 I DeepSeekHarness: node: dsh web: opening the default browser; pass --no-open to disable
+12-17 02:29:38.924  3659 13630 I DeepSeekHarness: node: web-app: could not open the default browser because spawn xdg-open EACCES; use the dsh web URL printed at startup
+12-17 02:40:30.666  3659 13630 I DeepSeekHarness: node: 请使用手机 QQ 扫描上方二维码，完成机器人绑定。
+12-17 02:40:30.666  3659 13630 I DeepSeekHarness: node: 二维码显示异常？点击下方链接，用浏览器打开即可完成扫码:
+12-17 02:40:30.666  3659 13630 I DeepSeekHarness: node: ]8;;https://q.qq.com/qqbot/openclaw/connect.html?task_id=<REDACTED>&source=dsh-qqbot&_wv=2\https://q.qq.com/qqbot/openclaw/connect.html?task_id=<REDACTED>&source=dsh-qqbot&_wv=2]8;;\
+12-17 02:41:55.708  3659 13630 I DeepSeekHarness: node: ✔ 扫码绑定成功! AppID: 1906****
+12-17 02:42:00.434  3659 13630 I DeepSeekHarness: node: [im-qqbot] Bot ready! appId=1906****

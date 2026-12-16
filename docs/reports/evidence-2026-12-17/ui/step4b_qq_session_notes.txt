@@ -1,0 +1,30 @@
+# QQ 端到端观察（文本记录，已脱敏）— 2026-12-17 02:43
+# 来源：Web UI 会话界面与「轨迹」详情（uiautomator dump，原 XML 在 raw/ui/）
+
+## 会话
+- 侧栏/会话标题：Process uploaded image with AI assistant
+- 用户消息（由 QQ 插件注入到本会话的 user message 原文结构）：
+    Image: https://multimedia.nt.qq.com.cn/download?appid=1406&fileid=<redacted>&rkey=<redacted>&spec=0
+    [图片]
+  （即：插件把 QQ 图片附件的原始下载链接 + `[图片]` 标签放进了用户消息；未附带本地下载路径）
+- 用户消息时间：02:43
+
+## 插件注入到 system prompt 的内容（轨迹 → 初始系统提示词）
+- 仅发现一行 QQ 相关注入：`你正在 QQ 聊天中与用户对话。`
+- 未发现 persona / turn-meta / background 注入内容（personaCard、turnContext 当前恒空，符合源码注释）
+- 未发现腾讯服务端额外塞入的提示词或指令
+
+## 插件注册的工具（轨迹 → 工具列表）
+- `qqbot_send_file`（插件自带工具，出现在本会话工具列表中）
+
+## 本轮模型行为（轨迹）
+- 请求 #1 助手思考：`The user sent an image... Let me try downloading to tmp and read_image.`
+- 工具 bash：curl 下载图片到 /data/user/0/com.deepseek.harness/files/payload/dshhome/tmp/qqimg.jpg
+  - 结果：JPEG image data, 24413 bytes
+- 模型最终回复：`哈哈哈，这只鹿喊得也太急了——「快给我妈发红包啊！！爸！！！」😂 这图是要我帮你提醒谁吗，还是纯分享给我乐一乐？`
+- 对话页显示「已完成，用时 10 秒」，1 轮 4 步
+
+## 网络（/proc/net/tcp，uid 10264 = com.deepseek.harness）
+- 存在到 43.159.235.46:443 的 ESTABLISHED 连接（QQ 平台方向）
+- 存在到 172.217.114.4:443 的 ESTABLISHED 连接（Google IP，来源不明，未深入归因）
+- 其余连接均为 127.0.0.1（本地 3080 等）与 q.qq.com 域名解析（ping 可达）

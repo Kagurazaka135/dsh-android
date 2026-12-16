@@ -1,0 +1,10 @@
+95,96c95,96
+< ble_scan_low_power_interval_ms=3000
+< ble_scan_low_power_window_ms=200
+---
+> ble_scan_low_power_interval_ms=660
+> ble_scan_low_power_window_ms=66
+198c198
+< fast_connect_ble_scan_mode=2
+---
+> fast_connect_ble_scan_mode=1

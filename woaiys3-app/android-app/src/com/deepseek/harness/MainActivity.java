@@ -138,7 +138,10 @@ public class MainActivity extends Activity {
         // 模型说明书（AGENTS.md / system.md）：payload 覆盖升级时内部解压默认跳过已存在文件，
         // 不加白名单升级用户永远拿不到新版说明书。
         "dshhome/AGENTS.md",
-        "dshhome/system.md"
+        "dshhome/system.md",
+        // 内置 pnpm wrapper（bin/pnpm）：修 `--config` 参数前置导致 pnpm view 透传失效。
+        // 不加白名单：覆盖升级走 internal-patch 只补缺失文件，老用户永远拿到旧 wrapper。
+        "bin/pnpm"
     };
     // 外部 dshroot 解压完成标记（App 在 dshroot 补齐后写入；清空/重置时随目录删除）。
     // 用于识别「解压中途被打断」：即使 REVISION 一致也强制补齐缺失文件。

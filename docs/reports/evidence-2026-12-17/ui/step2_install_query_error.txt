@@ -1,0 +1,15 @@
+# 添加插件 → 输入 @tencent-connect/dsh-qqbot@0.5.6 后界面报错原文（脱敏无）
+# 来源：raw/ui/step2_source_dropdown.xml、raw/ui/step2_official_attempt.xml、raw/screenshots/step2_pnpm_eacces.png
+
+## 安装源：中国大陆镜像源（registry.npmmirror.com）
+无法获取插件信息：undefined  ERR_PNPM_RECURSIVE_EXEC_FIRST_FAIL  Command failed with EACCES: view @tencent-connect/dsh-qqbot@0.5.6 name version description dsh --json --registry=https://registry.npmmirror.com/ --config.fetch-retries=0 spawn view EACCES
+
+## 安装源：npm 官方源（registry.npmjs.org）
+无法获取插件信息：undefined  ERR_PNPM_RECURSIVE_EXEC_FIRST_FAIL  Command failed with EACCES: view @tencent-connect/dsh-qqbot@0.5.6 name version description dsh --json --config.fetch-retries=0 spawn view EACCES
+
+## 后续成功的本地 tarball 安装（安装详情）
+$ pnpm add /sdcard/Download/tencent-connect-dsh-qqbot-0.5.6.tgz
+Packages: +37
+Progress: resolved 37, reused 0, downloaded 37, added 37, done
+Done in 7.9s using pnpm v10.18.3
+安装位置：/data/user/0/com.deepseek.harness/files/payload/dshhome/profiles/web

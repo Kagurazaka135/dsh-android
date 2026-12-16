@@ -1,0 +1,12 @@
+15c15
+< accelerometer_rotation=0
+---
+> accelerometer_rotation=1
+135c135
+< display_color_mode=271
+---
+> display_color_mode=258
+351c351
+< screen_brightness=62
+---
+> screen_brightness=70

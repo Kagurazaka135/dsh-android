@@ -1,0 +1,262 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        678740a com.deepseek.harness/.MainActivity filter e60a47b
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Service Resolver Table:
+  Non-Data Actions:
+      android.speech.RecognitionService:
+        34f6044 com.deepseek.harness/.DshRecognitionService filter b8e52d permission android.permission.BIND_RECOGNITION_SERVICE
+          Action: "android.speech.RecognitionService"
+      android.service.voice.VoiceInteractionService:
+        a31c6d6 com.deepseek.harness/.DshVoiceInteractionService filter 14b0d57 permission android.permission.BIND_VOICE_INTERACTION
+          Action: "android.service.voice.VoiceInteractionService"
+      android.accessibilityservice.AccessibilityService:
+        365b298 com.deepseek.harness/.AccessibilityService filter 8478af1 permission android.permission.BIND_ACCESSIBILITY_SERVICE
+          Action: "android.accessibilityservice.AccessibilityService"
+
+Domain verification status:
+
+Registered ContentProviders:
+  com.deepseek.harness/rikka.shizuku.ShizukuProvider:
+    Provider{d9bd007 com.deepseek.harness/rikka.shizuku.ShizukuProvider}
+  com.deepseek.harness/.LogShareProvider:
+    Provider{123e534 com.deepseek.harness/.LogShareProvider}
+
+ContentProvider Authorities:
+  [com.deepseek.harness.shizuku]:
+    Provider{d9bd007 com.deepseek.harness/rikka.shizuku.ShizukuProvider}
+      applicationInfo=ApplicationInfo{71d01e9 com.deepseek.harness}
+  [com.deepseek.harness.logshare]:
+    Provider{123e534 com.deepseek.harness/.LogShareProvider}
+      applicationInfo=ApplicationInfo{124fe6e com.deepseek.harness}
+
+Key Set Manager:
+  [com.deepseek.harness]
+      Signing KeySets: 439
+
+Packages:
+  Package [com.deepseek.harness] (d84a1d7):
+    userId=10264
+    pkg=Package{c1b65a3 com.deepseek.harness}
+    codePath=/data/app/~~6sTRgplczUk2tKvvKVlErQ==/com.deepseek.harness-c5lX_DqoHJa7ti_szUO0Rg==
+    resourcePath=/data/app/~~6sTRgplczUk2tKvvKVlErQ==/com.deepseek.harness-c5lX_DqoHJa7ti_szUO0Rg==
+    legacyNativeLibraryDir=/data/app/~~6sTRgplczUk2tKvvKVlErQ==/com.deepseek.harness-c5lX_DqoHJa7ti_szUO0Rg==/lib
+    extractNativeLibs=true
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=66 minSdk=24 targetSdk=28
+    minExtensionVersions=[]
+    versionName=1.21.10
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=3
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION PRIVATE_FLAG_REQUEST_LEGACY_EXTERNAL_STORAGE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    dataDir=/data/user/0/com.deepseek.harness
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesLibraries:
+      android.test.base
+    usesLibraryFiles:
+      /system/framework/android.test.base.jar
+    timeStamp=2026-12-08 01:12:24
+    lastUpdateTime=2026-12-08 01:12:28
+    packageSource=0
+    signatures=PackageSignatures{fb420a0 version:3, signatures:[7af4a8ae], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    requested permissions:
+      android.permission.INTERNET
+      android.permission.READ_EXTERNAL_STORAGE
+      android.permission.WRITE_EXTERNAL_STORAGE
+      android.permission.MANAGE_EXTERNAL_STORAGE
+      android.permission.SYSTEM_ALERT_WINDOW
+      android.permission.WRITE_SETTINGS
+      android.permission.PACKAGE_USAGE_STATS
+      android.permission.REQUEST_INSTALL_PACKAGES
+      android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+      android.permission.POST_NOTIFICATIONS
+      android.permission.FOREGROUND_SERVICE
+      android.permission.RECORD_AUDIO
+      android.permission.FOREGROUND_SERVICE_MICROPHONE
+      moe.shizuku.manager.permission.API_V23
+      android.permission.ACCESS_MEDIA_LOCATION
+      android.permission.READ_MEDIA_AUDIO
+      android.permission.READ_MEDIA_VIDEO
+      android.permission.READ_MEDIA_IMAGES
+    install permissions:
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS: granted=true
+      android.permission.INTERNET: granted=true
+    User 0: ceDataInode=2925090 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      installReason=0
+      firstInstallTime=2026-12-08 01:12:28
+      uninstallReason=0
+      overlay paths:
+        /product/overlay/GestureLineOverlay.apk
+        /data/resource-cache/com.android.systemui-neutral-hnM7.frro
+        /data/resource-cache/com.android.systemui-accent-kpXd.frro
+      legacy overlay paths:
+        /product/overlay/GestureLineOverlay.apk
+      gids=[3003]
+      runtime permissions:
+        android.permission.POST_NOTIFICATIONS: granted=false, flags=[ USER_SET|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.READ_EXTERNAL_STORAGE: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+        android.permission.READ_MEDIA_IMAGES: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.READ_MEDIA_AUDIO: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.READ_MEDIA_VIDEO: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        moe.shizuku.manager.permission.API_V23: granted=true
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+        android.permission.RECORD_AUDIO: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.ACCESS_MEDIA_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+    User 999: ceDataInode=0 installed=false hidden=false suspended=false distractionFlags=0 stopped=true notLaunched=true enabled=0 instant=false virtual=false
+      installReason=0
+      firstInstallTime=1970-01-01 08:00:00
+      uninstallReason=0
+      gids=[3003]
+      runtime permissions:
+        android.permission.POST_NOTIFICATIONS: granted=false
+        android.permission.READ_EXTERNAL_STORAGE: granted=false, flags=[ APPLY_RESTRICTION]
+        android.permission.READ_MEDIA_IMAGES: granted=false
+        android.permission.READ_MEDIA_AUDIO: granted=false
+        android.permission.READ_MEDIA_VIDEO: granted=false
+        moe.shizuku.manager.permission.API_V23: granted=false
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=false, flags=[ APPLY_RESTRICTION]
+        android.permission.RECORD_AUDIO: granted=false
+        android.permission.ACCESS_MEDIA_LOCATION: granted=false
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  queries via package name:
+  queries via component:
+    [com.android.nfc,com.miui.tsmclient]:
+      com.deepseek.harness
+    com.xiaomi.gamecenter.sdk.service:
+      com.deepseek.harness
+    com.miui.packageinstaller:
+      com.deepseek.harness
+    com.android.calendar:
+      com.deepseek.harness
+    com.android.contacts:
+      com.deepseek.harness
+    com.miui.nextpay:
+      com.deepseek.harness
+    com.mojitec.mojidict:
+      com.deepseek.harness
+    com.google.android.marvin.talkback:
+      com.deepseek.harness
+    com.miui.systemAdSolution:
+      com.deepseek.harness
+    com.miui.hybrid:
+      com.deepseek.harness
+    com.xiaomi.market:
+      com.deepseek.harness
+    com.xiaomi.xmsf:
+      com.deepseek.harness
+    com.miui.greenguard:
+      com.deepseek.harness
+    com.xiaomi.account:
+      com.deepseek.harness
+    com.miui.virtualsim:
+      com.deepseek.harness
+    com.android.email:
+      com.deepseek.harness
+    com.xiaomi.smarthome:
+      com.deepseek.harness
+    com.duokan.reader:
+      com.deepseek.harness
+    com.mi.health:
+      com.deepseek.harness
+    com.xingin.xhs:
+      com.deepseek.harness
+    com.tencent.mm:
+      com.deepseek.harness
+    com.amazon.mShop.android.shopping:
+      com.deepseek.harness
+    com.sina.weibo:
+      com.deepseek.harness
+    jp.pxv.android:
+      com.deepseek.harness
+    com.github.android:
+      com.deepseek.harness
+    com.adobe.reader:
+      com.deepseek.harness
+    com.ea.game.pvz2_na:
+      com.deepseek.harness
+    com.iflytek.inputmethod.miui:
+      com.deepseek.harness
+    com.coolapk.market:
+      com.deepseek.harness
+    com.jingdong.app.mall:
+      com.deepseek.harness
+    com.taptap:
+      com.deepseek.harness
+    com.taobao.taobao:
+      com.deepseek.harness
+    com.yunti.cloudpn.new1:
+      com.deepseek.harness
+    com.facebook.katana:
+      com.deepseek.harness
+    com.google.android.apps.maps:
+      com.deepseek.harness
+    com.google.earth:
+      com.deepseek.harness
+    com.google.android.play.games:
+      com.deepseek.harness
+    com.google.android.youtube:
+      com.deepseek.harness
+    com.moonshot.kimichat:
+      com.deepseek.harness
+    com.xiaomi.minigame:
+      com.deepseek.harness
+    cqz.ycygg.com:
+      com.deepseek.harness
+    com.openai.chatgpt:
+      com.deepseek.harness
+    com.MobileTicket:
+      com.deepseek.harness
+    com.autonavi.minimap:
+      com.deepseek.harness
+    com.ebay.mobile:
+      com.deepseek.harness
+    jp.naver.line.android:
+      com.deepseek.harness
+    com.whatsapp:
+      com.deepseek.harness
+    com.JindoBlu.OfflineGames:
+      com.deepseek.harness
+  queryable via interaction:
+    User 0:
+      [com.miui.wmsvc,com.miui.audiomonitor,com.miui.maintenancemode,com.xiaomi.gnss.polaris,com.miui.uireporter,com.miui.face,com.qti.qcc,com.android.inputdevices,com.bsp.catchlog,com.miui.freeform,com.qti.diagservices,com.miui.misightservice,com.miui.securitycore,com.miui.cleanmaster,com.modemdebug,com.xiaomi.devauth,com.android.networkstack.tethering.inprocess,miui.systemui.plugin,com.miui.thirdappassistant,com.miui.bugreport,com.xiaomi.otrpbroker,com.miui.touchassistant,com.xiaomi.aiasst.vision,android,com.android.provision,com.xiaomi.mtb,com.android.settings,com.qti.snapdragon.qdcm_ff,com.android.wallpaperbackup,com.xiaomi.location.fused,com.miui.aod,com.miui.contentcatcher,com.android.systemui,com.miui.qr,com.android.location.fused,com.xiaomi.barrage,com.miui.securitycenter,com.xiaomi.mi_connect_service,com.xiaomi.joyose,com.xiaomi.mirror,com.android.server.telecom,com.xiaomi.aiasst.service,com.xiaomi.misettings,com.miui.screenrecorder,com.android.dynsystem,com.android.keychain,com.miui.miinput,com.miui.catcherpatch,com.wapi.wapicertmanage,com.android.localtransport,com.android.networkstack.inprocess,com.miui.cit,com.miui.notification,com.android.providers.settings,com.miui.daemon,com.xiaomi.NetworkBoost,com.miui.powerkeeper,com.xiaomi.digitalkey]:
+        com.deepseek.harness
+      [com.google.android.gms,com.google.android.gsf]:
+        com.deepseek.harness
+      com.android.camera:
+        com.deepseek.harness
+      com.miui.securityinputmethod:
+        com.deepseek.harness
+      com.google.android.webview:
+        com.deepseek.harness
+      com.deepseek.harness:
+        [com.miui.wmsvc,com.miui.audiomonitor,com.miui.maintenancemode,com.xiaomi.gnss.polaris,com.miui.uireporter,com.miui.face,com.qti.qcc,com.android.inputdevices,com.bsp.catchlog,com.miui.freeform,com.qti.diagservices,com.miui.misightservice,com.miui.securitycore,com.miui.cleanmaster,com.modemdebug,com.xiaomi.devauth,com.android.networkstack.tethering.inprocess,miui.systemui.plugin,com.miui.thirdappassistant,com.miui.bugreport,com.xiaomi.otrpbroker,com.miui.touchassistant,com.xiaomi.aiasst.vision,android,com.android.provision,com.xiaomi.mtb,com.android.settings,com.qti.snapdragon.qdcm_ff,com.android.wallpaperbackup,com.xiaomi.location.fused,com.miui.aod,com.miui.contentcatcher,com.android.systemui,com.miui.qr,com.android.location.fused,com.xiaomi.barrage,com.miui.securitycenter,com.xiaomi.mi_connect_service,com.xiaomi.joyose,com.xiaomi.mirror,com.android.server.telecom,com.xiaomi.aiasst.service,com.xiaomi.misettings,com.miui.screenrecorder,com.android.dynsystem,com.android.keychain,com.miui.miinput,com.miui.catcherpatch,com.wapi.wapicertmanage,com.android.localtransport,com.android.networkstack.inprocess,com.miui.cit,com.miui.notification,com.android.providers.settings,com.miui.daemon,com.xiaomi.NetworkBoost,com.miui.powerkeeper,com.xiaomi.digitalkey]
+        com.android.shell
+        com.google.android.webview
+      com.iflytek.inputmethod.miui:
+        com.deepseek.harness
+    User 999:
+  queryable via uses-library:
+
+Dexopt state:
+  [com.deepseek.harness]
+    path: /data/app/~~6sTRgplczUk2tKvvKVlErQ==/com.deepseek.harness-c5lX_DqoHJa7ti_szUO0Rg==/base.apk
+      arm64: [status=speed-profile] [reason=bg-dexopt]
+      odex file size: base.art: 52Kb base.odex: 94Kb base.vdex: 4563Kb 
+
+Compiler stats:
+  [com.deepseek.harness]
+     base.apk - 7
